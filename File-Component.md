@@ -12,7 +12,7 @@ or
 
 `/Home/User/Dir1`
          
-You just take 
+You can just take the path of the directory and not have to bother about OS.
 
 ## Common options
 
