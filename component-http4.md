@@ -1,16 +1,12 @@
-The http4 component calls a http url.
+The kafka component send messages to or receives messages from an Kafka broker.
 
 ## URI
 
-URL
+Name of a Kafka topic
 
 ## URI Examples
 
-`http://localhost:8080/order`
-
-or
-
-`https://example.com/order`
+`order`
 
 ## Common options
 
