@@ -1,0 +1,20 @@
+The activemq component send messages to or receives messages from an ActiveMQ broker.
+
+## URI
+
+Name of queue or topic
+
+## URI Examples
+
+for a queue named 'order' just add
+
+`order`
+
+for a queue named 'order' you must include the topic: prefix
+
+`topic:order`
+
+## Common options
+
+For all options, see
+[Camel documentation](https://github.com/apache/camel/blob/master/components/camel-jms/src/main/docs/jms-component.adoc)
