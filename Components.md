@@ -1,14 +1,14 @@
 Assimbly supports the following components:
 
-* ActiveMQ
-* FILE
-* HTTP4
-* KAFKA
-* SFTP
-* SJMS
-* SONICMQ
-* SQL
-* STREAM
-* WASTEBIN
+* [ACTIVEMQ](https://github.com/assimbly/gateway/wiki/component-activemq)
+* [FILE](https://github.com/assimbly/gateway/wiki/component-file)
+* [HTTP4](https://github.com/assimbly/gateway/wiki/component-http4)
+* [KAFKA](https://github.com/assimbly/gateway/wiki/component-kafka)
+* [SFTP](https://github.com/assimbly/gateway/wiki/component-sftp)
+* [SJMS](https://github.com/assimbly/gateway/wiki/component-sjms)
+* [SONICMQ](https://github.com/assimbly/gateway/wiki/component-sonicmq)
+* [SQL](https://github.com/assimbly/gateway/wiki/component-sql)
+* [STREAM](https://github.com/assimbly/gateway/wiki/component-stream)
+* [WASTEBIN](https://github.com/assimbly/gateway/wiki/component-wastebin)
 
  
