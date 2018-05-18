@@ -1,14 +1,16 @@
-The kafka component send messages to or receives messages from an Kafka broker.
+The Stream component streams data to a resource which can be a console, a file or an url.
 
 ## URI
 
-Name of a Kafka topic
+For console: "in", "out" or "err"
+For file: file?fileName=/foo/bar.txt
+For url: url[?options]
 
 ## URI Examples
 
-`order`
+`in`
 
 ## Common options
 
 For all options, see
-[Camel documentation](https://github.com/apache/camel/blob/master/components/camel-http4/src/main/docs/http4-component.adoc)
+[Camel documentation](https://github.com/apache/camel/blob/master/components/camel-stream/src/main/docs/stream-component.adoc)
