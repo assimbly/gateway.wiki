@@ -10,7 +10,7 @@ for a queue named 'order' just add
 
 `order`
 
-for a queue named 'order' you must include the topic: prefix
+for a topic named 'order' you must include the topic: prefix
 
 `topic:order`
 
