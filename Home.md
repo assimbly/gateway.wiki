@@ -22,7 +22,7 @@ Currently there aren't any executables for the gateway, so you have to clone the
 
 # Who is behind Assimbly Gateway?
 
-Assimbly was created by Raymond Meester. The idea came from that in practive that there are a lot integration modules who just don't work. On the other hand there are great integration frameworks that needs to much (Java) knowledge. The project was initially sponsored by [Caesar](https://caesarexperts.nl/) in cooperation with [ElanWave](http://elanwave.com/). Now it's open source, so for any one to contribute. See also [contributors](https://github.com/assimbly/gateway/graphs/contributors)  and [contributions](https://github.com/assimbly/gateway/blob/master/CONTRIBUTING.md).
+Assimbly was created by Raymond Meester. The idea came from that in practice that there are a lot integration modules who just don't work. On the other hand there are great integration frameworks that needs too much (Java) knowledge. The project was initially sponsored by [Caesar](https://caesarexperts.nl/) in cooperation with [ElanWave](http://elanwave.com/). Now it's open source, so for any one to contribute. See also [contributors](https://github.com/assimbly/gateway/graphs/contributors)  and [contributions](https://github.com/assimbly/gateway/blob/master/CONTRIBUTING.md).
 
 
 
