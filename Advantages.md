@@ -1,0 +1,82 @@
+# Background
+
+## When it's still easy
+
+When you want to integrate two systems with each other you mostly find out that integration was an afterthought. When the application was designed is has a main function. For example an application created for customer relation management. The datamodel was set up for this reason. All technological components like the database, code and gui are derived from this function.
+
+This is logical, but what if another application, for example a webshop, with another function needs some customer related data. What mostly is done that in on of the application some custom module is created. This module acts as a bridge between two data models. Another aspect is that the data needs to be transport from one application to another. In this case the CRM could have a daily export to directory (a fileshare on the webshop server). The module of the webserver can now import the exported data into the webshop.
+
+## More posibillities
+
+We have two systems and one type of message. What when there is another system that manage data like articles, prices. This should go to the webshop, but also the warehouse management system. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these also should sent to analytics platform. With every messagetype, every systems more possibilities arrise. 1 first example we have one flow, but in second example we already have 11 flows.
+
+The more systems and more message type how more possible flows. It's impossible (and just too much costs and work) to create custom modules every time. Besides using file share isn't safe and doesn't scale.
+
+## Middleware platform
+
+To have one way of exchanging data we let all flows pass through a middleware platform. This platform can route the data and transform the data to the datamodel of the consuming application. Now we don't need a) custom code in the application and b) we only need to connect to middleware platform. 
+
+## In practice
+
+In practice  a lot of applications have no or only one way to connect to the outside world. This can be SFTP, database tables, webservice, a broker and so on. There also can be numerous way to connect to the middleware platform. If for example one use a broker, it can be a MQTT broker, a JMS Broker, a Pub-Sub Broker, a AMQP and so on. The way to connect also depends on the specific implementation of that technology.
+
+It's almost impossible to support all kind of protocols and technologies (that may not even exist). There are fortunely several projects which focus on connecting these technologies. In the Java world, most common are Spring Integration and Apache Camel. They solve data integration problems one a data and on a infrastructural level. 
+
+# Assimbly gateway
+
+## Ways to connect
+
+Even when using these integration frameworks to bridge the gap between systems things can get out of control and you can still code a lot. And even when you have central middleware platform there are many way to get the data from and to the platform. For example:
+
+     - A module directly into the application which handles integration
+     - A service (webservice or ESB service)
+     - A script
+     - A programm (for example based on Apache Camel)
+     - An adapter
+
+Maybe some components support multiple ways of connecting, the end result are multiple ways to connect, spread over the entire application landscape. Each component is configured and managed separately.
+
+## Pain
+
+1. Multiple ways of connecting
+2. Integrating module can only be accessed from a server or a application
+3. No oversight of what integrating modules are running
+4. No oversight of what the version of the integration modules are running
+5. No statistics
+6. Connections are not fault tolerant
+7. Every new technology is customization
+8. Not accesable through the browser
+9. Works only with a specific technology (Application, middleware, OS)
+10.Is not open source
+11.Is outdated
+12.Is configured manually (=time consuming)
+13.Is configured manually (=error phrone)
+14.Doesn't work continuously (Scheduling hell)
+15.Can't access remote
+16.Doesn't have user management
+17.Who was stopping that flow (audit management)
+18.Doesn't scale (multiple modules for a few integrations).
+19.Isn't flexible (needs customization)
+....
+
+
+## One way to connect
+
+No matter how you're integration is setup, Assimbly acts as one way to connect application to the preferred integration in a reliable and easy way. You're not dependent on that way. For example when changing the broker you can change gateway to connect to that broker.
+
+## Gain
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
