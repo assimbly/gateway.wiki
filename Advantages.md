@@ -8,7 +8,7 @@ What mostly is done that in one of the application some custom module is created
 
 ## More posibillities
 
-Now we have two systems and one type of message. What when there is another system that manage data like articles and prices. This should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to analytics platform. With every messagetype, every systems more possibilities arrise. In the first example we have only one flow, but in second example we already have 11 flows.
+Now we have two systems and one type of message. What when there is another system that manage data like articles and prices. This data should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to an analytics platform. With every messagetype, every systems more possibilities arrise. In the first example we have only one flow, but in second example we already have 11 flows.
 
 The more systems and more message type how more possible flows. It's impossible (and just too much costs and work) to create custom modules every time. Besides using file shares isn't safe and doesn't scale.
 
