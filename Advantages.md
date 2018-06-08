@@ -2,25 +2,28 @@
 
 ## When it's still easy
 
-When you want to integrate two systems with each other you mostly find out that integration was an afterthought. When the application was designed is has a main function. For example an application created for customer relation management. The datamodel was set up for this reason. All technological components like the database, code and gui are derived from this function.
+When you want to integrate two systems, you soon find out that integration was an afterthought. When the application was designed is was designed with a main function in mind. For example an application created for customer relation management. The datamodel was set up for this reason. All technological components like the database, code and gui are derived from this function. This is logical, but what if another application, for example a webshop, with another function needs some customer related data?
 
-This is logical, but what if another application, for example a webshop, with another function needs some customer related data. What mostly is done that in on of the application some custom module is created. This module acts as a bridge between two data models. Another aspect is that the data needs to be transport from one application to another. In this case the CRM could have a daily export to directory (a fileshare on the webshop server). The module of the webserver can now import the exported data into the webshop.
+What mostly is done that in one of the application some custom module is created. This module acts as a bridge between two data models. Another aspect is that the data needs to be transported from one application to another. In this case the CRM could have a daily export to directory (a fileshare on the webshop server). The custom module of the webshop can now import the exported data into its database.
 
 ## More posibillities
 
-We have two systems and one type of message. What when there is another system that manage data like articles, prices. This should go to the webshop, but also the warehouse management system. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these also should sent to analytics platform. With every messagetype, every systems more possibilities arrise. 1 first example we have one flow, but in second example we already have 11 flows.
+Now we have two systems and one type of message. What when there is another system that manage data like articles and prices. This should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to analytics platform. With every messagetype, every systems more possibilities arrise. In the first example we have only one flow, but in second example we already have 11 flows.
 
-The more systems and more message type how more possible flows. It's impossible (and just too much costs and work) to create custom modules every time. Besides using file share isn't safe and doesn't scale.
+The more systems and more message type how more possible flows. It's impossible (and just too much costs and work) to create custom modules every time. Besides using file shares isn't safe and doesn't scale.
 
 ## Middleware platform
 
-To have one way of exchanging data we let all flows pass through a middleware platform. This platform can route the data and transform the data to the datamodel of the consuming application. Now we don't need a) custom code in the application and b) we only need to connect to middleware platform. 
+To have one way of exchanging data we let all flows pass through a middleware platform. This platform can route the data and transform the data to the datamodel of the consuming application. Now we don't need 
+
+a) custom code in the application and 
+b) we only need to connect to middleware platform. 
 
 ## In practice
 
-In practice  a lot of applications have no or only one way to connect to the outside world. This can be SFTP, database tables, webservice, a broker and so on. There also can be numerous way to connect to the middleware platform. If for example one use a broker, it can be a MQTT broker, a JMS Broker, a Pub-Sub Broker, a AMQP and so on. The way to connect also depends on the specific implementation of that technology.
+In practice  a lot of applications have no or only one way to connect to the outside world. This can be SFTP, a database table, a webservice, a broker and so on. There also can be numerous way to connect to the middleware platform. If for example a broker used, it can be a MQTT broker, a JMS Broker, a Pub-Sub Broker, an AMQP and so on. The way to connect also depends on the specific implementation of that technology.
 
-It's almost impossible to support all kind of protocols and technologies (that may not even exist). There are fortunely several projects which focus on connecting these technologies. In the Java world, most common are Spring Integration and Apache Camel. They solve data integration problems one a data and on a infrastructural level. 
+It's almost impossible to support all kind of protocols and technologies (that may not even exist). There are fortunately several projects which focus on connecting these technologies. In the Java world, most common are Spring Integration and Apache Camel. They solve data integration problems one a data and on a infrastructural level. 
 
 # Assimbly gateway
 
