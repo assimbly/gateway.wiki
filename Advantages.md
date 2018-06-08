@@ -50,16 +50,16 @@ Maybe some components support multiple ways of connecting, the end result are mu
 7. Every new technology is customization
 8. Not accesable through the browser
 9. Works only with a specific technology (Application, middleware, OS)
-10.Is not open source
-11.Is outdated
-12.Is configured manually (=time consuming)
-13.Is configured manually (=error phrone)
-14.Doesn't work continuously (Scheduling hell)
-15.Can't access remote
-16.Doesn't have user management
-17.Who was stopping that flow (audit management)
-18.Doesn't scale (multiple modules for a few integrations).
-19.Isn't flexible (needs customization)
+10. Is not open source
+11. Is outdated
+12. Is configured manually (=time consuming)
+13. Is configured manually (=error phrone)
+14. Doesn't work continuously (Scheduling hell)
+15. Can't access remote
+16. Doesn't have user management
+17. Who was stopping that flow (audit management)
+18. Doesn't scale (multiple modules for a few integrations).
+19. Isn't flexible (needs customization)
 ....
 
 
