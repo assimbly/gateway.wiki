@@ -4,7 +4,7 @@ At this wiki you can find information on using and developing Assimbly gateway.
 
 # What is Assimbly?
 
-Assimbly is an open source initiative to create modular integration components which on can 'Assemble' together. 
+Assimbly is an open source initiative to create modular integration components which users can 'Assemble' together. 
 
 # What is Assimbly Gateway?
 
