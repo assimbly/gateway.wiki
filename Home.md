@@ -1,6 +1,6 @@
-Welcome to the gateway wiki!
+Welcome to the Assimbly Gateway wiki!
 
-At this wiki you can find information on developing and using Assimbly gateway.
+At this wiki you can find information on using and developing Assimbly gateway.
 
 # What is Assimbly?
 
