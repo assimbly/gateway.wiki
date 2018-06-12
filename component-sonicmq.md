@@ -14,6 +14,10 @@ for a topic named 'order' you must include the topic: prefix
 
 `topic:order`
 
+## Connection
+
+In order to make a connection to a running broker you first need to create a service of type "Sonic MQ connection".
+
 ## Common options
 
 For all options, see
