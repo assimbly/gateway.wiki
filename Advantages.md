@@ -60,6 +60,38 @@ Maybe some components support multiple ways of connecting, the end result are mu
 17. Who was stopping that flow (audit management)
 18. Doesn't scale (multiple modules for a few integrations).
 19. Isn't flexible (needs customization)
+20. Say no, because technology/protocol isn't supported
+21. Expert needs to configure the connection
+22. Connector only works with a few technologies.
+23. You need to go the server, to view and edit configuration
+24. You need to have access, to configure and manage connections
+25. You can't migrate to another integration platform (connector only works with this one). 
+26. It brakes, because not based on proven technology.
+27. Can't support Business or Project (not extensible)
+28. Need to pay for licences
+29. Need to pay for hardware
+30. No browser support
+31. You need to code
+32. No central management
+33. You need to configure it in an IDE and then deploy it.
+34. Can't switch to another application
+35. Can't switch to another broker
+36. Can't switch to another ESB
+37. Migrations need to go in one big bang.
+38. Hard to add customization
+39. Dependent on supplier
+40. No transparancy in developement
+41. You need to per core / cpu
+42. No active community
+43. You need to choose between on premisse or cloud.
+44. It only works on Windows or Linux.
+45. Multiple ways to connect
+46. Connection load is on one server.
+47. Not modular.
+48. No API's available 
+49. No separate of concerns
+50. No input validation (mistakes)
+
 ....
 
 
@@ -69,7 +101,7 @@ No matter how you're integration is setup, Assimbly acts as one way to connect a
 
 ## Gain
 
-
+Well the opposite of the pain point :).
 
 
 
