@@ -1,4 +1,4 @@
-The SonicMQ component send messages to or receives messages to a SonicMQ broker. It is an extension on the SJMS component, so it inherits all options.
+The SonicMQ component send messages to or receives messages from a SonicMQ broker. It is an extension on the SJMS component, so it inherits all options.
 
 ## URI
 
