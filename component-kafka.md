@@ -12,8 +12,8 @@ localhost:9092
 
 Most common options are
 
-topic=nameoftopic
-brokers=servername:port
+* topic=nameoftopic
+* brokers=servername:port
 
 Not to make consuming work the second option is required on a to endpoint.
 
