@@ -2,9 +2,9 @@
 
 ## When it's still easy...
 
-When you want to integrate two systems, you soon find out that integration was an afterthought. When the application was designed is was designed with one main function in mind. For example an application created for customer relation management.
+When you want to integrate two systems, you soon find out that integration was an afterthought. This is because applications are designed with one main function in mind. For example an application created for customer relation management are designed around managing customers.
 
-All technological components like the database, code and gui are derived from this main function. This is logical, but what if another application, for example a webshop, which has another function, needs some customer related data?
+All technological components like the database, code and gui are derived from this main function. This is logical, but what if another application, for example a webshop, which has another function, needs some customer related data as well?
 
 What mostly is done that in one of the applications some custom module is created. This module acts as a bridge between two data models. Another aspect is that the data needs to be transported from one application to another. In this case the CRM could have a daily export to directory (a fileshare on the webshop server). The custom module of the webshop can now import the exported data into its database.
 
