@@ -1,10 +1,12 @@
 # Background
 
-## When it's still easy
+## When it's still easy...
 
-When you want to integrate two systems, you soon find out that integration was an afterthought. When the application was designed is was designed with a main function in mind. For example an application created for customer relation management. The datamodel was set up for this reason. All technological components like the database, code and gui are derived from this function. This is logical, but what if another application, for example a webshop, with another function needs some customer related data?
+When you want to integrate two systems, you soon find out that integration was an afterthought. When the application was designed is was designed with one main function in mind. For example an application created for customer relation management. The datamodel was set up for this reason. 
 
-What mostly is done that in one of the application some custom module is created. This module acts as a bridge between two data models. Another aspect is that the data needs to be transported from one application to another. In this case the CRM could have a daily export to directory (a fileshare on the webshop server). The custom module of the webshop can now import the exported data into its database.
+All technological components like the database, code and gui are derived from this function. This is logical, but what if another application, for example a webshop, which has another function, needs some customer related data?
+
+What mostly is done that in one of the applications some custom module is created. This module acts as a bridge between two data models. Another aspect is that the data needs to be transported from one application to another. In this case the CRM could have a daily export to directory (a fileshare on the webshop server). The custom module of the webshop can now import the exported data into its database.
 
 ## More posibillities
 
