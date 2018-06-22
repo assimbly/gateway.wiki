@@ -8,6 +8,8 @@ All technological components like the database, code and gui are derived from th
 
 What mostly is done that in one of the applications some custom module is created. This module acts as a bridge between two data models. Another aspect is that the data needs to be transported from one application to another. In this case the CRM could have a daily export to directory (a fileshare on the webshop server). The custom module of the webshop can now import the exported data into its database.
 
+So one custom module needs to be created, so what the problem?
+
 ## More posibillities
 
 Now we have two systems and one type of message. What when there is another system that manage data like articles and prices. This data should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to an analytics platform. With every messagetype, every systems more possibilities arrise. In the first example we have only one flow, but in second example we already have 11 flows.
