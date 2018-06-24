@@ -2,7 +2,7 @@
 
 When you want to integrate two systems, you soon find out that integration was an afterthought. This is because applications are designed with one main function in mind. For example an application created for customer relation management is designed around managing customers.
 
-The designer creates a datamodel that matches exactly the business functionality. All technological components like the database, code are derived from this main function. Mostly the focus is on one interface: The user interface. 
+The designer creates a datamodel that matches exactly the needed business functionality. All technological components like the database and code are derived from this main function. Mostly the focus is on one interface: The user interface. 
 
 This is all logical, but what if another application needs some customer related data as well?
 
