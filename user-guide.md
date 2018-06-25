@@ -23,7 +23,7 @@ A flow moves data messages between endpoints. Its starts at the _from endpoint_ 
 A flow is in the background executed as a Camel route, so why is it call a flow? There are two reasons for this:
 
 1. A Camel route supports al kind of integration patterns. So a flow is always a route, but not the other way around. It's a simplification of a route. For Assimbly we decide explicitely not to support all integration patterns, you need some kind of ESB or dataflow system for that functionality. We may support a simple filter or transform mechanism if really needed.
-2. A Java API (Assimbly connector) is build on top of the Camel implemenation. So if needed one can implement another Integration framework like Spring Integration or create an own implementation. 
+2. A Java API (Assimbly connector) is build on top of the Camel implementation. So if needed one can implement another Integration framework like Spring Integration or create an own implementation. 
    
 
 ## creating a flow
