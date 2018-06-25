@@ -30,26 +30,26 @@ A flow is in the background executed as a Camel route, so why is it call a flow?
 
 There are four ways to create a new flow:
 
-1) Wizard
+**1) Wizard**
 
 The default way to create a new flow is to use the wizard. 
 
 * On the main page click the button "Create new flow"
 * Give the flow a name and choose autostart (if autostart is true the flow starts when the gateway starts).
-* Fill in the From endpoint. For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoint, for example to create a connection. Headers is always available.
+* Fill in the From endpoint. For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoints, for example to create a connection. Headers is always available.
 * Fill in the To endpoint. This works the same as for the form endpoint. To only difference as that you can add more endpoint (max 3).
 * Fill in the Error endpoint. This works the same as for the from and to endpoint. The error endpoint is the destination if the message cannot be send to a to endpoint.
 * Save the endpoint.
 
-2) Import from Live mode
+**2) Import from Live mode**
 
 In the live mode users can try a flow within a text editor. If the gateway restarts this flow isn't available anymore. However you save a flow to the database, so it will be added to the main page.
 
-3) Clone
+**3) Clone**
 
 When clicking on the name of flow in the main page you get a view of the flow configuration. When clicking on the "Clone" button the wizard opens with this configuration. There you can change every part of the configuration (for example giving the flow a new name) and save the configuration. 
 
-4) REST API
+**4) REST API**
 
 The REST API can be called. For this four resources need to be call, namely flow, from endpoint, to endpoint and error endpoint.
 
