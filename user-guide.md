@@ -2,9 +2,9 @@
 
 work in progress...
 
-## installation
+## Installation
 
-## first start
+## First start
 
 On first login you can not create flows yet. First a gateway needs to be created. Currently there are two types of gateways:
 
