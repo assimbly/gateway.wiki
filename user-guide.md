@@ -18,7 +18,7 @@ In the second option an embedded ActiveMQ broker is started when the gateways st
 
 ## What is a flow?
 
-A flow moves data messages between endpoints. Its starts at the _from endpoint_ and ends at the _to endpoint_. There can be multiple _to endpoints_ as destination. If something goes wrong the message is send to an _error endpoint_. The error is obligatory, so the message can always be delivered.
+A flow moves data messages between endpoints. Its starts at the _from endpoint_ and ends at the _to endpoint_. There can be multiple _to endpoints_ as destination. If something goes wrong the message is send to an _error endpoint_. This endpoint is obligatory, so the message can always be delivered.
 
 A flow is in the background executed as a Camel route, so why is it call a flow? There are two reasons for this:
 
