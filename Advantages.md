@@ -8,7 +8,7 @@ This is all logical, but what if another application needs some customer related
 
 ## When it's still easy...
 
-A webshop has another function and servers other business needs. That's why it's data model is completely different than that of the CRM system. Now both have no well defined data interface, so how do we exchange data?
+A webshop has another function with other business needs. That's why it's data model is completely different than that of the CRM system. Now both have no well defined data interface, so how do we exchange data?
 
 What mostly is done that in one of the applications some custom module is created. This module acts as a bridge between two data models. Another aspect is that the data needs to be transported from one application to another. In this case the CRM could have a daily export to directory (a fileshare on the webshop server). The custom module of the webshop can now import the exported data into its database.
 
