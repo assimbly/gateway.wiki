@@ -11,9 +11,9 @@ On first login you can not create flows yet. First a gateway needs to be created
 1. Adapter
 2. Broker
 
-In the first option Assimbly acts as an intermediary (adapter) between two points. Assimbly is thus a gateway to an external resource like a database or a broker. For example as adapter for a SFTP server.
+In the first option Assimbly acts as an intermediary (adapter) between two points. Assimbly is thus a gateway to an external resource. For example for a SFTP server or a MQ broker.
 
-In the second option an embedded ActiveMQ broker is started when the gateways starts. 
+In the second option an embedded ActiveMQ broker is started when the gateways starts. Assimbly is then gateway for an internal resource.
 
 
 ## What is a flow?
