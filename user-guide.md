@@ -18,9 +18,9 @@ In the second option an embedded ActiveMQ broker is started when the gateways st
 
 ## What is a flow?
 
-A flow moves data messages between endpoints. Its starts at the "from endpoint" and ends at the "to endpoint". There can be multiple to endpoints as destination. If something goes wrong the message is send to an error endpoint. The error is obligatory, so the message can always be delivered.
+A flow moves data messages between endpoints. Its starts at the _from endpoint_ and ends at the _to endpoint_. There can be multiple _to endpoints_ as destination. If something goes wrong the message is send to an _error endpoint_. The error is obligatory, so the message can always be delivered.
 
-A flow is in the background executed as a Camel route, so why is it call a flow. There are two reasons for this:
+A flow is in the background executed as a Camel route, so why is it call a flow? There are two reasons for this:
 
 1. A Camel route supports al kind of integration patterns. So a flow is always a route, but not the other way around. It's a simplification of a route. For Assimbly we decide explicitely not to support all integration patterns, you need some kind of ESB or dataflow system for that functionality. We may support a simple filter or transform mechanism if really needed.
 2. A Java API (Assimbly connector) is build on top of the Camel implemenation. So if needed one can implement another Integration framework like Spring Integration or create an own implementation. 
