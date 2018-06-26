@@ -9,6 +9,7 @@ Assimbly supports the following components:
 * [SONICMQ](https://github.com/assimbly/gateway/wiki/component-sonicmq)
 * [SQL](https://github.com/assimbly/gateway/wiki/component-sql)
 * [STREAM](https://github.com/assimbly/gateway/wiki/component-stream)
+* [VM](https://github.com/assimbly/gateway/wiki/component-vm)
 * [WASTEBIN](https://github.com/assimbly/gateway/wiki/component-wastebin)
 
  
