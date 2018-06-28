@@ -9,7 +9,7 @@ _Prerequisites_:
 * [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 8+
 * [MySql](https://dev.mysql.com/downloads/installer/) 
 
-The standalone version only needs Java. For MySQL version you need to create a schema 'gateway'
+The standalone version only needs Java. For the MySQL version you need to have an instance of MySQL running with a schema 'gateway'.
 
 _Download_:
 
