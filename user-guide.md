@@ -2,11 +2,39 @@
 
 work in progress...
 
-## Installation
+## Quick start
 
-## First start
+_Prerequisites_:
 
-On first login you can not create flows yet. First a gateway needs to be created. Currently there are two types of gateways:
+* [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 8+
+* [MySql](https://dev.mysql.com/downloads/installer/) 
+
+The standalone version only needs Java. For MySQL version you need to create a schema 'gateway'
+
+_Download_:
+
+* Get the latest [release](https://github.com/assimbly/gateway/releases)
+
+_Run_:
+
+The application can be started
+
+java -jar gateway.[version].war
+
+After start the gateway can be reach from following URL:
+
+http://localhost:8080
+
+To use another port: java -Dserver.port=8888 -jar gateway-[version].war
+
+## First login
+
+On first login you can use username/password: admin/admin
+
+After login the main page (flows) opens. However you not create flows yet. First a _Gateway_ needs to be created. Use the button "Create new gateway". A popup opens where you set:
+
+* "Name". The name of the gateway
+* "Type". Currently you can choose between two types of gateways:
 
 1. Adapter
 2. Broker
@@ -15,6 +43,9 @@ In the first option Assimbly acts as an adapter between two points. Assimbly is 
 
 In the second option an embedded ActiveMQ broker is started when the gateways starts. Assimbly is then gateway for an internal resource.
 
+* "Environment". The name of your environment. This can be any name, like test1
+* "Stage". The stage of the environment, like test or production.
+* "Default endpoint". Here you can choose the default components for from (source), to (destination) and error. For example when you want to use SFTP as a gateway, you can choose that component. In case you don't know, just choose "FILE". the default can always be changed during configuration of a flow.
 
 ## What is a flow?
 
