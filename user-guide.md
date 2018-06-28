@@ -21,7 +21,7 @@ The application can be started:
 
 * java -jar gateway.[version].war
 
-After start the gateway can be reach from following URL:
+After start the gateway can be reached from the following URL:
 
 http://localhost:8080
 
