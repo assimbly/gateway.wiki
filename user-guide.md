@@ -57,7 +57,7 @@ A flow is in the background executed as a Camel route, so why is it call a flow?
 2. A Java API (Assimbly connector) is build on top of the Camel implementation. So if needed one can implement another Integration framework like Spring Integration or create an own implementation. 
    
 
-## creating a flow
+## Creating a flow
 
 There are four ways to create a new flow:
 
@@ -68,7 +68,7 @@ The default way to create a new flow is to use the wizard.
 * On the main page click the button "Create new flow"
 * Give the flow a name and choose autostart (if autostart is true the flow starts when the gateway starts).
 * Fill in the From endpoint. For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoints, for example to create a connection. Headers is always available.
-* Fill in the To endpoint. This works the same as for the form endpoint. To only difference as that you can add more endpoint (max 3).
+* Fill in the To endpoint. This works the same as for the from endpoint. To only difference as that you can add more endpoint (max 3).
 * Fill in the Error endpoint. This works the same as for the from and to endpoint. The error endpoint is the destination if the message cannot be send to a to endpoint.
 * Save the endpoint.
 
@@ -84,7 +84,7 @@ When clicking on the name of flow in the main page you get a view of the flow co
 
 The REST API can be called. For this four resources need to be call, namely flow, from endpoint, to endpoint and error endpoint.
 
-## running a flow
+## Running a flow
 
 A flow have 5 basic actions
 
@@ -98,7 +98,7 @@ From the main page the action which are available have active buttons. When you 
 
 ## services
 
-Services are component that are no endpoint, but that can be used by endpoints. For example to set up connection to a database or broker.
+Services are components that are not endpoints, but can be used by endpoints. For example to set up connection to a database or broker.
 
 ## headers
 
@@ -106,8 +106,17 @@ Message headers are a set of key/value pairs that can be added to a message. A h
 
 ## environment variables
 
-Environment variables aren't implemented yet. In the future they are used to have different values between for example test and production.
+Environment variables are placeholders for a specific environment. For example on the testserver there is a variable:
+
+ key: connection
+ value: testserver:8080
+
+Now in the flow configuration you can use ${connection} and this will replaced by the value _testserver_ during start of the flow. You can export the configuration of test and import it in the production environment where you have the same key, but a different value:
+
+
+ key: connection
+ value: prodserver:8090
 
 ## maintainance
 
-At the maintainance page you set a flow into maintainance mode. Choose the time the flows are paused.
+At the maintainance page you set a flow into maintainance mode. Choose the time the flows are paused. When the timer is finished the flows are automatically started.
