@@ -43,7 +43,7 @@ In the first option Assimbly acts as an adapter between two points. Assimbly is 
 
 In the second option an embedded ActiveMQ broker is started when the gateways starts. Assimbly is then gateway for an internal resource.
 
-* "Environment". The name of your environment. This can be any name, like test1
+* "Environment". The name of your environment. This can be any name, like _test1_
 * "Stage". The stage of the environment, like test or production.
 * "Default endpoint". Here you can choose the default components for from (source), to (destination) and error. For example when you want to use SFTP as a gateway, you can choose that component. In case you don't know, just choose "FILE". the default can always be changed during configuration of a flow.
 
