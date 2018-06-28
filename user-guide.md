@@ -17,9 +17,9 @@ _Download_:
 
 _Run_:
 
-The application can be started
+The application can be started:
 
-java -jar gateway.[version].war
+* java -jar gateway.[version].war
 
 After start the gateway can be reach from following URL:
 
