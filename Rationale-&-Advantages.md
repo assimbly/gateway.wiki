@@ -20,7 +20,7 @@ So one custom module needs to be created, so what the problem?
 
 Now we have two systems and one type of message. What when there is another system that manage data like articles and prices. This data should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to an analytics platform. With every messagetype, every system, more possibilities arrise. In the first example we have only one flow, but in second example we already have 11 flows.
 
-The more systems and more message type how more possible flows. It's impossible (and just too much work/too many costs) to create custom modules every time. Besides using file shares aren't safe and don't scale.
+More systems, more message types mean more possible flows. It's impossible (and just too much work) to create custom modules every time. Besides using file shares aren't safe and don't scale.
 
 ## Middleware platform
 
