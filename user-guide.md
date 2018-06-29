@@ -25,7 +25,10 @@ When started, the gateway can be reached at the following URL:
 
 http://localhost:8080
 
-To use another port: java -Dserver.port=8888 -jar gateway-[version].war
+To use another port: 
+
+* java -Dserver.port=8888 -jar gateway-[version].war
+
 
 ## First login
 
@@ -70,9 +73,9 @@ The default way to create a new flow is to use the wizard.
 * On the main page click the button "Create new flow"
 * Give the flow a name and choose autostart (if autostart is true the flow starts when the gateway starts).
 * Fill in the From endpoint. For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoints, for example to create a connection. Headers is always available.
-* Fill in the To endpoint. This works the same as for the from endpoint. To only difference as that you can add more endpoint (max 3).
-* Fill in the Error endpoint. This works the same as for the from and to endpoint. The error endpoint is the destination if the message cannot be send to a to endpoint.
-* Save the endpoint.
+* Fill in the To endpoint. This works the same as for the from endpoint. To only difference as that you can add more endpoints (maximum is 3).
+* Fill in the Error endpoint. This works the same as for the from and to endpoint. The error endpoint is the destination if something goes wrong.
+* Save the flow.
 
 **2) Import from Live mode**
 
@@ -88,7 +91,7 @@ The REST API can be called. For this four resources need to be call, namely flow
 
 ## Running a flow
 
-A flow have 5 basic actions
+A flow have 5 basic actions:
 
 * Start
 * Stop
@@ -96,7 +99,7 @@ A flow have 5 basic actions
 * Resume
 * Restart
 
-From the main page the action which are available have active buttons. When you start a flow you can see the status change from inactive to active. Else the buttons gets red. In this case you hover the status button to get more info on the error. 
+From the main page the actions which are available have active buttons. When you start a flow you can see the status of flow change from inactive to active. In case of an error the status button gets red. You can hover the status button to get more info. 
 
 ## services
 
@@ -104,7 +107,7 @@ Services are components that are not endpoints, but can be used by endpoints. Fo
 
 ## headers
 
-Message headers are a set of key/value pairs that can be added to a message. A header can be constant or retrieved from the body of a XML message with help of a xpath expression.
+Message headers are a set of key/value pairs that can be added to the message as header. A header can be constant or the value can be retrieved from the body of a XML message with help of a xpath expression.
 
 ## environment variables
 
@@ -113,12 +116,11 @@ Environment variables are placeholders for a specific environment. For example o
  key: connection
  value: testserver:8080
 
-Now in the flow configuration you can use ${connection} and this will replaced by the value _testserver_ during start of the flow. You can export the configuration of test and import it in the production environment where you have the same key, but a different value:
-
+Now in the flow configuration (or service/headers) you can use the key as variable: ${connection}. This variable will be replaced by the value _testserver:8080_ during start of the flow. You can export the configuration of test and import it in the production environment where you have the same key, but a different value:
 
  key: connection
  value: prodserver:8090
 
 ## maintainance
 
-At the maintainance page you set a flow into maintainance mode. Choose the time the flows are paused. When the timer is finished the flows are automatically started.
+At the maintainance page you set a flow into maintainance mode. Choose the time the flows are paused. When the timer is finished the flows are automatically started again.
