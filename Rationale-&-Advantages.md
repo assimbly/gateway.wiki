@@ -1,3 +1,5 @@
+Logic get you from A to B, imagination get you everywhere (Einstein)
+
 # Background
 
 When you want to integrate two systems, you soon find out that integration was an afterthought. This is because applications are designed with one main function in mind. For example an application created for customer relation management is designed around managing customers.
