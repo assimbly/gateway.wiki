@@ -18,7 +18,11 @@ There are a lot of protocols and technologies in the world. These not always fit
 
 # Where can I find Assimbly Gateway?
 
-Currently there aren't any executables for the gateway, so you have to clone the Git repositories and build the gateway from source. 
+* Get the latest [release](https://github.com/assimbly/gateway/releases)
+
+Follow the [User Guide](https://github.com/assimbly/gateway/wiki/user-guide) to get started.
+
+All code and resources are on Github. So to develop you have to clone the Git repositories and build the gateway from source (see also [development](https://github.com/assimbly/gateway/wiki/development)). 
 
 # Who is behind Assimbly Gateway?
 
