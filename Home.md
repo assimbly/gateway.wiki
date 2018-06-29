@@ -14,11 +14,11 @@ On the background Apache Camel does the actual work. Assimbly only implements th
 
 # Why Assimbly Gateway?
 
-There are a lot of protocols and technologies in the world. These not always fit well together. Apache Camel is a great integration framework to let two parties exchange data. Camel provides several ways to create integration solutions, but is very extensive. The gateway provides a web application where you can easily configure flows (or routes as Camel calls them) and keep oversight. More on the rationale of Assimbly can be found at the [advantages](https://github.com/assimbly/gateway/wiki/Advantages) page.
+There are a lot of protocols and technologies in the world. These not always fit well together. Apache Camel is a great integration framework to let two parties exchange data. Camel provides several ways to create integration solutions, but is very extensive. The gateway provides a web application where you can easily configure flows (or routes as Camel calls them) and keep oversight. More on the rationale and advantages of Assimbly can be found at the [background page](https://github.com/assimbly/gateway/wiki/Rationale-&-Advantages) page.
 
 # Where can I find Assimbly Gateway?
 
-* Get the latest [release](https://github.com/assimbly/gateway/releases)
+Get the latest [release](https://github.com/assimbly/gateway/releases)
 
 Follow the [User Guide](https://github.com/assimbly/gateway/wiki/user-guide) to get started.
 
