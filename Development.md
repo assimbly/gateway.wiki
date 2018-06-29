@@ -119,7 +119,7 @@ To configure CI for your project, run the ci-cd sub-generator (`jhipster ci-cd`)
 
 ## Add a new Camel component
 
-Apache Camel has a lot more [components]https://github.com/apache/camel/tree/master/components) available than that is supported by Assimbly. To support an extra component you first need to be sure to add this the [Assimbly Connector](https://github.com/assimbly/connector). In the pom.xml of this project, be sure that the maven dependencies are added and rebuild the project.
+Apache Camel has a lot more [components](https://github.com/apache/camel/tree/master/components) available than supported by Assimbly. To support an extra component you first need to be sure to add this the [Assimbly Connector](https://github.com/assimbly/connector). Be sure that the maven dependencies of the Camel component are added to the pom.xml and rebuild the project with: mvn install.
 
 The second step is to add the component to the gateway. This has to be on the following places:
 
