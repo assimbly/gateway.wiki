@@ -1,4 +1,13 @@
-Assimbly gateway was generated using JHipster 4.13.3, you can find documentation and help at [http://www.jhipster.tech/documentation-archive/v4.13.3](http://www.jhipster.tech/documentation-archive/v4.13.3).
+## The project
+
+Assimbly gateway is a web application:
+
+* Backend: Spring boot
+* Frontend: Angular 5+
+
+As the main technologies are Java & Javascript (Typescript) you can develop it with any editor or IDE. We use [Spring tools 4](https://spring.io/tools4) as all have the Spring tools, but can still choose between Eclipse, Visual Studio Code or Atom. 
+
+## Building the project
 
 Before you can build this project, you must install and configure the following dependencies on your machine:
 
@@ -6,6 +15,7 @@ Before you can build this project, you must install and configure the following 
    Depending on your system, you can install Node either from source or as a pre-packaged bundle.
 2. [Yarn][]: We use Yarn to manage Node dependencies.
    Depending on your system, you can install Yarn either from source or as a pre-packaged bundle.
+3. [Assimbly Connector](https://github.com/assimbly/connector): You first need to check out and build this Maven project.
 
 After installing Node, you should be able to run the following command to install development tools.
 You will only need to run this command when dependencies change in [package.json](package.json).
@@ -106,6 +116,23 @@ For more information refer to [Using Docker and Docker-Compose][], this page als
 ## Continuous Integration (optional)
 
 To configure CI for your project, run the ci-cd sub-generator (`jhipster ci-cd`), this will let you generate configuration files for a number of Continuous Integration systems. Consult the [Setting up Continuous Integration][] page for more information.
+
+## Add a new Camel component
+
+Apache Camel has a lot more [components(]https://github.com/apache/camel/tree/master/components) available than that is supported by Assimbly. To support an extra component you first need to be sure to add this the [Assimbly Connector](https://github.com/assimbly/connector). In the pom.xml of this project, be sure that the maven dependencies are added and rebuild the project.
+
+The second step is to add the component to the gateway. This has to be on the following places:
+
+* Add this as endpoint type in the backend (src\main\java\org\assimbly\gateway\domain\enumeration\EndpointType.java)
+* Add this as endpoint type in the frontend (src\main\webapp\app\entities\flow\flow-detail.component.ts and flow-edit-all.component.ts)
+* Add this as endpoint type for gateway (\src\main\webapp\app\entities\gateway\gateway-dialog.component.html)
+* Add this as endpoint type for error (\src\main\webapp\app\entities\error-endpoint\error-endpoint-dialog.component.html)        
+
+Now rebuild it and test the component. Some components work out-of-the-box other needs some extra requirements.
+
+## JHipster
+
+Assimbly gateway was generated using JHipster 4.13.3, you can find documentation and help at [http://www.jhipster.tech/documentation-archive/v4.13.3](http://www.jhipster.tech/documentation-archive/v4.13.3).
 
 [JHipster Homepage and latest documentation]: http://www.jhipster.tech
 [JHipster 4.13.3 archive]: http://www.jhipster.tech/documentation-archive/v4.13.3
