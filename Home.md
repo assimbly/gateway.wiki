@@ -1,6 +1,6 @@
 Welcome to the Assimbly Gateway wiki!
 
-At this wiki you can find information on [using](https://github.com/assimbly/gateway/wiki/user-guide) and [developing](https://github.com/assimbly/gateway/wiki/development)Assimbly gateway. 
+At this wiki you can find information on [using](https://github.com/assimbly/gateway/wiki/user-guide) and [developing](https://github.com/assimbly/gateway/wiki/development) Assimbly gateway. 
 
 # What is Assimbly?
 
