@@ -44,107 +44,98 @@ It's almost impossible to support all kind of protocols and technologies (that m
 
 Even when using these integration frameworks to bridge the gap between systems things can get out of control and you can still code a lot. And even when you have central middleware platform there are many way to get the data from and to the platform. For example:
 
-     - A module directly into the application which handles integration
-     - A service (webservice or ESB service)
-     - A script
-     - A programm (for example based on Apache Camel)
-     - An adapter
+1. A module directly into the application which handles integration
+2. A service (webservice or ESB service)
+3. A script
+4. A programm (for example based on Apache Camel)
+5. An adapter
 
 Maybe some components support multiple ways of connecting, the end result are multiple ways to connect, spread over the entire application landscape. Each component is configured and managed separately.
 
 ## Pain
 
-1. Multiple ways of connecting
-2. Integrating module can only be accessed from a server or a application
-3. No oversight of what integrating modules are running
-4. No oversight of what the version of the integration modules are running
-5. No statistics
-6. Connections are not fault tolerant
-7. Every new technology is customization
-8. Not accesable through the browser
-9. Works only with a specific technology (Application, middleware, OS)
-10. Is not open source
-11. Is outdated
-12. Is configured manually (=time consuming)
-13. Is configured manually (=error phrone)
-14. Doesn't work continuously (Scheduling hell)
-15. Can't access remote
-16. Doesn't have user management
-17. Who was stopping that flow (audit management)
-18. Doesn't scale (multiple modules for a few integrations).
-19. Isn't flexible (needs customization)
-20. Say no, because technology/protocol isn't supported
-21. Expert needs to configure the connection
-22. Connector only works with a few technologies.
-23. You need to go the server, to view and edit configuration
-24. You need to have access, to configure and manage connections
-25. You can't migrate to another integration platform (connector only works with this one). 
-26. It brakes, because not based on proven technology.
-27. Can't support Business or Project (not extensible)
-28. Need to pay for licences
-29. Need to pay for hardware
-30. No browser support
-31. You need to code
-32. No central management
-33. You need to configure it in an IDE and then deploy it.
-34. Can't switch to another application
-35. Can't switch to another broker
-36. Can't switch to another ESB
-37. Migrations need to go in one big bang.
-38. Hard to add customization
-39. Dependent on supplier
-40. No transparancy in developement
-41. You need to per core / cpu
-42. No active community
-43. You need to choose between on premisse or cloud.
-44. It only works on Windows or Linux.
-45. Multiple ways to connect
-46. Connection load is on one server.
-47. Not modular.
-48. No API's available 
-49. No separate of concerns
-50. No input validation (mistakes)
-51. Custom connector only the basic work, but what about scalability, fault tolerance, security and overview?
-52. This new technology isn't support by our integrtion module.
-53. This custom code is dependent on one guy.
-54. To many ways to connect
-55. Spaghetti of connections
-56. No central management
-57. No oversight
-58. Can only run one flow/ one connection
-59. No access/User Management/Audits (Who can do what)
-60. No support
-61. Not extensisble
-62. No business enablement, because connecting is everytime different, reinventing the wheel, multiple ways.
-63. Only works on machine in desktop software or console. Not from browser.
-64. Dependent on vendor/Works only with
-65. Dependent on platform/Works only with
+### 1. Reinventing the wheel 
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Pain	     	            					| Gain           							  |
+| --------------------------------------------- |---------------------------------------------|
+| Every time a new project or new technology	| Every connection is created the same way.	  |
+|things are done differently. The connector		|											  |
+|only works with a limited set of technologies.	|											  |	
+| Result are multiple ways of connecting		|											  | 
+| applications with each other or middleware	|											  |
+| platform.										|											  |
+ 
+
+### 2. Only the basics  
+
+| Pain	     	            					| Gain           							  |
+| --------------------------------------------- |---------------------------------------------|
+| So there is integration module, but that only | Scalability, fault tolerance, security	  |
+| works with one flow. If there are multiple	| are build-in											  |
+| instances needed everytime a new one needs to	|											  |	
+| be started.									|											  | 
+| So the basic stuff works, but what about		|											  |
+| scalability, fault tolerance, security.		|											  |
+  
+### 3. Expandability  
+ 
+| Pain	     	            					| Gain           							  |
+| --------------------------------------------- |---------------------------------------------|
+| The custon module works with some technologies| Technology adapts to business needs		  |
+| but now the project want something else. This	| 								  |
+| isn't supported and the project should adjust	|											  |	
+| to the connection available technology		|											  | 
+
+### 4. Dependencies
+
+| Pain	     	            					| Gain           							  |
+| --------------------------------------------- |---------------------------------------------|
+| There can be a lot of pain, because of		| Assimbly depends on Camel, but this is	  |
+| dependencies.									| like Assimbly self, open source. A big	  |
+| One of the worst is dependence on people. Only| community and knowledge and support		  |	
+| one guy can adjust it or has the expertise.	| is available.								  | 
+| What if this person isn't there anymore		| So if you need the be dependable, it		  | 
+| Another is dependencies on certain			| better is something rock-solid			  | 
+| technologies, like OS, application or			|											  | 
+| middleware. This make it hard to migrate		|											  | 
+| Third is dependencies on license restrications|											  | 
+| This can hold back to add a connection or		|											  | 
+| hardware licenses								|											  | 
+
+
+### 4. Access & Audits
+
+| Pain	     	            					| Gain           							  |
+| --------------------------------------------- |---------------------------------------------|
+| The integration module is somewhere on a		| Remotely accessible from any browser		  |
+| server.										| including audits. 						  |
+| You need to have access on this machine to 	| 											  |	
+| perform command line functions				| 							  				  |	 
+| When something happesn, it takes time to		| 		  									  | 
+| log in (if you have access). And it's hard	|								 			  | 
+| to find out who did what						|											  | 
+
+### 5. oversight 
+
+| Pain	     	            					| Gain           							  |
+| --------------------------------------------- |---------------------------------------------|
+| All connections are spread over the landscape	| Central management and statistics			  |
+| There is no oversight of what is running.		| 					 						  |
+| Maybe there is middleware, but the connections| 											  |	
+| stay spaghetti								| 							  				  |	 
+| Als there is no clear view on load or errors.	| 							  				  |	 
+
+### 6. Ease of use 
+
+| Pain	     	            					| Gain           							  |
+| --------------------------------------------- |---------------------------------------------|
+| Manual configuration are time consuming and	| Intuitive GUI								  |
+| error prone. There is no input validation		| 					 						  |
+| or if worse code and deploy 					| 											  |	
+
 ....
 
 
 ## One way to connect
 
 No matter how you're integration is setup, Assimbly acts as one way to connect application to the preferred integration in a reliable and easy way. You're not dependent on that way. For example when changing the broker you can change gateway to connect to that broker.
-
-## Gain
-
-Well the opposite of the pain point :).
-
-
-
-
-
-
-
-
-
-
-
-
-
