@@ -104,7 +104,27 @@ Maybe some components support multiple ways of connecting, the end result are mu
 48. No API's available 
 49. No separate of concerns
 50. No input validation (mistakes)
+51. Custom connector only the basic work, but what about scalability, fault tolerance, security and overview?
+52. This new technology isn't support by our integrtion module.
+53. This custom code is dependent on one guy.
+54. To many ways to connect
+55. Spaghetti of connections
+56. No central management
+57. No oversight
+58. Can only run one flow/ one connection
+59. No access/User Management/Audits (Who can do what)
+60. No support
+61. Not extensisble
+62. No business enablement, because connecting is everytime different, reinventing the wheel, multiple ways.
+63. Only works on machine in desktop software or console. Not from browser.
+64. Dependent on vendor/Works only with
+65. Dependent on platform/Works only with
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 ....
 
 
