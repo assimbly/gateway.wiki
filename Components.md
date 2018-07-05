@@ -1,9 +1,11 @@
 Assimbly supports the following components:
 
 * [ACTIVEMQ](https://github.com/assimbly/gateway/wiki/component-activemq)
+* [DIRECT](https://github.com/assimbly/gateway/wiki/component-direct)
 * [FILE](https://github.com/assimbly/gateway/wiki/component-file)
 * [HTTP4](https://github.com/assimbly/gateway/wiki/component-http4)
 * [KAFKA](https://github.com/assimbly/gateway/wiki/component-kafka)
+* [REST](https://github.com/assimbly/gateway/wiki/component-rest)
 * [SFTP](https://github.com/assimbly/gateway/wiki/component-sftp)
 * [SJMS](https://github.com/assimbly/gateway/wiki/component-sjms)
 * [SONICMQ](https://github.com/assimbly/gateway/wiki/component-sonicmq)
