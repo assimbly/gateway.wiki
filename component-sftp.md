@@ -20,5 +20,12 @@ username@host/directoryName
 
 Most common options are username and password
 
+For enabling scheduling you can use the following options:
+
+scheduler=quartz2
+scheduler.cron=0/2+*+*+*+*+?
+
+This wil read a file every two seconds
+
 For all options, see
 [Camel documentation](https://github.com/apache/camel/blob/master/components/camel-http4/src/main/docs/http4-component.adoc)
