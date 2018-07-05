@@ -12,5 +12,12 @@ You can give the queue any name.
 
 ## Common options
 
+For enabling scheduling you can use the following options:
+
+scheduler=quartz2
+scheduler.cron=0/2+*+*+*+*+?
+
+This wil read a file every two seconds
+
 For all options, see
 [Camel documentation](https://github.com/apache/camel/blob/master/camel-core/src/main/docs/vm-component.adoc)
