@@ -119,16 +119,16 @@ To configure CI for your project, run the ci-cd sub-generator (`jhipster ci-cd`)
 
 ## Add a new Camel component
 
-Apache Camel has a lot more [components](https://github.com/apache/camel/tree/master/components) available than supported by Assimbly. To support an extra component you first need to be sure to add this the [Assimbly Connector](https://github.com/assimbly/connector). Be sure that the maven dependencies of the Camel component are added to the pom.xml and rebuild the project with: mvn install.
+Apache Camel has a lot more [components](https://github.com/apache/camel/tree/master/components) available than supported by Assimbly. To support an extra component there are two steps.
 
-The second step is to add the component to the gateway. This has to be on the following places:
+First is adding the maven dependencies to the pom.xml of [Assimbly Connector](https://github.com/assimbly/connector). Then rebuild the project with: mvn install.
 
-* Add this as endpoint type in the backend (src\main\java\org\assimbly\gateway\domain\enumeration\EndpointType.java)
-* Add this as endpoint type in the frontend (src\main\webapp\app\entities\flow\flow-detail.component.ts and flow-edit-all.component.ts)
-* Add this as endpoint type for gateway (\src\main\webapp\app\entities\gateway\gateway-dialog.component.html)
-* Add this as endpoint type for error (\src\main\webapp\app\entities\error-endpoint\error-endpoint-dialog.component.html)        
+The second step is to add the component to the gateway. This has to be added to the following files:
 
-Now rebuild it and test the component. Some components work out-of-the-box other needs some extra requirements.
+* In the backend: src\main\java\org\assimbly\gateway\domain\enumeration\EndpointType.java
+* In the frontend (src\main\webapp\app\shared\camel\component-type.ts
+
+Now rebuild the gateway as well and test the component. Some components work out-of-the-box other needs some extra requirements (which means some coding :) ).
 
 ## JHipster
 
