@@ -44,13 +44,15 @@ It's almost impossible to support all kind of protocols and technologies (that m
 
 Even when using these integration frameworks to bridge the gap between systems things can get out of control and you can still code a lot. And even when you have central middleware platform there are many way to get the data from and to the platform. For example:
 
-1. A module directly into the application which handles integration
-2. A service (webservice or ESB service)
-3. A script
-4. A programm (for example based on Apache Camel)
-5. An adapter
+1. A service on the middleware platform (ESB service)
+2. A web service on the middleware platform (SOAP/REST)
+3. A web service/API gateway standalone (SOAP/REST)
+4. A module directly into the application which handles integration
+5. A script on the application server
+6. A programm (for example based on Apache Camel)
+7. An adapter
 
-Maybe some components support multiple ways of connecting, the end result are multiple ways to connect, spread over the entire application landscape. Each component is configured and managed separately.
+Maybe some components support multiple ways of connecting, but mostly not all. The end result are multiple ways to connect, spread over the entire application landscape. Each component is configured and managed separately.
 
 ## Pain
 
