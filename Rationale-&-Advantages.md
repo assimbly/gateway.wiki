@@ -82,52 +82,35 @@ When there are so many ways to connect applications and middleware with each oth
  
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| The custom module works with some technologies, but now the project want something else. This	isn't supported and the project should adjust to the connection available technology		| Technology adapts to business needs 		  ### 5. Dependencies
+| The custom module works with some technologies, but now the project want something else. This	isn't supported and the project should adjust to the connection available technology		| Technology adapts to business needs. 	|	  
+
+### 5. Dependencies
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| There can be a lot of pain, because of		| Assimbly depends on Camel, but this is	  |
-| dependencies.									| like Assimbly self, open source. A big	  |
-| One of the worst is a dependency on people. For example only| community and knowledge and support		  |	
-| one guy can adjust the intgration moduele or has enough expertise.	| is available.								  | 
-| What if this person leaves the company or hit by a bus?		| So if you need the be dependable, it		  | 
-| Another is dependencies on certain			| better is something rock-solid			  | 
-| technologies, like OS, application or			|											  | 
-| middleware. This make it hard to migrate		|											  | 
-| Third is dependencies on license restrications|											  | 
-| This can hold back to add a connection or		|											  | 
-| hardware licenses								|											  | 
-
+| There can be a lot of pain, because of dependencies.				| Assimbly depends on Camel, but is like Assimbly self, open source. A big community and knowledge and support is. So if you need the be dependable, it better is something rock-solid |
+| One of the worst is a dependency on people. For example only one guy can adjust the intgration moduele or has enough expertise. What if this person leaves the company or hit by a bus?| 		  |	
+| Another is dependencies on certain technologies, like OS, application or middleware. This make it hard to migrate			| 			  | 
+| Third is dependencies on license restrications This can hold back to add a connection or hardware licenses. Because you pay per connection or core | |				
 
 ### 6. Access & Audits
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| The integration module is somewhere on a		| Remotely accessible from any browser		  |
-| server.										| including audits. 						  |
-| You need to have access on this machine to 	| 											  |	
-| perform command line functions				| 							  				  |	 
-| When something happesn, it takes time to		| 		  									  | 
-| log in (if you have access). And it's hard	|								 			  | 
-| to find out who did what						|											  | 
+| The integration module is somewhere on a server. You need to have access on this machine to perform command line functions. When something happesn, it takes time to log in (if you have access). And it's hard	to find out who did what			| Remotely accessible from any browser, including audits.	  |
 
 ### 7. oversight 
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| All connections are spread over the landscape	| Central management and statistics			  |
-| There is no oversight of what is running.		| 					 						  |
-| Maybe there is middleware, but the connections| 											  |	
-| stay spaghetti								| 							  				  |	 
-| Als there is no clear view on load or errors.	| 							  				  |	 
+| All connections are spread over the landscape. There is no oversight of what is running. Maybe there is middleware, but the connections stay spaghetti.| Central management and statistics			  |
+| Also there is no clear view on load or errors.	| 							  				  
 
 ### 8. Ease of use 
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| Manual configuration are time consuming and	| Intuitive GUI								  |
-| error prone. There is no input validation		| 					 						  |
-| or if worse code and deploy 					| 											  |	
+| Manual configuration are time consuming and error prone. There is no input validation	| Intuitive GUI. Or even worse code and deploy :)								  |
 
 ....
 
