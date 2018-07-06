@@ -87,7 +87,7 @@ When clicking on the name of flow in the main page you get a view of the flow co
 
 **4) REST API**
 
-The REST API can be called. For this four resources need to be call, namely flow, from endpoint, to endpoint and error endpoint.
+The REST API can be called. For this four resources need to be called, namely: flow, from endpoint, to endpoint and error endpoint.
 
 ## Running a flow
 
