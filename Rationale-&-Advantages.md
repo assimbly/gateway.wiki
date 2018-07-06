@@ -68,31 +68,21 @@ When there are so many ways to connect applications and middleware with each oth
 
 ### 2. Runtime  
 
-| Pain	     	           					| Pain           							  |
+| Pain	     	           				|Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| So there is integration module, but one that only | Multiple instances in one gateway	  |
-| works with one running flow. If there are multiple	| 			  |
-| instances needed, everytime a new one needs to	|											  |	
-| be created/started.									  
- 
+| So there is integration module, but one that only works with one running flow. If there are multiple instances in one gateway	instances needed, everytime a new one needs to be created/started.| Multiple instances run in one gateway.  |
 
 ### 3. Only the basics  
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| So the basic stuff works, but what about | Scalability, fault tolerance, security	  |
-| scalability, fault tolerance, security.	| are build-in											  |
+| So the basic stuff works, but what about scalability, fault tolerance, security.| Scalability, fault tolerance, security are build-in. |
   
 ### 4. Expandability  
  
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| The custom module works with some technologies| Technology adapts to business needs		  |
-| but now the project want something else. This	| 								  |
-| isn't supported and the project should adjust	|											  |	
-| to the connection available technology		|											  | 
-
-### 5. Dependencies
+| The custom module works with some technologies, but now the project want something else. This	isn't supported and the project should adjust to the connection available technology		| Technology adapts to business needs 		  ### 5. Dependencies
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
