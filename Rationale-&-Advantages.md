@@ -42,7 +42,7 @@ It's almost impossible to support all kind of protocols and technologies (that m
 
 ## Ways to connect
 
-Even when using these integration frameworks to bridge the gap between systems, things can get quickly out of control. Often you still need to code a lot. And even when you have central middleware platform there are many ways to get the data from and to the platform. For example:
+Even when using integration frameworks to bridge the gap between systems, the number of connections can get quickly out of control. Often you still need to code a lot. And even when you have central middleware platform there are many ways to get the data from and to the platform. For example:
 
 1. A service on the middleware platform (ESB service)
 2. A web service on the middleware platform (SOAP/REST)
@@ -54,7 +54,9 @@ Even when using these integration frameworks to bridge the gap between systems, 
 
 Maybe some components support multiple ways of connecting, but mostly not all. The end result are multiple ways to connect, spread over the entire application landscape. Each component is configured and managed separately.
 
-## Pain
+## Pain and gains
+
+When there many way to connect to applications and middleware there are a lot pains. Hereunder are some of them list, together with the gain when using Assimbly gateway.
 
 ### 1. Reinventing the wheel 
 
