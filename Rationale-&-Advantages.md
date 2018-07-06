@@ -42,12 +42,12 @@ It's almost impossible to support all kind of protocols and technologies (that m
 
 ## Ways to connect
 
-Even when using these integration frameworks to bridge the gap between systems things can get out of control and you can still code a lot. And even when you have central middleware platform there are many way to get the data from and to the platform. For example:
+Even when using these integration frameworks to bridge the gap between systems, things can get quickly out of control. Often you still need to code a lot. And even when you have central middleware platform there are many ways to get the data from and to the platform. For example:
 
 1. A service on the middleware platform (ESB service)
 2. A web service on the middleware platform (SOAP/REST)
 3. A web service/API gateway standalone (SOAP/REST)
-4. A module directly into the application which handles integration
+4. A module directly build into the application which handles integration
 5. A script on the application server
 6. A programm (for example based on Apache Camel)
 7. An adapter
@@ -60,43 +60,48 @@ Maybe some components support multiple ways of connecting, but mostly not all. T
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| Every time a new project or new technology	| Every connection is created the same way.	  |
-|things are done differently. The connector		|											  |
+| Every time a new project or new technology appears,	| Every connection is created the same way.	  |
+|things are done differently. The available connector		|											  |
 |only works with a limited set of technologies.	|											  |	
 | Result are multiple ways of connecting		|											  | 
 | applications with each other or middleware	|											  |
 | platform.										|											  |
+
+### 2. Runtime  
+
+| Pain	     	           					| Pain           							  |
+| --------------------------------------------- |---------------------------------------------|
+| So there is integration module, but one that only | Multiple instances in one gateway	  |
+| works with one running flow. If there are multiple	| 			  |
+| instances needed, everytime a new one needs to	|											  |	
+| be created/started.									  
  
 
-### 2. Only the basics  
+### 3. Only the basics  
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| So there is integration module, but that only | Scalability, fault tolerance, security	  |
-| works with one flow. If there are multiple	| are build-in											  |
-| instances needed everytime a new one needs to	|											  |	
-| be started.									|											  | 
-| So the basic stuff works, but what about		|											  |
-| scalability, fault tolerance, security.		|											  |
+| So the basic stuff works, but what about | Scalability, fault tolerance, security	  |
+| scalability, fault tolerance, security.	| are build-in											  |
   
-### 3. Expandability  
+### 4. Expandability  
  
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| The custon module works with some technologies| Technology adapts to business needs		  |
+| The custom module works with some technologies| Technology adapts to business needs		  |
 | but now the project want something else. This	| 								  |
 | isn't supported and the project should adjust	|											  |	
 | to the connection available technology		|											  | 
 
-### 4. Dependencies
+### 5. Dependencies
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
 | There can be a lot of pain, because of		| Assimbly depends on Camel, but this is	  |
 | dependencies.									| like Assimbly self, open source. A big	  |
-| One of the worst is dependence on people. Only| community and knowledge and support		  |	
-| one guy can adjust it or has the expertise.	| is available.								  | 
-| What if this person isn't there anymore		| So if you need the be dependable, it		  | 
+| One of the worst is a dependency on people. For example only| community and knowledge and support		  |	
+| one guy can adjust the intgration moduele or has enough expertise.	| is available.								  | 
+| What if this person leaves the company or hit by a bus?		| So if you need the be dependable, it		  | 
 | Another is dependencies on certain			| better is something rock-solid			  | 
 | technologies, like OS, application or			|											  | 
 | middleware. This make it hard to migrate		|											  | 
@@ -105,7 +110,7 @@ Maybe some components support multiple ways of connecting, but mostly not all. T
 | hardware licenses								|											  | 
 
 
-### 4. Access & Audits
+### 6. Access & Audits
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
@@ -117,7 +122,7 @@ Maybe some components support multiple ways of connecting, but mostly not all. T
 | log in (if you have access). And it's hard	|								 			  | 
 | to find out who did what						|											  | 
 
-### 5. oversight 
+### 7. oversight 
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
@@ -127,7 +132,7 @@ Maybe some components support multiple ways of connecting, but mostly not all. T
 | stay spaghetti								| 							  				  |	 
 | Als there is no clear view on load or errors.	| 							  				  |	 
 
-### 6. Ease of use 
+### 8. Ease of use 
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
