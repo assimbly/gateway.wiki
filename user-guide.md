@@ -77,9 +77,9 @@ The default way to create a new flow is to use the wizard.
 * Fill in the Error endpoint. This works the same as for the from and to endpoint. The error endpoint is the destination if something goes wrong.
 * Save the flow.
 
-**2) Import from Live mode**
+**2) Import from Editor mode**
 
-In the live mode users can try a flow within a text editor. If the gateway restarts this flow isn't available anymore. However you save a flow to the database, so it will be added to the main page.
+In the Editor mode users can try a flow within a text editor. If the gateway restarts this flow isn't available anymore. However you save a flow to the database, so it will be added to the main page.
 
 **3) Clone**
 
