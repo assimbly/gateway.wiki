@@ -113,9 +113,7 @@ When there are so many ways to connect applications and middleware with each oth
 | --------------------------------------------- |---------------------------------------------|
 | Manual configuration are time consuming and error prone. There is no input validation	or even worse you need to code and deploy everytime :) | Intuitive GUI. 							  |
 
-....
-
 
 ## One way to connect
 
-No matter how you're integration is setup, Assimbly acts as one way to connect application to the preferred integration in a reliable and easy way. You're not dependent on that way. For example when changing the broker you can change gateway to connect to that broker.
+No matter how you're integration is setup, Assimbly acts as one way to connect application to the preferred integration in a reliable and easy way. You're not dependent on that way. For example when changing the broker you can change gateway to connect to that broker. Besides Assimble is extensible with new components.
