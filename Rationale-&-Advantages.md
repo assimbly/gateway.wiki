@@ -64,8 +64,7 @@ When there are so many ways to connect applications and middleware with each oth
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| Every time a new project or new technology appears, things are done differently. The available connector only works with a limited set of technologies. Result are multiple ways of connecting applications with each other or middleware platform. 
-| Every connection is created the same way.	  |
+| Every time a new project or new technology appears, things are done differently. The available connector only works with a limited set of technologies. Result are multiple ways of connecting applications with each other or middleware platform.| Every connection is created the same way.	  |
 
 ### 2. Runtime  
 
