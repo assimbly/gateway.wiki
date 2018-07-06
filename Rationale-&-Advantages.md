@@ -58,31 +58,32 @@ Maybe some components support multiple ways of connecting, but mostly not all. T
 
 ## Pain and gains
 
-When there are so many ways to connect applications and middleware with each other there are a lot pains. Hereunder are some of them listed, together with the gains when using Assimbly gateway.
+When there are so many ways to connect applications and middleware with each other there are also a lot pains. Hereunder are some of them listed, together with the gains when using Assimbly gateway.
 
 ### 1. Reinventing the wheel 
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| Every time a new project or new technology appears, things are done differently. The available connector only works with a limited set of technologies. Result are multiple ways of connecting applications with each other or middleware platform.| Every connection is created the same way.	  |
+| Every time when a new project or new technology appears, things are done differently. The available connectors only works with a limited set of technologies. Result are multiple ways of connecting applications with each other or middleware platform.| Every connection is created the same way.	  |
 
-### 2. Runtime  
-
-| Pain	     	           				|Gain           							  |
+### 2. Expandability  
+ 
+| Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| So there is integration module, but one that only works with one running flow. If there are multiple instances in one gateway	instances needed, everytime a new one needs to be created/started.| Multiple instances run in one gateway.  |
+| The custom module works with some technologies, but now the project want something else. This	isn't supported and the project should adjust to the connection available technology		| Technology adapts to business needs. 	|	  
 
 ### 3. Only the basics  
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| So the basic stuff works, but what about scalability, fault tolerance, security.| Scalability, fault tolerance, security are build-in. |
+| So the basic stuff works, but what about scalability, fault tolerance, security?| Scalability, fault tolerance, security are build-in. |
   
-### 4. Expandability  
- 
-| Pain	     	            					| Gain           							  |
+### 4. Runtime  
+
+| Pain	     	           				|Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| The custom module works with some technologies, but now the project want something else. This	isn't supported and the project should adjust to the connection available technology		| Technology adapts to business needs. 	|	  
+| So there is an integration module available, but one that only works with one running flow. If there are multiple instances, everytime a new instance needs to be created/started.| Multiple instances run in one gateway.  |
+
 
 ### 5. Dependencies
 
@@ -110,7 +111,7 @@ When there are so many ways to connect applications and middleware with each oth
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| Manual configuration are time consuming and error prone. There is no input validation	| Intuitive GUI. Or even worse code and deploy :)								  |
+| Manual configuration are time consuming and error prone. There is no input validation	or even worse you need to code and deploy everytime :) | Intuitive GUI. 							  |
 
 ....
 
