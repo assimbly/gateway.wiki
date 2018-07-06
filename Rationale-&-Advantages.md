@@ -18,7 +18,9 @@ So one custom module needs to be created, so what the problem?
 
 ## More posibillities
 
-Now we have two systems and one type of message. What when there is another system that manage data like articles and prices. This data should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to an analytics platform. With every messagetype, every system, more possibilities arrise. In the first example we have only one flow, but in second example we already have 11 flows.
+Now we have two systems and one type of message. What when there is another system that manage data like articles and prices. This data should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to an analytics platform. 
+
+With every messagetype, every system, more possibilities arrise. In the first example we have only one flow, but in second example we already have 11 flows.
 
 More systems, more message types mean more possible flows. It's impossible (and just too much work) to create custom modules every time. Besides using file shares aren't safe and don't scale.
 
@@ -34,9 +36,9 @@ and
 
 ## In practice
 
-In practice  a lot of applications have no or only one way to connect to the outside world. This can be SFTP, a database table, a webservice, a broker and so on. There also can be numerous way to connect to the middleware platform. If for example a broker used, it can be a MQTT broker, a JMS Broker, a Pub-Sub Broker, an AMQP broker and so on. The way to connect also depends on the specific implementation of that technology.
+In practice  a lot of applications have no or only one way to connect to the outside world. This can be SFTP, a database table, a webservice, a broker and so on. There also can be numerous way to connect to the middleware platform. If for example a broker used, it can be a MQTT broker, a JMS Broker, a Pub-Sub Broker, an AMQP broker etc. The way to connect also depends on the specific implementation of that technology.
 
-It's almost impossible to support all kind of protocols and technologies (that may not even exist). There are fortunately several projects which focus on connecting these technologies. In the Java world, most common are [Sprint Integration](https://spring.io/projects/spring-integration) and [Apache Camel](http://http://camel.apache.org/). They solve data integration problems one a data and on a infrastructural level. 
+It's almost impossible to support all kind of protocols and technologies (that may not even exist). There are fortunately several projects which focus on connecting these technologies. In the Java world, most common are [Sprint Integration](https://spring.io/projects/spring-integration) and [Apache Camel](http://http://camel.apache.org/). They solve data integration problems on a data and on a infrastructural level. 
 
 # Assimbly gateway
 
@@ -70,13 +72,13 @@ When there are so many ways to connect applications and middleware with each oth
  
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| The custom module works with some technologies, but now the project want something else. This	isn't supported and the project should adjust to the connection available technology		| Technology adapts to business needs. 	|	  
+| The custom module works with some technologies, but now the project want something else. This	isn't supported and the project should adjust the available connectors		| Technology adapts to business needs. 	|	  
 
 ### 3. Only the basics  
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| So the basic stuff works, but what about scalability, fault tolerance, security?| Scalability, fault tolerance, security are build-in. |
+| So the basic stuff works, but what about scalability, fault tolerance and security?| Scalability, fault tolerance, security are build-in. |
   
 ### 4. Runtime  
 
@@ -89,10 +91,10 @@ When there are so many ways to connect applications and middleware with each oth
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| There can be a lot of pain, because of dependencies.				| Assimbly depends on Camel, but is like Assimbly self, open source. A big community and knowledge and support is. So if you need the be dependable, it better is something rock-solid |
-| One of the worst is a dependency on people. For example only one guy can adjust the intgration moduele or has enough expertise. What if this person leaves the company or hit by a bus?| 		  |	
-| Another is dependencies on certain technologies, like OS, application or middleware. This make it hard to migrate			| 			  | 
-| Third is dependencies on license restrications This can hold back to add a connection or hardware licenses. Because you pay per connection or core | |				
+| There can be a lot of pain, because of dependencies:				| Assimbly depends on Camel, but is like Assimbly self, open source. A big community and knowledge and support is. So if you need the be dependable, it better is something rock-solid |
+| One of the worst is a dependency on people. For example only one guy can adjust the integration module. What if this person leaves the company or is hit by a bus?| 		  |	
+| Another is dependency on certain technologies, like OS, application or middleware. This make it hard to migrate			| 			  | 
+| Third are dependencies on license restrictions. This can hold back to add a connection or hardware licenses. Because you pay per connection or core | |				
 
 ### 6. Access & Audits
 
