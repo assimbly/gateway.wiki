@@ -102,7 +102,7 @@ When there are so many ways to connect applications and middleware with each oth
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| The integration module is somewhere on a server. You need to have access on this machine to perform command line functions. When something happesn, it takes time to log in (if you have access). And it's hard	to find out who did what			| Remotely accessible from any browser, including audits.	  |
+| The integration module is somewhere on a server. You need to have access on this machine to perform command line functions. When something happens, it takes time to log in (if you're lucky to have access). And it's hard	to find out who did what			| Remotely accessible from any browser, including audits.	  |
 
 ### 7. oversight 
 
