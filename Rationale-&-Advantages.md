@@ -38,7 +38,7 @@ and
 
 ## In practice
 
-In practice  a lot of applications have no or only one way to connect to the outside world. This can be SFTP, a database table, a webservice, a broker and so on. There also can be numerous way to connect to the middleware platform. 
+In practice  a lot of applications have no or only one way to connect to the outside world. This can be SFTP, a database table, a webservice, a broker and so on. With numerous applications, there are also numerous ways to connect to the middleware platform. 
 
 It's almost impossible to support all kind of protocols and technologies (that may not even exist). There are fortunately several projects which focus on connecting these technologies. In the Java world, most common are [Spring Integration](https://spring.io/projects/spring-integration) and [Apache Camel](http://http://camel.apache.org/). They solve data integration problems on a data and on a infrastructural level. 
 
@@ -46,7 +46,7 @@ It's almost impossible to support all kind of protocols and technologies (that m
 
 ## Ways to connect
 
-Even when using integration frameworks to bridge the gap between systems, the number of connections can get quickly out of control. Often you still need to code a lot. And even when you have central middleware platform there are many ways to get the data from and to the platform. 
+Even when using integration frameworks to bridge the gap between systems, the number of connections can get quickly out of control. There are many many ways to get the data from and to applications or to the middleware platform. 
 
 For example:
 
@@ -58,7 +58,7 @@ For example:
 6. A programm (for example based on Apache Camel)
 7. An adapter
 
-Maybe some components support multiple ways of connecting, but mostly not all. The end result are multiple ways to connect, spread over the entire application landscape. Each component is configured and managed separately.
+The end result: multiple ways to connect, spread over the entire application landscape.
 
 ## Pain and gains
 
