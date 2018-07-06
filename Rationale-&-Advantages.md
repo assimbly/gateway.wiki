@@ -42,10 +42,12 @@ It's almost impossible to support all kind of protocols and technologies (that m
 
 ## Ways to connect
 
-Even when using integration frameworks to bridge the gap between systems, the number of connections can get quickly out of control. Often you still need to code a lot. And even when you have central middleware platform there are many ways to get the data from and to the platform. For example:
+Even when using integration frameworks to bridge the gap between systems, the number of connections can get quickly out of control. Often you still need to code a lot. And even when you have central middleware platform there are many ways to get the data from and to the platform. 
+
+For example:
 
 1. A service on the middleware platform (ESB service)
-2. A web service on the middleware platform (SOAP/REST)
+2. A web service/API gateway on the middleware platform (SOAP/REST)
 3. A web service/API gateway standalone (SOAP/REST)
 4. A module directly build into the application which handles integration
 5. A script on the application server
@@ -56,18 +58,15 @@ Maybe some components support multiple ways of connecting, but mostly not all. T
 
 ## Pain and gains
 
-When there many way to connect to applications and middleware there are a lot pains. Hereunder are some of them list, together with the gain when using Assimbly gateway.
+When there are so many ways to connect applications and middleware with each other there are a lot pains. Hereunder are some of them listed, together with the gains when using Assimbly gateway.
 
 ### 1. Reinventing the wheel 
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| Every time a new project or new technology appears,	| Every connection is created the same way.	  |
-|things are done differently. The available connector		|											  |
-|only works with a limited set of technologies.	|											  |	
-| Result are multiple ways of connecting		|											  | 
-| applications with each other or middleware	|											  |
-| platform.										|											  |
+| Every time a new project or new technology appears, things are done differently. The available connector
+only works with a limited set of technologies. Result are multiple ways of connecting applications with each other or middleware platform.	
+| Every connection is created the same way.	  |
 
 ### 2. Runtime  
 
