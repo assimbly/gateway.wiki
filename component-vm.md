@@ -1,4 +1,5 @@
-The VM component uses the internal blocking queue from Apache Camel
+The VM component uses an in-memory blocking queue from Apache Camel. Messages are exchanged with assynchronous mechanism. 
+Note that to have sychronous behavior you need to use the Direct component.
 
 ## URI
 
