@@ -93,7 +93,7 @@ When there are so many ways to connect applications and middleware with each oth
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| There can be a lot of pain, because of dependencies:				| Assimbly depends on Camel, but is like Assimbly self, open source. A big community and knowledge and support is. So if you need the be dependable, it better is something rock-solid |
+| There can be a lot of pain, because of dependencies:				| Assimbly depends on Camel, but is like Assimbly self, open source. A big community and knowledge and support is available. So if you need the be dependable, it better is something rock-solid like Apache Camel. |
 | One of the worst is a dependency on people. For example only one guy can adjust the integration module. What if this person leaves the company or is hit by a bus?| 		  |	
 | Another is dependency on certain technologies, like OS, application or middleware. This make it hard to migrate			| 			  | 
 | Third are dependencies on license restrictions. This can hold back to add a connection or hardware licenses. Because you pay per connection or core | |				
