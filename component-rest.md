@@ -14,8 +14,8 @@ Mostly the method is "get" or "post" and path some URL
 
 ## Common options
 
-consumes 
-procuces
+* consumes 
+* produces
 
 Specifies the media type such as: text/xml or application/json
 
