@@ -14,7 +14,7 @@ A webshop has another function with other business needs. That's why its data mo
 
 What mostly is done that in one of the applications some custom module is created. This module acts as a bridge between the two data models. 
 
-Another aspect is that the data needs to be transported from one application to another. In this case the CRM could have a daily export to a directory (a fileshare on the webshop server). The custom module of the webshop can now import the exported data into its database.
+Another aspect is that the data needs to be transported from one application to another. In this case the CRM system could have a daily export to a fileshare on the webshop server. The custom module of the webshop can now import the exported data into its database.
 
 So one custom module and a fileshare needed to be created, so what the problem?
 
@@ -86,7 +86,7 @@ When there are so many ways to connect applications and middleware with each oth
 
 | Pain	     	           				|Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| So there is an integration module available, but one that only works with one running flow. If there are multiple instances, every time a new instance needs to be created/started.| Multiple instances run in one gateway.  |
+| So there is an integration module available, but one that only works with one running flow. If there are multiple instances, every time a new instance needs to be created/started.| Multiple instances (flows) run in one gateway.  |
 
 
 ### 5. Dependencies
