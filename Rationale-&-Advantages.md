@@ -18,7 +18,7 @@ Another aspect is that the data needs to be transported from one application to 
 
 So one custom module and a fileshare needed to be created, so what the problem?
 
-## More posibillities
+## More possibilities
 
 In our example we have two systems and one type of message. What when there is another system that manage data like articles and prices. This data should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to an analytics platform. 
 
@@ -28,19 +28,19 @@ More systems, more message types mean more possible flows. It's impossible (and 
 
 ## Middleware platform
 
-To have one way of exchanging data we let all flows pass through a middleware platform. This platform can route the data and transform the data to the datamodel of the consuming application. Now we don't need 
+To have one way of exchanging data we let all flows pass through a middleware platform. This platform can route the data and transform the data to the datamodel of the consuming application. Now we don't need: 
 
-1. custom code in the application 
+1. Custom code in the application 
 
 and 
 
-2. we only need to connect to one middleware platform. 
+2. We only need to connect to one middleware platform. 
 
 ## In practice
 
 In practice  a lot of applications have no or only one way to connect to the outside world. This can be SFTP, a database table, a webservice, a broker and so on. With numerous applications, there are also numerous ways to connect to the middleware platform. 
 
-It's almost impossible to support all kind of protocols and technologies (that may not even exist). There are fortunately several projects which focus on connecting these technologies. In the Java world, most common are [Spring Integration](https://spring.io/projects/spring-integration) and [Apache Camel](http://http://camel.apache.org/). They solve data integration problems on a data and on a infrastructural level. 
+It's almost impossible to support all kind of protocols and technologies (that may not even exist). There are fortunately several projects which focus on connecting these technologies. In the Java world, most common are [Spring Integration](https://spring.io/projects/spring-integration) and [Apache Camel](http://http://camel.apache.org/). They solve data integration problems on a data and on an infrastructural level. 
 
 # Assimbly gateway
 
@@ -55,20 +55,20 @@ For example:
 3. A web service/API gateway standalone (SOAP/REST)
 4. A module directly build into the application which handles integration
 5. A script on the application server
-6. A programm (for example based on Apache Camel)
+6. A program (for example based on Apache Camel)
 7. An adapter
 
 The end result: multiple ways to connect, spread over the entire application landscape.
 
 ## Pain and gains
 
-When there are so many ways to connect applications and middleware with each other there are also a lot pains. Hereunder are some of them listed, together with the gains when using Assimbly gateway.
+When there are so many ways to connect applications and middleware with each other there are also a lot of pains. Hereunder are some of them listed, together with the gains when using Assimbly gateway.
 
 ### 1. Reinventing the wheel 
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| Every time when a new project or new technology appears, things are done differently. The available connectors only works with a limited set of technologies. Result are multiple ways of connecting applications with each other or middleware platform.| Every connection is created the same way.	  |
+| Every time when a new project or new technology appears, things are done differently. The available connectors only works with a limited set of technologies. Result is multiple ways of connecting applications with each other or middleware platform.| Every connection is created the same way.	  |
 
 ### 2. Expandability  
  
@@ -86,7 +86,7 @@ When there are so many ways to connect applications and middleware with each oth
 
 | Pain	     	           				|Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| So there is an integration module available, but one that only works with one running flow. If there are multiple instances, everytime a new instance needs to be created/started.| Multiple instances run in one gateway.  |
+| So there is an integration module available, but one that only works with one running flow. If there are multiple instances, every time a new instance needs to be created/started.| Multiple instances run in one gateway.  |
 
 
 ### 5. Dependencies
@@ -115,9 +115,9 @@ When there are so many ways to connect applications and middleware with each oth
 
 | Pain	     	            					| Gain           							  |
 | --------------------------------------------- |---------------------------------------------|
-| Manual configuration are time consuming and error prone. There is no input validation	or even worse you need to code and deploy everytime :) | Intuitive GUI. 							  |
+| Manual configuration are time-consuming and error prone. There is no input validation	or even worse you need to code and deploy every time :) | Intuitive GUI. 							  |
 
 
 ## One way to connect
 
-No matter how your integration is setup, Assimbly acts as _one way_ to connect applications in a reliable and easy way. Without dependencies, you're more flexible for change. For example when changing the broker you can configure the gateway to connect to the new broker. Besides Assimbly is extensible with new components. In short it makes your integrations agile.
+No matter how your integration is set up, Assimbly acts as _one way_ to connect applications in a reliable and easy way. Without dependencies, you're more flexible for change. For example when changing the broker you can configure the gateway to connect to the new broker. Besides Assimbly is extensible with new components. In short, it makes your integration agile.
