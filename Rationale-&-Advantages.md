@@ -4,25 +4,25 @@ Logic get you from A to B, imagination get you everywhere (Einstein)
 
 When you want to integrate two systems, you soon find out that integration was an afterthought. This is because applications are designed with one main function in mind. For example an application created for customer relation management is designed around managing customers.
 
-The designer creates a datamodel that matches exactly the needed business functionality. All technological components like the database and code are derived from this main function. Mostly the focus is on one interface: The user interface. 
+The designer creates a datamodel that matches exactly the needed business functionality. All technological components like the database and code are derived from this main function. Mostly the focus is hereby on one interface: The user interface. 
 
 This is all logical, but what if another application needs some customer related data as well?
 
 ## When it's still easy...
 
-A webshop has another function with other business needs. That's why its data model is completely different than that of the CRM system. Now both have no well defined data interface, so how do we exchange data?
+A webshop has another function with other business needs. That's why its data model is completely different from the CRM system. Now both have no well-defined data interface, so how do we exchange data?
 
 What mostly is done that in one of the applications some custom module is created. This module acts as a bridge between the two data models. 
 
 Another aspect is that the data needs to be transported from one application to another. In this case the CRM could have a daily export to a directory (a fileshare on the webshop server). The custom module of the webshop can now import the exported data into its database.
 
-So one custom module needs to be created, so what the problem?
+So one custom module and a fileshare needed to be created, so what the problem?
 
 ## More posibillities
 
-Now we have two systems and one type of message. What when there is another system that manage data like articles and prices. This data should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to an analytics platform. 
+In our example we have two systems and one type of message. What when there is another system that manage data like articles and prices. This data should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to an analytics platform. 
 
-With every messagetype, every system, more possibilities arrise. In the first example we have only one flow, but in second example we already have 11 flows.
+With every messagetype, every system, more possibilities arise. In the first example we have only one flow, but in second example we already have 11 flows.
 
 More systems, more message types mean more possible flows. It's impossible (and just too much work) to create custom modules every time. Besides using file shares aren't safe and don't scale.
 
