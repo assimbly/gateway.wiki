@@ -1,0 +1,36 @@
+The FTP component send messages to or receives messages from an FTP Server.
+
+## URI
+
+host/directoryName
+
+or 
+
+host:port/directoryName
+
+or 
+
+username@host/directoryName
+
+## URI Examples
+
+`server/order`
+
+## Common options
+
+Example of most common options:
+
+username=johndoe (this option isn't needed when using the URI: username@server/directory) 
+password=secret
+delete=true (Will delete file on FTP server after consuming)
+
+
+For enabling scheduling you can use the following options:
+
+scheduler=quartz2
+scheduler.cron=0/2+*+*+*+*+?
+
+This wil read a file every two seconds
+
+For all options, see
+[Camel documentation](https://github.com/apache/camel/blob/master/components/camel-http4/src/main/docs/ftp-component.adoc)
