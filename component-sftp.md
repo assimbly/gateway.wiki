@@ -1,4 +1,4 @@
-The SFTP component send messages to or receives messages from an FTP Server.
+The SFTP component send messages to or receives messages from an SFTP Server.
 
 ## URI
 
