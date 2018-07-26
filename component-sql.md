@@ -14,6 +14,11 @@ or
 
 `insert into order(orderid,amout) values (1,1000)`
 
+
+## Service
+
+In order to make a connection to the database you first need to create a service of type "[JDBC connection](https://github.com/assimbly/gateway/wiki/service-jdbc)". This service is required.".
+
 ## Common options
 
 For all options, see
