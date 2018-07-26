@@ -14,9 +14,11 @@ for a queue named 'order' you must include the topic: prefix
 
 `topic:order`
 
-## Connection
+## Service
 
-In order to make a connection to a running broker there are two options. Either you choose a broker gateway which started an embedded ActiveMQ broker. Then no connection is needed. If you are connection to a remote ActiveMQ Broker you first need to create a service of type "Active MQ connection".
+In order to make a connection to a running broker there are two options. Either you choose a broker gateway which started an embedded ActiveMQ broker. Then no service (connection) is needed. 
+
+If you are connection to a remote ActiveMQ Broker you first need to create a service of type "[ActiveMQ connection](https://github.com/assimbly/gateway/wiki/service-activemq)". This service is then required.".
 
 ## Common options
 
