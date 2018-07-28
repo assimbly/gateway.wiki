@@ -10,7 +10,7 @@ Assimbly is an open source initiative to create modular integration components w
 
 The gateway lets you send data messages between endpoints (a flow). The purpose of Assimbly is to connect these endpoints with the help of a webgui. Mostly one of these points is always the same (for example a broker or FTP server) and the other endpoint varies.
 
-On the background Apache Camel does the actual work. Assimbly only implements the point-to-point(s) intergration pattern of Camel. So if data only needs to transfered it can connect any supported endpoint by the Assimbly Connector directly.
+On the background Apache Camel does the actual work. Assimbly only implements the point-to-point(s) intergration pattern of Camel. So if data only needs to transfered it can connect any supported endpoint by the [Assimbly Connector](https://github.com/assimbly/connector) directly.
 
 # Why Assimbly Gateway?
 
