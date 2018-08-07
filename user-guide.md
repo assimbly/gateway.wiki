@@ -6,10 +6,10 @@ work in progress...
 
 _Prerequisites_:
 
+The standalone version only needs Java (JRE). For the MySQL version you need to have an instance of MySQL running with a schema 'gateway'.
+
 * [Java Runtime](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 8+
 * [MySql](https://dev.mysql.com/downloads/installer/) 
-
-The standalone version only needs Java (JRE). For the MySQL version you need to have an instance of MySQL running with a schema 'gateway'.
 
 _Download_:
 
