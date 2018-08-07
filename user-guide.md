@@ -40,30 +40,32 @@ Use the button "Create new gateway".
 
 ## Gateway
 
-A gateway generally have two characteristics:
+A message gateway generally have the following characteristics:
 
-1. link: it's a link between two technologies, allow them to share information and bypass certain protocols.
+1. link: it's a link between endpoints, allow them to share information and bypass certain protocols.
 2. portal: it's a point of accesss.
+3. message: Messages are central. Messages mostly have a payload (for example XML) and some headers.
 
-Assimbly gateway tries to fullfill both characteristics as it acts as a portal for multiple links called flows. It can act as portal for any kind of system (mostly application).
+Assimbly gateway tries to fullfill these characteristics as it acts as a portal for one ore more endpoints. These endpoints are for example an application, a broker or a location. Endpoints that are linked together form a flow. Between the endpoint messages are flowing. 
 
-
+A gateway has the following fields:
 
 * **Name** The name of the gateway.
 
-In general you choose the name where it act like a portal for. For example the name of an application. However you free to give it any name you like. This name is displayed on the flows page.
+In general you choose here the name where the gateway acts like a portal for. For example the name of an application. However you free to give it any name you like. This name is displayed on the flows page.
 
 * **Type** Currently you can choose between two types of gateways:
 
     1. Adapter
     2. Broker
 
-In the first option Assimbly acts as an adapter between two points. Assimbly is thus a gateway to an external resource. For example a remote SFTP server or a remote broker.
+In the first option Assimbly flows acts as an adapter between two points. Assimbly is thus a gateway to an external resource. For example a remote SFTP server or a remote broker.
 
 In the second option an embedded ActiveMQ broker is started when the gateway starts. Assimbly is then a gateway for an internal resource.
 
-* **Environment** The name of your environment. This can be any name, like _test1_
-* **Stage** The stage of the environment in a DTAP street, like _test_ or _production_.
+* **Environment** The name of your environment. This is mostly how the environment at this stage is called, like _test1_. If you don't have a name, make the name the same as the stage.
+
+* **Stage** The stage of the environment in a DTAP street: _development_, _test_, _acceptance_, _production_.
 * **Default endpoint** Here you can choose the default components for from (source), to (destination) and error. For example when you want to use SFTP as a gateway, you can choose that component. 
 
 In case you don't know, just choose "FILE". the component can always be changed during configuration of a flow.
