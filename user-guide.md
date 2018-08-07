@@ -48,11 +48,11 @@ A message gateway generally has the following characteristics:
 
 Assimbly gateway tries to fullfill these characteristics as it acts as a portal for one ore more endpoints. These endpoints are for example an application, a broker or a location. Endpoints that are linked together form a flow. Between the endpoint messages are flowing. 
 
-A gateway has the following fields:
+_A gateway has the following fields:_
 
 * **Name** The name of the gateway.
 
-In general you choose here the name where the gateway acts like a portal for. For example the name of an application. However you free to give it any name you like. This name is displayed on the flows page.
+Choose here the name where the gateway acts like a portal for. For example the name of an application. However you're free to give it any name you like. This name is displayed on the flows page.
 
 * **Type** Currently you can choose between two types of gateways:
 
