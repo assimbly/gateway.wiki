@@ -34,11 +34,25 @@ To use another port:
 
 On first login you can use username/password: admin/admin
 
-After login the main page (flows) opens. However you not create flows yet. First a _Gateway_ needs to be created. Use the button "Create new gateway". 
+After login the main page (flows) opens. However you can't create flows yet. This because a _Gateway_ needs to be created first. 
 
-A popup opens where you can set the fields:
+Use the button "Create new gateway". 
+
+## Gateway
+
+A gateway generally have two characteristics:
+
+1. link: it's a link between two technologies, allow them to share information and bypass certain protocols.
+2. portal: it's a point of accesss.
+
+Assimbly gateway tries to fullfill both characteristics as it acts as a portal for multiple links called flows. It can act as portal for any kind of system (mostly application).
+
+
 
 * **Name** The name of the gateway.
+
+In general you choose the name where it act like a portal for. For example the name of an application. However you free to give it any name you like. This name is displayed on the flows page.
+
 * **Type** Currently you can choose between two types of gateways:
 
     1. Adapter
@@ -46,11 +60,14 @@ A popup opens where you can set the fields:
 
 In the first option Assimbly acts as an adapter between two points. Assimbly is thus a gateway to an external resource. For example a remote SFTP server or a remote broker.
 
-In the second option an embedded ActiveMQ broker is started when the gateway starts. Assimbly is then gateway for an internal resource.
+In the second option an embedded ActiveMQ broker is started when the gateway starts. Assimbly is then a gateway for an internal resource.
 
 * **Environment** The name of your environment. This can be any name, like _test1_
-* **Stage** The stage of the environment, like test or production.
-* **Default endpoint** Here you can choose the default components for from (source), to (destination) and error. For example when you want to use SFTP as a gateway, you can choose that component. In case you don't know, just choose "FILE". the default can always be changed during configuration of a flow.
+* **Stage** The stage of the environment in a DTAP street, like _test_ or _production_.
+* **Default endpoint** Here you can choose the default components for from (source), to (destination) and error. For example when you want to use SFTP as a gateway, you can choose that component. 
+
+In case you don't know, just choose "FILE". the component can always be changed during configuration of a flow.
+
 
 ## What is a flow?
 
