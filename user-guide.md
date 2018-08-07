@@ -40,7 +40,7 @@ Use the button "Create new gateway".
 
 ## Gateway
 
-A message gateway generally have the following characteristics:
+A message gateway generally has the following characteristics:
 
 1. link: it's a link between endpoints, allow them to share information and bypass certain protocols.
 2. portal: it's a point of accesss.
