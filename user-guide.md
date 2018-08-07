@@ -36,7 +36,7 @@ On first login you can use username/password: admin/admin
 
 After login the main page (flows) opens. However you can't create flows yet. This because a _Gateway_ needs to be created first. 
 
-Use the button "Create new gateway". 
+Use the button "Create new gateway". This will opens a popup where all basic configuration can be filled in. In next paragraph the gateway and its fields are explained in more details. 
 
 ## Gateway
 
