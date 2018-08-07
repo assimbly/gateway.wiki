@@ -34,9 +34,9 @@ To use another port:
 
 On first login you can use username/password: admin/admin
 
-After login the main page (flows) opens. However you can't create flows yet. This because a _Gateway_ needs to be created first. 
+After login the main page (flows) opens. However you can't create flows yet. This because a _Gateway_ needs to be configured first. 
 
-Use the button "Create new gateway". This will opens a popup where all basic configuration can be filled in. In the next paragraph the gateway and its fields are explained in more detail. 
+Use the button "Create gateway". This will opens a popup where all basic configuration can be filled in. In the next paragraph the gateway and its fields are explained in more detail. 
 
 ## Gateway
 
