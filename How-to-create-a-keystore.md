@@ -39,6 +39,9 @@ Below is an example how to create a keystore and import a certificate with keyto
 
         ``(RETURN if same as keystore password):``
 
+Save your keystore password in your favorite password manager!
+
+
 ## Part 2: Import the certificate 		
 		
 C:\Program Files\Java\jdk1.8.0_144\bin>keytool -import -alias client2 -file "C:\Users\user\certificate2.crt" -keystore clientkeystore
