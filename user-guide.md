@@ -159,6 +159,7 @@ At the maintainance page you set a flow into maintainance mode. Choose the time 
 
 `<code>
 
+
   <configuration>
 
 	<!-- Mandatory fields -->
@@ -186,6 +187,7 @@ At the maintainance page you set a flow into maintainance mode. Choose the time 
 	</log>
 
    </configuration>
+
 
 </code>`
 
