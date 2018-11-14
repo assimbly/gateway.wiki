@@ -40,8 +40,11 @@ scheduler.cron=0/2+*+*+*+*+?
 
 This wil read a file every two seconds. For more on cron expression, see [https://www.freeformatter.com/cron-expression-generator-quartz.html](https://www.freeformatter.com/cron-expression-generator-quartz.html)
 
-For all options, see
+### References
+
+Check [Filezilla](https://filezilla-project.org/) for a FTP server with FTPS support.
+
+for all options:
 
 [Camel documentation](https://github.com/apache/camel/blob/master/components/camel-ftp/src/main/docs/ftps-component.adoc)
 
-Check [Filezilla](https://filezilla-project.org/) for a FTP server with FTPS support.
