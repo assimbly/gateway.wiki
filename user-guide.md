@@ -157,7 +157,7 @@ At the maintainance page you set a flow into maintainance mode. Choose the time 
 3) Rename winsw file WinSW.NET4 to "gateway.exe"
 4) Create a configuration XML file:
 
-`
+`<code>
 
   <configuration>
 
@@ -187,7 +187,7 @@ At the maintainance page you set a flow into maintainance mode. Choose the time 
 
    </configuration>
 
-`
+</code>`
 
 5) Open CMD as administrator and cd to the gateway directory then use following command:
    
