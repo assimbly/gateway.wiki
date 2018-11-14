@@ -4,6 +4,7 @@ Assimbly supports the following components:
 * [DIRECT](https://github.com/assimbly/gateway/wiki/component-direct)
 * [FILE](https://github.com/assimbly/gateway/wiki/component-file)
 * [FTP](https://github.com/assimbly/gateway/wiki/component-ftp)
+* [FTP](https://github.com/assimbly/gateway/wiki/component-ftps)
 * [HTTP4](https://github.com/assimbly/gateway/wiki/component-http4)
 * [NETTY4](https://github.com/assimbly/gateway/wiki/component-netty4)
 * [KAFKA](https://github.com/assimbly/gateway/wiki/component-kafka)
