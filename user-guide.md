@@ -157,40 +157,22 @@ At the maintainance page you set a flow into maintainance mode. Choose the time 
 3) Rename winsw file WinSW.NET4 to "gateway.exe"
 4) Create a configuration XML file:
 
-`<code>
-
-
-  <configuration>
-
+```xml
+ <configuration>
 	<!-- Mandatory fields -->
-
 	<id>assimbly-gateway</id>
-
 	<name>Assimbly Gateway</name>
-
 	<description>Message gateway</description>
-
 	<executable>java</executable>
-
 	<!-- Optional fields. For all options check: https://github.com/kohsuke/winsw -->
-
-        <arguments>-Dserver.port=8090 -jar "gateway.war"</arguments>	
-
+    <arguments>-Dserver.port=8090 -jar "gateway.war"</arguments>	
 	<startmode>Automatic</startmode>
-
 	<logpath>%BASE%\logs</logpath>
-
 	<log mode="roll-by-time">
-
 	  <pattern>yyyyMMdd</pattern>
-
 	</log>
-
-   </configuration>
-
-
-</code>`
-
+ </configuration>
+```
 5) Open CMD as administrator and cd to the gateway directory then use following command:
    
          gateway.exe install
