@@ -158,6 +158,7 @@ At the maintainance page you set a flow into maintainance mode. Choose the time 
 4) Create a configuration XML file:
 
 `
+
   <configuration>
 
 	<!-- Mandatory fields -->
@@ -185,6 +186,7 @@ At the maintainance page you set a flow into maintainance mode. Choose the time 
 	</log>
 
    </configuration>
+
 `
 
 5) Open CMD as administrator and cd to the gateway directory then use following command:
