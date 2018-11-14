@@ -24,7 +24,7 @@ username=johndoe (this option isn't needed when using the URI: username@server/d
 password=secret
 delete=true (Will delete file on FTPS server after consuming)
 
-Using a certificate
+### Using a certificate
 
 Nowadays mostly (explicit)TLS is used. For this you can use the following options:
 
