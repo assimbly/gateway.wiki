@@ -1,5 +1,7 @@
 The SonicMQ component sends messages to or receives messages from a SonicMQ broker. It is an extension on the SJMS component, so it inherits all options.
 
+Note: Because it's pure JMS implementation it doesn't support XQmessages (If just clearing a queue you can use the option allowNullBody=true)
+
 ## URI
 
 Name of queue or topic
