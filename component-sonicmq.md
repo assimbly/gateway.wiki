@@ -22,5 +22,11 @@ In order to make a connection to a running broker you first need to create a ser
 
 ## Common options
 
+When producer needs a "Reply_TO" to a temporary queue the following option need to be set:
+
+exchangePattern=InOut
+
+You may need to add this to both From and To endpoint when working with multiple queues.
+
 For all options, see
 [Camel documentation](https://github.com/apache/camel/blob/master/components/camel-jms/src/main/docs/jms-component.adoc)
