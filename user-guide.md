@@ -174,6 +174,7 @@ At the maintainance page you set a flow into maintainance mode. Choose the time 
  </configuration>
 ```
 alternatively you can use [nssm](https://nssm.cc/) to install as a service.
+
 5) Open CMD as administrator and cd to the gateway directory then use following command:
    
          gateway.exe install
