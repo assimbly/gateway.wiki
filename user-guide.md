@@ -33,9 +33,6 @@ To use a Windows service:
 
 See [How to install as a Windows Service](#How-to-install-the-gateway-as-a-Windows-Service)
 
-
-
-
 ## First login
 
 On first login you can use username/password: admin/admin
@@ -43,6 +40,31 @@ On first login you can use username/password: admin/admin
 After login the main page (flows) opens. However you can't create flows yet. This because a _Gateway_ needs to be configured first. 
 
 Use the button "Create gateway". This will opens a popup where all basic configuration can be filled in. In the next paragraph the gateway and its fields are explained in more detail. 
+
+
+## First flow
+
+After login you can immediately create a new flow by clicking on "Create flow". 
+
+A flow sends messages between two endpoints. Most basic (Hello World like) example is to create a flow that picks up files from one directory and drops them in another directory. 
+
+1. First create three directories on your local computer. For example
+
+                C:\messages\in
+                C:\messages\out
+                C:\messages\error
+
+2. Click on "Create flow" in flow page. Give the flow the name "TestFlow" and leave all general options to default
+3. Create from, to and error endpoints. All you need to do is choose the File component and put the directories in the URI field.
+
+![File Component](https://github.com/assimbly/documentation/blob/master/File_Endpoint.JPG)
+
+
+
+
+# Manuel
+
+The sections below explain Assimbly in detail.
 
 ## Gateway
 
