@@ -37,9 +37,11 @@ See [How to install as a Windows Service](#How-to-install-the-gateway-as-a-Windo
 
 On first login you can use username/password: admin/admin
 
-After login the main page (flows) opens. However you can't create flows yet. This because a _Gateway_ needs to be configured first. 
+After login the main page (flows) opens. There is allready a Gateway with the name "default" if you use the standalone version of Assimbly. This is a gateway of the type "Adapter". If you use the MySQL version you need to create a new Gateway. A Gateway can be of two types:
+1. adapter type
+2. broker type
 
-Use the button "Create gateway". This will opens a popup where all basic configuration can be filled in. In the next paragraph the gateway and its fields are explained in more detail. 
+Use the button "Create gateway" if you use the MySQL version. This will opens a popup where all basic configuration can be filled in. In the next paragraph the gateway and its fields are explained in more detail. 
 
 
 ## First flow
