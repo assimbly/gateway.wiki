@@ -203,5 +203,13 @@ alternatively you can use [nssm](https://nssm.cc/) to install as a service.
    
          gateway.exe install
 
+# Hawtio
 
+[Hawtio](https://hawt.io/) is a web console to monitor and manage Java applications.
+
+Usage:
+
+* Download the lastest app [release](https://github.com/hawtio/hawtio/releases)
+* Start Hawtio: java -jar hawtio-app-2.4.0.jar --port 8090
+* Connect to Assimbly for example: http://localhost:8080/management/jolokia
 
