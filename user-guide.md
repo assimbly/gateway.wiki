@@ -25,7 +25,7 @@ When started, the gateway can be reached at the following URL:
 
 http://localhost:8080
 
-Note that double-clicking the jar file also works, but then you need to check the log viewer (Administration --> Log viewer) to check to log. The log file "spring.log" can be default found in the user directory (for example C:\Users\username\AppData\Local\Temp\spring.log). 
+Note that double-clicking the jar file also works, but then you need to check the log viewer (Administration --> Log viewer) to check the log. The log file "spring.log" can be default found in the user directory (for example C:\Users\username\AppData\Local\Temp\spring.log on Windows). 
 
 
 To use another port: 
