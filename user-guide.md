@@ -25,16 +25,13 @@ When started, the gateway can be reached at the following URL:
 
 http://localhost:8080
 
-Note that double-clicking the jar file also works, but then you need to check the log viewer (Administration --> Log viewer) to check the log. The log file "spring.log" can be default found in the user directory (for example C:\Users\username\AppData\Local\Temp\spring.log on Windows). 
-
-
 To use another port: 
 
 * java -Dserver.port=8888 -jar gateway-[version].war
 
-To use a Windows service:
+Note 1: Assimbly can also be started by double-clicking the jar file.  The JAVA_HOME must be set the logs can only be viewed from filesystem or the GUI. See [logging](#logging).
 
-See [How to install as a Windows Service](#How-to-install-the-gateway-as-a-Windows-Service)
+Note 2: Assimbly can also be installed as Windows Service. See [How to install as a Windows Service](#How-to-install-the-gateway-as-a-Windows-Service).
 
 ## First login
 
@@ -176,6 +173,21 @@ Now in the flow configuration (or service/headers) you can use the key as variab
 ## maintainance
 
 At the maintainance page you set a flow into maintainance mode. Choose the time the flows are paused. When the timer is finished the flows are automatically started again.
+
+# Logging
+
+There are three ways to get logging of Assimbly
+
+1) Command Line: When started from command line (with java -jar) you see the log in System.out.
+2) File System: The log file of assimbly is created in de user.home directory:
+
+           ${user.home}/.assimbly/%d{yyyy-MM-dd}.assimbly.log
+
+(on Windows for example: C:\Users\username\.assimbly\2019-01-01.assimbly.log). 
+
+3) GUI. The log is also directly reachable from the browers:
+
+          Administration --> Log viewer
 
 # How to install the gateway as a Windows Service
 
