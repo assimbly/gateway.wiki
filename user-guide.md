@@ -29,7 +29,7 @@ To use another port:
 
 * java -Dserver.port=8888 -jar gateway-[version].war
 
-Note 1: Assimbly can also be started by double-clicking the jar file.  The JAVA_HOME must be set the logs can only be viewed from filesystem or the GUI. See [logging](#logging).
+Note 1: Assimbly can also be started by double-clicking the jar file.  To use double-clicking the JAVA_HOME must be set. After starting the logs can then only be viewed from filesystem (i.e. tail -f) or the GUI. See [logging](#logging).
 
 Note 2: Assimbly can also be installed as Windows Service. See [How to install as a Windows Service](#How-to-install-the-gateway-as-a-Windows-Service).
 
@@ -60,8 +60,6 @@ A flow sends messages between two endpoints. Most basic (Hello World like) examp
 3. Create from, to and error endpoints. All you need to do is choose the File component and put the directories in the URI field.
 
 ![File Component](https://github.com/assimbly/documentation/blob/master/File_Endpoint.JPG)
-
-
 
 
 # Manuel
