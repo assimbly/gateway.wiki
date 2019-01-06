@@ -124,9 +124,9 @@ The default way to create a new flow is to use the wizard.
 * Fill in the Error endpoint. This works the same as for the from and to endpoint. The error endpoint is the destination if something goes wrong.
 * Save the flow.
 
-**2) Import from Editor mode**
+**2) Import from Gateway settings**
 
-In the Editor mode users can try a flow within a text editor. If the gateway restarts this flow isn't available anymore. However you save a flow to the database, so it will be added to the main page.
+Under settings --> gateway there is import button where XML configuration can be imported.
 
 **3) Clone**
 
@@ -171,6 +171,20 @@ Now in the flow configuration (or service/headers) you can use the key as variab
 ## maintainance
 
 At the maintainance page you set a flow into maintainance mode. Choose the time the flows are paused. When the timer is finished the flows are automatically started again.
+
+# Export/Import
+
+The configuration of Assimbly is stored in a database. It's possible to export/import this configuration as XML. This can also be used for backup (for example when upgrading) or put the configuration to another stage (for example from DEVELOPMENT to TEST).
+
+## Export
+
+* Go to: Settings --> Gateway. Use the export button to export the complete gateway configuration.
+* From main screen. Click on Edit button of Flow. On the flow edit page use the export button to export a specific flow.
+
+## Import
+
+* * Go to: Settings --> Gatway. Use the import button to import the gateway or flow configuration.
+ 
 
 # Logging
 
