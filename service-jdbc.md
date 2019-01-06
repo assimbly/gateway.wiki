@@ -25,7 +25,7 @@ PostgresSQL:
 
 SQLServer (MS SQL):
 
-* url: jdbc:mssql://localhost/dbname
+* url: jdbc:microsoft:sqlserver://localhost/dbname
 * driver: com.microsoft.sqlserver.jdbc.SQLServerDriver
 * username: example
 * password: secret
