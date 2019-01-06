@@ -22,3 +22,10 @@ PostgresSQL:
 * driver: org.postgresql.Driver
 * username: example
 * password: secret
+
+SQLServer (MS SQL):
+
+* url: jdbc:mssql://localhost/dbname
+* driver: com.microsoft.sqlserver.jdbc.SQLServerDriver
+* username: example
+* password: secret
