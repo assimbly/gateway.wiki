@@ -9,7 +9,7 @@ Example command:
 openssl s_client -servername example.com -connect example.com:443 \ </dev/null 2>/dev/null | openssl x509 -text
 
 
-# Example
+# Create Keystore (Truststore)
 
 Below is an example how to create a keystore and import a certificate with keystore explorer (GUI) or keytool (Command line). The Keytool tool is distributed with JDK and can be found in the bin directory.
 
