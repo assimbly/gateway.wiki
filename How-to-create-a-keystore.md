@@ -1,8 +1,29 @@
+# Download certificates
+
+When you don't have the certificate provided, you need to download it form the server. The easiest way is to download certificates with a browser. Just click on the lock next to the HTTPS urls. If the certificates other protocols for example a FTPS site than sometimes you can download the certificate from the same domain. Just change FTPS://url to HTTPS://url. To really be sure you can use openSSL command line tool (on most Linux). OpenSSL for Windows can be downloaded from this website:
+
+https://indy.fulgan.com/SSL/
+
+Example command:
+
+openssl s_client -servername example.com -connect example.com:443 \ </dev/null 2>/dev/null | openssl x509 -text
+
+
 # Example
 
-Below is an example how to create a keystore and import a certificate with keytool. This tool is distributed with JDK and can be found in the bin directory.
+Below is an example how to create a keystore and import a certificate with keystore explorer (GUI) or keytool (Command line). The Keytool tool is distributed with JDK and can be found in the bin directory.
 
 ## Part 1: Create keystore (jks file) 
+
+A) GUI
+
+The easiest way is to create a keystore with help of keystore explorer. This tool can be download here:
+
+ https://keystore-explorer.org/downloads.html
+
+B) Command line
+
+Here is an example to create from command line
 
 ``C:\Program Files\Java\jdk1.8.0_144\bin>keytool -keystore clientkeystore -genkey -alias client``
 
@@ -43,7 +64,13 @@ Save your keystore password in your favorite password manager!
 
 
 ## Part 2: Import the certificate 		
+
+A) GUI
+
+To import certificates just import the certificates in the created keystore.
 		
+B) Command line
+
 C:\Program Files\Java\jdk1.8.0_144\bin>keytool -import -alias client2 -file "C:\Users\user\certificate2.crt" -keystore clientkeystore
 
 `Enter keystore password:`
