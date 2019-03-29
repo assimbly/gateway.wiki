@@ -6,15 +6,26 @@ Assimbly supports the following components:
 * [FTP](https://github.com/assimbly/gateway/wiki/component-ftp)
 * [FTPS](https://github.com/assimbly/gateway/wiki/component-ftps)
 * [HTTP4](https://github.com/assimbly/gateway/wiki/component-http4)
+* [HTTPS4](https://github.com/assimbly/gateway/wiki/component-http4)
+* [IMAP](https://github.com/assimbly/gateway/wiki/component-imap)
+* [IMAPS](https://github.com/assimbly/gateway/wiki/component-imap)
+* [JETTY](https://github.com/assimbly/gateway/wiki/component-jetty)
 * [NETTY4](https://github.com/assimbly/gateway/wiki/component-netty4)
 * [KAFKA](https://github.com/assimbly/gateway/wiki/component-kafka)
 * [REST](https://github.com/assimbly/gateway/wiki/component-rest)
 * [SFTP](https://github.com/assimbly/gateway/wiki/component-sftp)
 * [SJMS](https://github.com/assimbly/gateway/wiki/component-sjms)
+* [SMTP](https://github.com/assimbly/gateway/wiki/component-smtp)
+* [SMTPS](https://github.com/assimbly/gateway/wiki/component-smtps)
 * [SONICMQ](https://github.com/assimbly/gateway/wiki/component-sonicmq)
 * [SQL](https://github.com/assimbly/gateway/wiki/component-sql)
 * [STREAM](https://github.com/assimbly/gateway/wiki/component-stream)
 * [VM](https://github.com/assimbly/gateway/wiki/component-vm)
 * [WASTEBIN](https://github.com/assimbly/gateway/wiki/component-wastebin)
+
+
+
+
+
 
  
