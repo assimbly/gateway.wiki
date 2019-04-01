@@ -1,7 +1,5 @@
 # User guide
 
-work in progress...
-
 ## Quick start
 
 _Prerequisites_:
@@ -29,7 +27,7 @@ To use another port:
 
 * java -Dserver.port=8888 -jar gateway-[version].war
 
-Note 1: Assimbly can also be started by double-clicking the jar file.  To use double-clicking the JAVA_HOME must be set. If you cannot double-click, you may try [jarfix](https://johann.loefflmann.net/de/software/jarfix/index.html#Download). After starting the logs can then only be viewed from filesystem (i.e. tail -f) or the GUI. See [logging](#logging).
+Note 1: Assimbly can also be started by double-clicking the jar file.  To use double-clicking the JAVA_HOME environment variable must be set. If you cannot double-click the jar file, you may try [jarfix](https://johann.loefflmann.net/de/software/jarfix/index.html#Download). When starting Assimbly by double-click the logs can only be viewed from the  filesystem (i.e. tail -f) or the GUI. See [logging](#logging).
 
 Note 2: Assimbly can also be installed as Windows Service. See [How to install as a Windows Service](#How-to-install-the-gateway-as-a-Windows-Service).
 
