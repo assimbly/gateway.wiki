@@ -15,19 +15,19 @@ _Download_:
 
 _Run_:
 
-The application can be started:
+Start the application:
 
 * java -jar gateway-[version].jar
 
 When started, the gateway can be reached at the following URL:
 
-http://localhost:8080
+[http://localhost:8080](http://localhost:8080)
 
 To use another port: 
 
 * java -Dserver.port=8888 -jar gateway-[version].war
 
-Note 1: Assimbly can also be started by double-clicking the jar file.  To use double-clicking the JAVA_HOME environment variable must be set. If you cannot double-click the jar file, you may try [jarfix](https://johann.loefflmann.net/de/software/jarfix/index.html#Download). When starting Assimbly by double-click the logs can only be viewed from the  filesystem (i.e. tail -f) or the GUI. See [logging](#logging).
+Note 1: Assimbly can also be started by double-clicking the jar file. To use double-clicking the JAVA_HOME environment variable must be set. If you cannot double-click the jar file, you may try [jarfix](https://johann.loefflmann.net/de/software/jarfix/index.html#Download). When starting Assimbly by double-click the logs can only be viewed from the  file system (i.e. tail -f) or the GUI. See [logging](#logging).
 
 Note 2: Assimbly can also be installed as Windows Service. See [How to install as a Windows Service](#How-to-install-the-gateway-as-a-Windows-Service).
 
@@ -35,18 +35,19 @@ Note 2: Assimbly can also be installed as Windows Service. See [How to install a
 
 On first login you can use username/password: admin/admin
 
-After login the main page (flows) opens. There is allready a Gateway with the name "default" if you use the standalone version of Assimbly. This is a gateway of the type "Adapter". If you use the MySQL version you need to create a new Gateway. A Gateway can be of two types:
+After login the main page "flows" opens. On first login a Gateway with the name "default" is created. This is a gateway of the type "Adapter". A Gateway can be of two types:
+
 1. adapter type
 2. broker type
 
-Use the button "Create gateway" if you use the MySQL version. This will opens a popup where all basic configuration can be filled in. In the next paragraph the gateway and its fields are explained in more detail. 
+In the [manuel](#manuel) paragraph the gateway types and its fields are explained in more detail. 
 
 
 ## First flow
 
 After login you can immediately create a new flow by clicking on "Create flow". 
 
-A flow sends messages between two endpoints. Most basic (Hello World like) example is to create a flow that picks up files from one directory and drops them in another directory. 
+A flow sends messages between two endpoints. Most basic (Hello World like) example is to create a flow that picks up files from one directory and drops the files in another directory. 
 
 1. First create three directories on your local computer. For example
 
@@ -55,7 +56,7 @@ A flow sends messages between two endpoints. Most basic (Hello World like) examp
                 C:\messages\error
 
 2. Click on "Create flow" in flow page. Give the flow the name "TestFlow" and leave all general options to default
-3. Create from, to and error endpoints. All you need to do is choose the File component and put the directories in the URI field.
+3. Create from, to and error endpoints. All you need to do is choose the File component and put the directories in the URI field like in the following picture:
 
 ![File Component](https://github.com/assimbly/documentation/blob/master/File_Endpoint.JPG)
 
@@ -66,19 +67,19 @@ The sections below explain Assimbly in detail.
 
 ## Gateway
 
-A message gateway generally has the following characteristics:
+Assimbly gateway is message gateway with the following characteristics:
 
-1. link: it's a link between endpoints, allow them to share information and bypass certain protocols.
-2. portal: it's a point of accesss.
-3. message: Messages are central. Messages mostly have a payload (for example XML) and some headers.
+1. Link: it's a link between endpoints, allow them to share information and bypass certain protocols.
+2. Portal: it's a point of access.
+3. Message: Messages are central. Messages mostly have a payload (for example a XML) and some headers.
 
-Assimbly gateway tries to fullfill these characteristics as it acts as a portal for one ore more endpoints. These endpoints are for example an application, a broker or a location. Endpoints that are linked together form a flow. Between the endpoint messages are flowing. 
+Assimbly gateway tries to fulfill these characteristics as it acts as a portal for one or more endpoints. These endpoints are for example an application, a broker or a location. Endpoints that are linked together form a flow. Between the endpoint messages are flowing. 
 
 _A gateway has the following fields:_
 
 * **Name** The name of the gateway.
 
-Choose here the name where the gateway acts like a portal for. For example the name of an application. However you're free to give it any name you like. This name is displayed on the flows page.
+Choose here the name where the gateway acts like a portal for. For example the name of an application. However, you're free to give it any name you like. This name is displayed on the flows page.
 
 * **Type** Currently you can choose between two types of gateways:
 
@@ -94,7 +95,7 @@ In the second option an embedded ActiveMQ broker is started when the gateway sta
 * **Stage** The stage of the environment in a DTAP street: _development_, _test_, _acceptance_, _production_.
 * **Default endpoint** Here you can choose the default components for from (source), to (destination) and error. For example when you want to use SFTP as a gateway, you can choose that component. 
 
-In case you don't know, just choose "FILE". the component can always be changed during configuration of a flow.
+In case you don't know, just choose "FILE". The component can always be changed during configuration of a flow.
 
 
 ## What is a flow?
@@ -103,7 +104,7 @@ A flow moves data messages between endpoints. Its starts at the _from endpoint_ 
 
 A flow is in the background executed as a Camel route, so why is it call a flow? There are two reasons for this:
 
-1. A Camel route supports al kind of integration patterns. So a flow is always a route, but not the other way around. It's a simplification of a route. For Assimbly we decide explicitely not to support all integration patterns, you need some kind of ESB or dataflow system for that functionality. We may support a simple filter or transform mechanism if really needed.
+1. A Camel route supports all kind of integration patterns. So a flow is always a route, but not the other way around. It's a simplification of a route. For Assimbly we decide explicitly not to support all integration patterns, you need some kind of ESB or dataflow system for that functionality. We may support a simple filter or transform mechanism if really needed.
 2. A Java API (Assimbly connector) is build on top of the Camel implementation. So if needed one can implement another Integration framework like Spring Integration or create an own implementation. 
    
 
@@ -117,7 +118,7 @@ The default way to create a new flow is to use the wizard.
 
 * On the main page click the button "Create new flow"
 * Give the flow a name and choose autostart (if autostart is true the flow starts when the gateway starts).
-* Fill in the From endpoint. For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoints, for example to create a connection. Headers is always available.
+* Fill in the From endpoint. For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoints, for example to create a connection. Headers are always available.
 * Fill in the To endpoint. This works the same as for the from endpoint. To only difference as that you can add more endpoints (maximum is 3).
 * Fill in the Error endpoint. This works the same as for the from and to endpoint. The error endpoint is the destination if something goes wrong.
 * Save the flow.
@@ -181,7 +182,7 @@ The configuration of Assimbly is stored in a database. It's possible to export/i
 
 ## Import
 
-* * Go to: Settings --> Gatway. Use the import button to import the gateway or flow configuration.
+* * Go to: Settings --> Gateway. Use the import button to import the gateway or flow configuration.
  
 
 # Logging
@@ -189,13 +190,13 @@ The configuration of Assimbly is stored in a database. It's possible to export/i
 There are three ways to get logging of Assimbly
 
 1) Command Line: When started from command line (with java -jar) you see the log in System.out.
-2) File System: The log file of assimbly is created in de user.home directory:
+2) File System: The log file of Assimbly is created in the user.home directory:
 
            ${user.home}/.assimbly/%d{yyyy-MM-dd}.assimbly.log
 
 (on Windows for example: C:\Users\username\.assimbly\2019-01-01.assimbly.log). 
 
-3) GUI. The log is also directly reachable from the browers:
+3) GUI. The log is also directly reachable from the browser:
 
           Administration --> Log viewer
 
@@ -234,7 +235,7 @@ alternatively you can use [nssm](https://nssm.cc/) to install as a service.
 
 Usage:
 
-* Download the lastest app [release](https://github.com/hawtio/hawtio/releases)
+* Download the latest app [release](https://github.com/hawtio/hawtio/releases)
 * Start Hawtio: java -jar hawtio-app-2.4.0.jar --port 8090
 * Connect to Assimbly for example: http://localhost:8080/management/jolokia
 
