@@ -1,12 +1,12 @@
-# TLS
+# Manage TLS certificates
 
-TLS certificates are managed centrally from Settings --> Security
+TLS certificates are managed centrally from Settings --> Security (TLS)
 
-This page contains the whitelist with all certificates. All certificates list on this page can be used by each without additional configuration.
+This page contains a whitelist with all certificates used by Assimbly. All the certificates on the whitelist can be used by all flows without additional configuration. Using the whitelist is the preferred way to work with TLS/SSL certificates.
 
 ## Manage whitelist
 
-The manage whitelist button let you add, remove or renew an URL. 
+The 'Manage whitelist' button let you add, remove or renew an URL to the whitelist. 
 
 ## Add url
 
@@ -14,7 +14,7 @@ The manage whitelist button let you add, remove or renew an URL.
 2. Enter a https url
 3. Click on 'Add'
 
-TLS certificates are downloaded from the domain (url), imported into a Java Keystore and added to the whitelist. Now all flows can use the certificates (restart is necessary).
+TLS certificates are downloaded from the domain (url), imported into a keystore and added to the whitelist. Now all flows can use the certificates (A restart is necessary).
 
 ## Remove url
 
@@ -22,7 +22,7 @@ TLS certificates are downloaded from the domain (url), imported into a Java Keys
 2. Enter a https url
 3. Click on 'Remove'
 
-TLS certificates are delete a Java Keystore and removed the whitelist. 
+TLS certificates are deleted from the keystore and removed from the whitelist. 
 
 ## Renew url
 
@@ -30,9 +30,10 @@ TLS certificates are delete a Java Keystore and removed the whitelist.
 2. Enter a https url
 3. Click on 'Renew'
 
-Old entries are removed from the whitelist and new TLS certificates are downloaded from the domain (url), imported into a Java Keystore and added to the whitelist. Now all flows can use the new certificates (restart is necessary).
+Old entries for the specified url are removed from the whitelist and new TLS certificates are downloaded from the domain (url), imported into the keystore and added to the whitelist. Now all flows can use the new certificates (A restart is necessary).
 
-# Manual 
+
+# Manually manage TLS certificates
 
 Using the Whitelist is the preferred way to manage certificates with Assimbly. It is however also possible to manually manage certificates. In this part all steps are described to manually handle certificates.
 
@@ -61,16 +62,20 @@ openssl s_client -servername example.com -connect example.com:443 \ </dev/null 2
 
 ## Keystore
 
-Assimbly has a build in [keystore (jks)](https://en.wikipedia.org/wiki/Keystore). The is keystore for server-side certificates and a truststore for client-side certificates. On first startup the (empty) key/truststores are created in {user.home}/.assimbly/Security. Password is 'supersecret'.
+Assimbly has a build in [keystore (jks)](https://en.wikipedia.org/wiki/Keystore). There is a keystore for server-side certificates and a keystore (mostly called truststore) for client-side certificates. On first startup the (empty) key/truststores are created in {user.home}/.assimbly/Security. Password is 'supersecret'.
 
-Note that if Assimbly a started as system user (for example as Daemon or Windows Service) the .assimbly directory can be stored somewhere else. For example: C:\Windows\SysWOW64\config\systemprofile\.assimbly on Windows.
+Note that if Assimbly is started as system user (for example as Daemon or Windows Service) the .assimbly directory can be stored somewhere else. For example: C:\Windows\SysWOW64\config\systemprofile\\.assimbly on Windows.
+
+If you need to create your own keystore then here is a guide:
+
+https://github.com/assimbly/gateway/wiki/How-to-create-a-keystore
 
 
-## 
+## Upload/Import certificates
 
-Upload certificates
+To use downloaded certificates, they need to be added to the key/truststore. This is possible directly from Assimbly or manually by a GUI or command line.
 
-A) Webpage
+A) Assimbly
 
 Single certificates can be uploaded directly from Assimbly. 
 
@@ -78,7 +83,7 @@ Single certificates can be uploaded directly from Assimbly.
 2. Click on 'Upload certificate'
 3. Select downloaded certificate from File system
 
-The certificate is stored as 'Generic' certificate and added to the whitelist.
+The certificate is stored as a 'Generic' certificate and added to the whitelist.
 
 B) GUI
 
@@ -90,7 +95,7 @@ To import certificates open the jks file and import the certificates. It's also 
 		
 C) Command line
 
-Java provided the command line tool 'Keytool'. To import a certificate it looks like this:
+The Java installation has a command line tool 'Keytool' to manage keystores. Example to import a certificate:
 
 C:\Program Files\Java\jdk1.8.0_144\bin>keytool -import -alias client2 -file "C:\Users\user\certificate2.crt" -keystore clientkeystore
 
