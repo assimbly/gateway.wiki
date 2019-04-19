@@ -26,7 +26,7 @@ delete=true (Will delete file on FTPS server after consuming)
 
 ### Using a certificate?
 
-Nowadays mostly (explicit)TLS is used. Assimbly has TLS support.
+Nowadays mostly (explicit)TLS is used. Assimbly has TLS support build-in.
 
 [How to work with TLS Certificates?](https://github.com/assimbly/gateway/wiki/TLS-Certificates)
 
