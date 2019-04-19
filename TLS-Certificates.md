@@ -4,9 +4,14 @@ TLS certificates are managed centrally from Settings --> Security (TLS)
 
 This page contains a whitelist with all certificates used by Assimbly. All the certificates on the whitelist can be used by all flows without additional configuration. Using the whitelist is the preferred way to work with TLS/SSL certificates.
 
+![Security](https://github.com/assimbly/documentation/blob/master/Assimbly_SecurityScreen.JPG)
+
+
 ## Manage whitelist
 
 The 'Manage whitelist' button let you add, remove or renew an URL to the whitelist. 
+
+![Manage Whitelist](https://github.com/assimbly/documentation/blob/master/Assimbly_Security_ManageWhiteListScreen.JPG)
 
 ## Add url
 
