@@ -24,14 +24,13 @@ username=johndoe (this option isn't needed when using the URI: username@server/d
 password=secret
 delete=true (Will delete file on FTPS server after consuming)
 
-### Using a certificate
+### Using a certificate?
 
-Nowadays mostly (explicit)TLS is used. For this you can use the following options:
+Nowadays mostly (explicit)TLS is used. Assimbly has TLS support.
 
-ftpClient.trustStore.file=./src/test/resources/server.jks
-ftpClient.trustStore.password=password"
+[How to work with TLS Certificates?](https://github.com/assimbly/gateway/wiki/TLS-Certificates)
 
-[How to create a keystore/jks file](https://github.com/assimbly/gateway/wiki/How-to-create-a-keystore)
+### Scheduling
 
 For enabling scheduling you can use the following options:
 
