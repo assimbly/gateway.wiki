@@ -167,9 +167,9 @@ Now in the flow configuration (or service/headers) you can use the key as variab
  key: connection
  value: prodserver:8090
 
-## maintainance
+## maintenance
 
-At the maintainance page you set a flow into maintainance mode. Choose the time the flows are paused. When the timer is finished the flows are automatically started again.
+At the maintenance page you set a flow into maintenance mode. Choose the time the flows are paused. When the timer is finished the flows are automatically started again.
 
 # Export/Import
 
@@ -199,6 +199,12 @@ There are three ways to get logging of Assimbly
 3) GUI. The log is also directly reachable from the browser:
 
           Administration --> Log viewer
+
+# Security
+
+Assimbly has SLL/TLS support build-in. This can be used by several components like SFTP/FTPS or HTTPS4. In most cases nothing has to be done in the flow and certificates can be centrally managed:
+
+[How to work with TLS Certificates?](https://github.com/assimbly/gateway/wiki/TLS-Certificates)
 
 # How to install the gateway as a Windows Service
 
