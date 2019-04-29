@@ -2,6 +2,7 @@ Assimbly supports the following components:
 
 * [ACTIVEMQ](https://github.com/assimbly/gateway/wiki/component-activemq)
 * [AMQP](https://github.com/assimbly/gateway/wiki/component-amqp)
+* [AS2](https://github.com/assimbly/gateway/wiki/component-as2)
 * [DIRECT](https://github.com/assimbly/gateway/wiki/component-direct)
 * [ELASTICSEARCH](https://github.com/assimbly/gateway/wiki/component-elasticsearch)
 * [FILE](https://github.com/assimbly/gateway/wiki/component-file)
