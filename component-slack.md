@@ -10,9 +10,11 @@ Name of the channel or user
     
 ## Common options
 
-Most common option is the webhookUrl.
+Most common option is the 'webhookUrl'.
 
-More information on the https://api.slack.com/incoming-webhooks. On the page there is webbutton to create a webhook for the workspace. After creating the webhook you can copy the url for a channel for the option 'webhookUrl'.
+More information you can find on the slack page: https://api.slack.com/incoming-webhooks. 
+
+On the Slack document page there is webbutton to create a webhook for your workspace. After creating the webhook you can copy the url for a channel for the option 'webhookUrl'.
 
 For all options, see
 [Camel documentation](https://github.com/apache/camel/blob/master/components/camel-slack/src/main/docs/slack-component.adoc)
