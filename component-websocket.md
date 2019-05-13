@@ -16,10 +16,8 @@ port:
 The port number. The default value is 9292. Setting this option on the component will use the component configured value as default.
 
 resourceUri:
-Name of the websocket channel to use
+Name of the websocket channel to use.
 
-options;
-The Jetty Websocket component supports 14 options
 
 For all options, see
 [Camel documentation](https://github.com/apache/camel/tree/master/components/camel-websocket/src/main/docs/websocket-component.adoc)
