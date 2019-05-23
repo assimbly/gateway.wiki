@@ -14,7 +14,7 @@ Most endpoint on the overview page are used for configuration. For example the '
 
 # Example
 
-On the API overview page one can try every endpoint. When you try an REST endpoint a CURL statement is also shown. Unfortunately these CURL statements won't work out of the box. For example to start a flow one needs the following request URL:
+In this section we use the external REST client Insomnia (https://insomnia.rest/download/) for the API calls. On the API overview page in Assimbly one can try every endpoint. When you try an REST endpoint a CURL statement is also shown. Unfortunately these CURL statements won't work out of the box. For example to start a flow one needs the following request URL is used:
 
 http://localhost:8080/api/connector/1/flow/start/1
 
@@ -47,21 +47,21 @@ However, when trying this from an external client the response body is as follow
     <status>400</status>
 </response>
 ```
-to call any REST endpoint one need first to be authenticated and receive a session that is mostly stored in Cookie.
+to call any REST endpoint one need first to be authenticated and receive a sessionid that is mostly stored in Cookie.
 
 ## Step 1: Authentication
 
-The first step is to authenticate the user. This can be done by a HTTP post to the following endpoint:
+The first step is to authenticate the user. This can be done by an HTTP post to the following endpoint:
 
 http://localhost:8080/api/authentication
 
-Besides the following HTTP headers needs to be set:
+Also the following HTTP headers needs to be set:
 
 Accept: application/json, text/plain, */*
 Content-Type: application/x-www-form-urlencoded
 X-XSRF-TOKEN: 459db757-4d86-49de-baa2-9ac724f0fb32
 
-To get the X-XSRF-TOKEN depends on the client. This token is mostly saved by the client. For example Insomnia REST client:
+To get the X-XSRF-TOKEN depends on the client. This token is mostly saved as a cookie by the client. For example Insomnia REST client:
 
 https://support.insomnia.rest/article/49-cookies
 
@@ -69,10 +69,27 @@ The body of the message needs to have the login credentials:
 
 j_username=admin&j_password=admin&remember-me=undefined&submit=Login
 
+Example call:
+
+```
+> POST /api/authentication HTTP/1.1
+> Host: localhost:8080
+> User-Agent: insomnia/6.5.3
+> Cookie: JSESSIONID=3UPoreZMv9BHCgGGSiienQjLzLCoQDhoa_4yqVx4; XSRF-TOKEN=936a9190-87f4-444b-9d36-8abf1fc65a7b; remember-me=
+> Accept: application/xml
+> X-XSRF-TOKEN: 936a9190-87f4-444b-9d36-8abf1fc65a7b
+> Content-Type: application/x-www-form-urlencoded
+> Content-Length: 68
+
+| j_username=admin&j_password=admin&remember-me=undefined&submit=Login
+```
+Example call from Insomnia REST client:
+
+![rest_client_insomnia_step1](https://github.com/assimbly/documentation/blob/master/rest_client_insomnia_step1.jpg)
 
 ## Step 2: Calling endpoint
 
-After authentication one can call any endpoint. To start a flow
+After authentication one can call any endpoint. To start a flow for example:
 
 http://localhost:8080/api/connector/1/flow/start/1
 
@@ -80,14 +97,15 @@ As you can see the REST endpoint are using ID's, instead of the name of the Gate
 
 Settings --> Gateway
 
-To get the ID of a flow
+![get_gatewayid](https://github.com/assimbly/documentation/blob/master/get_gatewayid.jpg)
 
+To get the ID of a flow just hover over the edit button on the flow page:
 
- reuse the session cookie (JSESSIONID) and csrf cookie (XSRF-TOKEN)
+![get_flowid](https://github.com/assimbly/documentation/blob/master/get_flowid.jpg)
 
+Besides the request url similar headers can be set as the authentication though we can now reuse the session cookie (JSESSIONID) and csrf cookie (XSRF-TOKEN). To set to return type use the "Accept" header. In most cases "application/json" can be used, but for the Connector resource also "application/xml" or "text/plain" can be used.
 
-
-
+Example call:
 
 ```
 > GET /api/connector/1/flow/start/1 HTTP/1.1
@@ -99,7 +117,9 @@ To get the ID of a flow
 > Content-Type: application/x-www-form-urlencoded
 > Content-Length: 0
 ```
+Example call from Insomnia REST client:
 
+![rest_client_insomnia_step2](https://github.com/assimbly/documentation/blob/master/rest_client_insomnia_step2.jpg)
 
 
 
