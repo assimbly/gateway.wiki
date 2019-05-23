@@ -241,6 +241,12 @@ alternatively you can use [nssm](https://nssm.cc/) to install as a service.
    
          gateway.exe install
 
+# REST Client
+
+Assimbly has an extensive REST API. This means that all functionality in the GUI can also be call from any REST client. More information can be found:
+
+[How to call Assimbly from an external REST client?](https://github.com/assimbly/gateway/wiki/REST-Clients)
+
 # Hawtio
 
 [Hawtio](https://hawt.io/) is a web console to monitor and manage Java applications.
