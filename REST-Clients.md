@@ -1,4 +1,4 @@
-Assimbly can be called from external REST client. All actions in the GUI can also be performed by a REST client. An overview of all REST endpoints can be found on following page:
+Assimbly can be called from any external REST client. Most actions in the GUI can also be performed by a REST client. An overview of all REST endpoints can be found on the following page:
 
        Administration --> API
 
@@ -8,13 +8,19 @@ Technically Assimbly uses JWT (JSON Web Token) provided by JHipster. More detail
 
 https://www.jhipster.tech/security/
 
-## Different endpoints
+## Endpoint resources
 
-Most endpoint on the overview page are used for configuration. For example the 'Flow resource' can create, update or delete a flow configuration. In most case you probably need to perform management tasks. For this you need to call the "Connector resource". The endpoints on this resource can be for example be used to start or stop a flow or to get the status of a flow.
+Most endpoints on the API page are used for configuration. For example the 'Flow resource' can create, update or delete a flow configuration.
+
+In most cases you probably need to perform management tasks. For this you need to call the "Connector resource". The endpoints on this resource can be used for example to start or stop a flow or to get the status of a flow.
 
 # Example
 
-In this section we use the external REST client Insomnia (https://insomnia.rest/download/) for the API calls. On the API overview page in Assimbly one can try every endpoint. When you try an REST endpoint a CURL statement is also shown. Unfortunately these CURL statements won't work out of the box. For example to start a flow one needs the following request URL is used:
+In this section we are using the REST API to start a flow. For this we use the external REST client Insomnia (https://insomnia.rest/download/) to make the API calls. 
+
+## API Documentation
+
+On the API overview page in Assimbly the complete API is documented with Swagger. Here you can first try every endpoint. It is recommended to try this before using an external client. When you try a REST endpoint a CURL statement is also shown. Unfortunately these CURL statements won't work out of the box. For example to start a flow the following request URL is used:
 
 http://localhost:8080/api/connector/1/flow/start/1
 
@@ -47,7 +53,7 @@ However, when trying this from an external client the response body is as follow
     <status>400</status>
 </response>
 ```
-to call any REST endpoint one need first to be authenticated and receive a sessionid that is mostly stored in Cookie.
+_To call any REST endpoint one first needs to be authenticated._
 
 ## Step 1: Authentication
 
@@ -57,9 +63,11 @@ http://localhost:8080/api/authentication
 
 Also the following HTTP headers needs to be set:
 
+```
 Accept: application/json, text/plain, */*
 Content-Type: application/x-www-form-urlencoded
 X-XSRF-TOKEN: 459db757-4d86-49de-baa2-9ac724f0fb32
+```
 
 To get the X-XSRF-TOKEN depends on the client. This token is mostly saved as a cookie by the client. For example Insomnia REST client:
 
@@ -67,7 +75,9 @@ https://support.insomnia.rest/article/49-cookies
 
 The body of the message needs to have the login credentials:
 
+```
 j_username=admin&j_password=admin&remember-me=undefined&submit=Login
+```
 
 Example call:
 
@@ -87,7 +97,7 @@ Example call from Insomnia REST client:
 
 ![rest_client_insomnia_step1](https://github.com/assimbly/documentation/blob/master/rest_client_insomnia_step1.jpg)
 
-## Step 2: Calling endpoint
+## Step 2: Calling endpoints
 
 After authentication one can call any endpoint. To start a flow for example:
 
@@ -103,7 +113,9 @@ To get the ID of a flow just hover over the edit button on the flow page:
 
 ![get_flowid](https://github.com/assimbly/documentation/blob/master/get_flowid.jpg)
 
-Besides the request url similar headers can be set as the authentication though we can now reuse the session cookie (JSESSIONID) and csrf cookie (XSRF-TOKEN). To set to return type use the "Accept" header. In most cases "application/json" can be used, but for the Connector resource also "application/xml" or "text/plain" can be used.
+Besides the request url similar headers can be set as when making the authentication call. Difference is that we can now reuse the session cookie (JSESSIONID) and csrf cookie (XSRF-TOKEN). 
+
+To set to return type use the "Accept" header. In most cases "application/json" can be used, but for the Connector resource also "application/xml" or "text/plain" can be used.
 
 Example call:
 
@@ -121,6 +133,24 @@ Example call from Insomnia REST client:
 
 ![rest_client_insomnia_step2](https://github.com/assimbly/documentation/blob/master/rest_client_insomnia_step2.jpg)
 
+A succesful result returns:
+
+```xml
+<response>
+  <path>/connector/{connectorId}/flow/start/{id}</path>
+  <details>succesful</details>
+  <id>1</id>
+  <message>started flow 1</message>
+  <timestamp>2019-05-23 07:35:43.806</timestamp>
+  <status>200</status>
+</response>
+```
+
+Besides the response we can check the status with:
+
+/connector/{connectorId}/flow/status/{id}
+
+or just log in the GUI and see if the flow is active.
 
 
 
