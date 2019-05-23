@@ -1,0 +1,113 @@
+Assimbly can be called from external REST client. All actions in the GUI can also be performed by a REST client. An overview of all REST endpoints can be found on following page:
+
+       Administration --> API
+
+The user needs admin rights to see the "Administration" menu. On the API page all REST endpoints are documented by Swagger where you can also try every endpoint.
+
+Technically Assimbly uses JWT (JSON Web Token) provided by JHipster. More details on this mechanism can be found here:
+
+https://www.jhipster.tech/security/
+
+## Different endpoints
+
+Most endpoint on the overview page are used for configuration. For example the 'Flow resource' can create, update or delete a flow configuration. In most case you probably need to perform management tasks. For this you need to call the "Connector resource". The endpoints on this resource can be for example be used to start or stop a flow or to get the status of a flow.
+
+# Example
+
+On the API overview page one can try every endpoint. When you try an REST endpoint a CURL statement is also shown. Unfortunately these CURL statements won't work out of the box. For example to start a flow one needs the following request URL:
+
+http://localhost:8080/api/connector/1/flow/start/1
+
+The CURL is:
+
+curl -X GET --header 'Accept: application/xml' --header 'X-XSRF-TOKEN: 2348be29-8895-4ad8-9544-c84e7b5dbb47' 'http://localhost:8080/api/connector/1/flow/start/1'
+
+The response body is:
+
+```xml
+<response>
+  <path>/connector/{connectorId}/flow/start/{id}</path>
+  <details>succesful</details>
+  <id>1</id>
+  <message>started flow 1</message>
+  <timestamp>2019-05-23 07:35:43.806</timestamp>
+  <status>200</status>
+</response>
+```
+
+However, when trying this from an external client the response body is as follows:
+
+```xml
+<response>
+    <path>/api/connector/1/flow/stop/1</path>
+    <details>failed. See the log for a complete stack trace</details>
+    <id>0</id>
+    <message>Full authentication is required to access this resource</message>
+    <timestamp>2019-05-22 15:27:29.554</timestamp>
+    <status>400</status>
+</response>
+```
+to call any REST endpoint one need first to be authenticated and receive a session that is mostly stored in Cookie.
+
+## Step 1: Authentication
+
+The first step is to authenticate the user. This can be done by a HTTP post to the following endpoint:
+
+http://localhost:8080/api/authentication
+
+Besides the following HTTP headers needs to be set:
+
+Accept: application/json, text/plain, */*
+Content-Type: application/x-www-form-urlencoded
+X-XSRF-TOKEN: 459db757-4d86-49de-baa2-9ac724f0fb32
+
+To get the X-XSRF-TOKEN depends on the client. This token is mostly saved by the client. For example Insomnia REST client:
+
+https://support.insomnia.rest/article/49-cookies
+
+The body of the message needs to have the login credentials:
+
+j_username=admin&j_password=admin&remember-me=undefined&submit=Login
+
+
+## Step 2: Calling endpoint
+
+After authentication one can call any endpoint. To start a flow
+
+http://localhost:8080/api/connector/1/flow/start/1
+
+As you can see the REST endpoint are using ID's, instead of the name of the Gateway or Flow. To get the ID of the gateway:
+
+Settings --> Gateway
+
+To get the ID of a flow
+
+
+ reuse the session cookie (JSESSIONID) and csrf cookie (XSRF-TOKEN)
+
+
+
+
+
+```
+> GET /api/connector/1/flow/start/1 HTTP/1.1
+> Host: localhost:8080
+> User-Agent: insomnia/6.5.3
+> Cookie: JSESSIONID=3UPoreZMv9BHCgGGSiienQjLzLCoQDhoa_4yqVx4; XSRF-TOKEN=936a9190-87f4-444b-9d36-8abf1fc65a7b; remember-me=
+> Accept: application/xml
+> X-XSRF-TOKEN: 936a9190-87f4-444b-9d36-8abf1fc65a7b
+> Content-Type: application/x-www-form-urlencoded
+> Content-Length: 0
+```
+
+
+
+
+
+
+
+
+
+
+
+ 
