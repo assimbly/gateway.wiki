@@ -189,8 +189,10 @@ curl -v --cookie-jar cookies.txt --cookie cookies.txt --header "Accept: applicat
 Now you can call any endpoint. This example starts flow 1:
 
 ```
-curl -v --cookie-jar cookies.txt --cookie cookies.txt --header "Accept: application/json, text/plain, */*" --header "Content-Type: application/x-www-form-urlencoded" --header "X-XSRF-TOKEN: {XSRF-TOKEN}"  --request "GET" http://localhost:8080/api/connector/1/flow/start/1
+curl -v --cookie-jar cookies.txt --cookie cookies.txt --header "Accept: application/xml" --header "Content-Type: application/x-www-form-urlencoded" --request "GET" http://localhost:8080/api/connector/1/flow/start/1
 ```
+
+_Note that now you don't to set "X-XSRF-TOKEN" anymore_
 
 
 
