@@ -31,6 +31,17 @@ Note 1: Assimbly can also be started by double-clicking the jar file. To use dou
 
 Note 2: Assimbly can also be installed as Windows Service. See [How to install as a Windows Service](#How-to-install-the-gateway-as-a-Windows-Service).
 
+
+## Using Docker
+
+Assimbly can also be started from Docker:
+
+docker run --name assimbly -p 8080:8080 assimbly/gateway:latest
+
+When started, the gateway can be reached at the following URL:
+
+[http://localhost:8080](http://localhost:8080)
+
 ## First login
 
 On first login you can use username/password: admin/admin
