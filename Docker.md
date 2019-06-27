@@ -1,6 +1,6 @@
 There is a Docker image available on [Docker Hub](https://hub.docker.com/r/skin27/assimbly)
 
-This image contains ubuntu, java (JDK) and latest version of Assimbly gateway.
+This image contains Ubuntu, Java (JDK) and latest version of Assimbly gateway.
 
 ## Build
 
