@@ -42,6 +42,9 @@ When started, the gateway can be reached at the following URL:
 
 [http://localhost:8080](http://localhost:8080)
 
+[More info](https://github.com/assimbly/gateway/wiki/Docker)
+
+
 ## First login
 
 On first login you can use username/password: admin/admin
