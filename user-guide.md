@@ -36,7 +36,7 @@ Note 2: Assimbly can also be installed as Windows Service. See [How to install a
 
 Assimbly can also be started from Docker:
 
-docker run --name assimbly -p 8080:8080 assimbly/gateway:latest
+docker run --name assimbly -p 8080:8080 skin27/assimbly:latest
 
 When started, the gateway can be reached at the following URL:
 
