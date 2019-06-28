@@ -268,6 +268,6 @@ Assimbly has an extensive REST API. This means that all functionality in the GUI
 Usage:
 
 * Download the latest app [release](https://github.com/hawtio/hawtio/releases)
-* Start Hawtio: java -jar hawtio-app-2.4.0.jar --port 8090
+* Start Hawtio: java -jar hawtio-app-2.X.X.jar --port 8090
 * Connect to Assimbly for example: http://localhost:8080/management/jolokia
 
