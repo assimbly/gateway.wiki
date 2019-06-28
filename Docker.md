@@ -16,7 +16,7 @@ You can change the file if needed and rebuild
 
 To start Assimbly:
 
-`docker run --name assimbly -p 8080:8080 assimbly/gateway:latest`
+`docker run --name assimbly -p 8080:8080 skin27/assimbly:latest`
 
 When started, the gateway can be reached at the following URL:
 
