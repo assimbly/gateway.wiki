@@ -71,14 +71,14 @@ A flow sends messages between two endpoints. Most basic (Hello World like) examp
                 C:\messages\out
                 C:\messages\error
 
-2. Click on "Create flow" in flow page. Give the flow the name "TestFlow" and leave all general options to default
+2. Click on "Create flow" in flow page. Give the flow the name "TestFlow" and leave all general options empty.
 3. Create from, to and error endpoints. All you need to do is choose the File component and put the directories in the URI field like in the following picture:
 
 ![File Component](https://github.com/assimbly/documentation/blob/master/File_Endpoint.JPG)
 
-4) As last step 'Save' the flow. This brings you make to the main page. The new flow should be listed. 
+4) As last step 'Save' the flow. This brings you back to the main page. The new flow should be listed. 
 
-5) Click on the start button to start the flow. Messages in the "C:\messages\in" are picked up by the from endpoint and should appear in the out directory. In case anything goes wrong messages are sent to error endpoint (In this example the error directory)
+5) Click on the start button to start the flow. Messages in the "C:\messages\in" are picked up by the from endpoint and should appear in the out directory. In case anything goes wrong messages are sent to the error endpoint (In this example the 'C:\messages\error' directory)
 
 # Manuel
 
@@ -148,7 +148,7 @@ The default way to create a new flow is to use the wizard.
 
 **2) Import from Gateway settings**
 
-Under settings --> gateway there is import button where XML configuration can be imported.
+Under settings --> gateway there is an import button where a XML configuration can be imported.
 
 **3) Clone**
 
@@ -172,7 +172,7 @@ From the main page the actions which are available have active buttons. When you
 
 ## services
 
-Services are components that are not endpoints, but can be used by endpoints. For example to set up connection to a database or broker.
+Services are components that are not endpoints, but can be used by endpoints. For example to set up connection to a remote database or broker.
 
 ## headers
 
