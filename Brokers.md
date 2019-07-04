@@ -6,7 +6,7 @@ A broker means that distributed systems can send or receive messages to queues o
 
 A broker gateway means that the broker acts as gateway for a specific application. Several applications can send or receive messages to the broker while the application (or other software) does the opposite.
 
-Assimbly can run brokers embedded. This means applications can send or receive messages directly to the broker on Assimbly or use an Assimbly flows to get or put messages on the broker.
+Assimbly can run brokers embedded. This means applications can send or receive messages directly to the broker on Assimbly or use an Assimbly flow to get or put messages on the broker.
 
 # Why a broker gateway?
 
