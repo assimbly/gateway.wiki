@@ -49,10 +49,11 @@ When started, the gateway can be reached at the following URL:
 
 On first login you can use username/password: admin/admin
 
-After login the main page "flows" opens. On first login a Gateway with the name "default" is created. This is a gateway of the type "Adapter". A Gateway can be of two types:
+After login the main page "flows" opens. On first login a Gateway with the name "default" is created. This is a gateway of the type "Adapter". A Gateway can be of three types:
 
 1. adapter type
 2. broker type
+3. artemis type
 
 In the [manuel](#manuel) paragraph the gateway types and its fields are explained in more detail. 
 
@@ -98,11 +99,15 @@ Choose here the name where the gateway acts like a portal for. For example the n
 * **Type** Currently you can choose between two types of gateways:
 
     1. Adapter
-    2. Broker
+    2. Broker (ActiveMQ Classic)
+    3. Artemis (ActiveMQ Artemis)
 
 In the first option Assimbly flows acts as an adapter between two points. Assimbly is thus a gateway to an external resource. For example a remote SFTP server or a remote broker.
 
-In the second option an embedded ActiveMQ broker is started when the gateway starts. Assimbly is then a gateway for an internal resource.
+In the second and third option an embedded ActiveMQ broker is started when the gateway starts. Assimbly is then a gateway for an internal resource.
+
+[More info](https://github.com/assimbly/gateway/wiki/Brokers)
+
 
 * **Environment** The name of your environment. This is mostly how the environment at this stage is called, like _test1_. If you don't have a name, make the name the same as the stage.
 
