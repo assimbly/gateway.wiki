@@ -75,6 +75,9 @@ A flow sends messages between two endpoints. Most basic (Hello World like) examp
 
 ![File Component](https://github.com/assimbly/documentation/blob/master/File_Endpoint.JPG)
 
+4) As last step 'Save' the flow. This brings you make to the main page. The new flow should be listed. 
+
+5) Click on the start button to start the flow. Messages in the "C:\messages\in" are picked up by the from endpoint and should appear in the out directory. In case anything goes wrong messages are sent to error endpoint (In this example the error directory)
 
 # Manuel
 
