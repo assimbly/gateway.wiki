@@ -38,7 +38,7 @@ Following commands will stop and remove Assimbly:
 
 ## multiple instances
 
-(Note: not ready yet)
+(Note: Experimental)
 
 To run multiple instances also download the "docker-compose.yml" (same folder as Dockerfile)
 
