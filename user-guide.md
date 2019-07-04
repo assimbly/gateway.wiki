@@ -25,7 +25,7 @@ When started, the gateway can be reached at the following URL:
 
 To use another port: 
 
-* java -Dserver.port=8888 -jar gateway-[version].war
+* java -Dserver.port=8888 -jar gateway-[version].jar
 
 Note 1: Assimbly can also be started by double-clicking the jar file. To use double-clicking the JAVA_HOME environment variable must be set. If you cannot double-click the jar file, you may try [jarfix](https://johann.loefflmann.net/de/software/jarfix/index.html#Download). When starting Assimbly by double-click the logs can only be viewed from the  file system (i.e. tail -f) or the GUI. See [logging](#logging).
 
