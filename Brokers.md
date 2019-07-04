@@ -4,7 +4,7 @@ A broker means that distributed systems can send or receive messages to queues o
 
 ![Queue](https://github.com/assimbly/documentation/blob/master/Queue.png)
 
-A broker gateway means that the broker acts as gateway for a specific application. Several applications can send or receive messages to the broker while the application (or other software) does the opposite.
+A broker gateway means that the broker acts as gateway for a specific application. Several applications can send or receive messages to the broker while the application uses the broker as a data hub.
 
 Assimbly can run brokers embedded. This means applications can send or receive messages directly to the broker on Assimbly or use an Assimbly flow to get or put messages on the broker.
 
@@ -23,3 +23,37 @@ See also: [message-queues-12-reasons](https://stackify.com/message-queues-12-rea
 # ActiveMQ Classic or ActiveMQ Artemis
 
 Assimbly supports two brokers: [ActiveMQ](http://activemq.apache.org/) Classic and ActiveMQ Artemis. Both are supported well by Camel. Use ActiveMQ if you need a stable and well documented broker. Use Artemis if performance and cloud are more important. Artemis is expected to become the new version of ActiveMQ.
+
+# How to use brokers
+
+To enable the brokers 
+
+1. Navigate to "Settings --> Gateway"
+2. Click on edit and choose "Broker" (ActiveMQ Classic) or "Artemis" (ActiveMQ Artemis). The broker now start automatically.
+3. To send messages to the broker create a new flow and use the ActiveMQ component. For Artemis use the SJMS component. 
+
+To view messages on the broker you can use [JMSToolbox](https://github.com/jmstoolbox/jmstoolbox/releases). This is a universal broker client.
+
+By default Assimbly starts with a simple broker configuration that is reachable on "tcp://localhost:61616". There is no security enabled, you can immediately send or receive messages. When sending messages queues or topics are automatically created. 
+
+## Brokers on production
+
+To create a configuration for production use, you need to add a configuration file to the application directory (where the jar starts).
+
+* The configuration file for the default broker is "activemq.xml". An example is here:
+
+[https://github.com/assimbly/gateway/blob/master/activemq.xml](https://github.com/assimbly/gateway/blob/master/activemq.xml)
+
+Complete reference is on the ActiveMQ website:
+
+[https://activemq.apache.org/version-5-xml-configuration.html](https://activemq.apache.org/version-5-xml-configuration.html)
+
+* The configuration file for Artemis is "broker.xml". An example is here:
+
+[https://github.com/assimbly/gateway/blob/master/broker.xml](https://github.com/assimbly/gateway/blob/master/broker.xml)
+
+Complete reference is on the ActiveMQ website: 
+
+[https://activemq.apache.org/components/artemis/documentation/latest/configuration-index.html](https://activemq.apache.org/components/artemis/documentation/latest/configuration-index.html)
+
+
