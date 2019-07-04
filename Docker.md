@@ -4,7 +4,7 @@ This image contains Ubuntu, Java (JDK) and latest version of Assimbly gateway.
 
 ## Build
 
-To build you own Docker image you can get the Docker file from source:
+To build your own Docker image just download the Dockerfile from source:
 
 https://github.com/assimbly/gateway/blob/master/src/main/docker/Dockerfile
 
