@@ -106,7 +106,7 @@ In the first option Assimbly flows acts as an adapter between two points. Assimb
 
 In the second and third option an embedded ActiveMQ broker is started when the gateway starts. Assimbly is then a gateway for an internal resource.
 
-[More info](https://github.com/assimbly/gateway/wiki/Brokers)
+[More info on brokers](https://github.com/assimbly/gateway/wiki/Brokers)
 
 
 * **Environment** The name of your environment. This is mostly how the environment at this stage is called, like _test1_. If you don't have a name, make the name the same as the stage.
