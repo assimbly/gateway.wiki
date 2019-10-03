@@ -22,7 +22,7 @@ For HTTPS (SSL/TLS certificates) you can use the HTTPS4 component. Assimbly has 
 
 ## Response messages
 
-When you are doing posting a message you can set a (constant) message header "ReplyTo". For example ReplyTo=articleResponse. In that case the response message will be posted to the endpoint "VM://articleResponse". With another Assimbly flow you can set the From endpoint to "VM://articleResponse" and send the response to any endpoint you like.
+When you are posting a message you can set a (constant) message header "ReplyTo". For example ReplyTo=articleResponse. In that case the response message will be posted to the endpoint "VM://articleResponse". With another Assimbly flow you can set the From endpoint to "VM://articleResponse" and send the response to any endpoint you like.
 
 ## Common options
 
