@@ -176,13 +176,16 @@ Services are components that are not endpoints, but can be used by endpoints. Fo
 
 ## headers
 
-Message headers are a set of key/value pairs that can be added to the message as header. A header key is just a name. The header value can be set:
+Message headers are a set of key/value pairs that can be added to the message as header. A header key is just a name. The header value can be set as:
 
     1) Constant: A fixed value
     2) XPATH: The is retrieved from the body of a XML message with help of a xpath expression.
-    3) Simple: Using [Simple](https://camel.apache.org/simple.html) expressions to file the header value.
+    3) Simple: Using a [Simple](https://camel.apache.org/simple.html) expression to fill the header value.
 
 The output of the body is by default a text message. By adding the header key "convertBodyTo" with the value "bytes" the output will be a bytes message (byte[]).
+
+When the message header is set on the "From" endpoint the headers will be set for all destinations. When the header is sent on a "To" endpoint, the message header is set for this specific endpoint.
+
 
 ## environment variables
 
