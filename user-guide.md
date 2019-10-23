@@ -241,7 +241,7 @@ Assimbly has SLL/TLS support build-in. This can be used by several components li
 # How to install the gateway as a Windows Service
 
 1) Download [winsw](https://github.com/kohsuke/winsw/releases)
-2) Rename gateway to "gateway.war"
+2) Rename "gateway-version.jar" to "gateway.jar"
 3) Rename winsw file WinSW.NET4 to "gateway.exe"
 4) Create a configuration XML file:
 
@@ -253,7 +253,7 @@ Assimbly has SLL/TLS support build-in. This can be used by several components li
 	<description>Message gateway</description>
 	<executable>java</executable>
 	<!-- Optional fields. For all options check: https://github.com/kohsuke/winsw -->
-    <arguments>-Dserver.port=8090 -jar "gateway.war"</arguments>	
+    <arguments>-Dserver.port=8090 -jar "gateway.jar"</arguments>	
 	<startmode>Automatic</startmode>
 	<logpath>%BASE%\logs</logpath>
 	<log mode="roll-by-time">
