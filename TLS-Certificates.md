@@ -45,16 +45,16 @@ Using the Whitelist is the preferred way to manage certificates with Assimbly. I
 
 ## Download certificates
 
-Sometimes a certificate is provided by the hosting party. If so, then this step is not needed. However, if you only have an url, but no certificates yet than you can download mannualy either with the browser or from command line.
+Sometimes a certificate is provided by the hosting party. If so, then this step is not needed. However, if you only have an url, but no certificates yet than you can download manually either with the browser or from command line.
 
-### Download certifates with a browser
+### Download certificates with a browser
 
 Chrome and Firefox both provide functionality to view certificates and export it to file. Just click on the lock next to the HTTPS urls. If the certificates other protocols for example a FTPS site than sometimes you can download the certificate from the same domain. Just change FTPS://url to HTTPS://url.
 
 * [Download with Firefox](https://www.sslsupportdesk.com/export-certificate-firefox/)
 * [Download with Chrome](https://www.wikihow.com/Export-Certificate-Public-Key-from-Chrome) 
 
-### Download certifates from command line
+### Download certificates from command line
 
 On most Linux distributions you can use openSSL command line tool. OpenSSL for Windows can be downloaded from this website:
 
