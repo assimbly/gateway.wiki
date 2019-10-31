@@ -4,9 +4,14 @@
 
 _Prerequisites_:
 
-The standalone version only needs Java (JRE). For the MySQL version you need to have an instance of MySQL running with a schema 'gateway'.
+The standalone version only needs Java (JRE). 
 
-* [Java Runtime](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 8 (JDK11 isn't supported)
+* [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 8 (Java 11 isn't supported)
+
+The version of a Java can be checked with the command: java -version
+
+For the optional MySQL version you need to have an instance of MySQL running with a schema 'gateway'.
+
 * [MySql](https://dev.mysql.com/downloads/installer/) (optional)
 
 _Download_:
@@ -15,11 +20,19 @@ _Download_:
 
 _Run_:
 
-Start the application:
+* Open a terminal
+* CD naar gateway-[version].jar (for example cd C:\users\user\Download)
+* Start the application:
 
-* java -jar gateway-[version].jar
+`java -jar gateway-[version].jar`
 
-When started, the gateway can be reached at the following URL:
+_Result_:
+
+After start you should see something like this:
+
+![FirstStart](https://github.com/assimbly/documentation/blob/master/Terminal_Start.JPG)
+
+The gateway can be reached at the following URL:
 
 [http://localhost:8080](http://localhost:8080)
 
@@ -27,7 +40,12 @@ To use another port:
 
 * java -Dserver.port=8888 -jar gateway-[version].jar
 
-Note 1: Assimbly can also be started by double-clicking the jar file. To use double-clicking the JAVA_HOME environment variable must be set. If you cannot double-click the jar file, you may try [jarfix](https://johann.loefflmann.net/de/software/jarfix/index.html#Download). When starting Assimbly by double-click the logs can only be viewed from the  file system (i.e. tail -f) or the GUI. See [logging](#logging).
+
+When Assimbly is started it prints the url where it's running. The terminal needs to stay open to keep the appliction running and to check the log.
+
+Assimbly can also be started by double-clicking the jar file. To use double-clicking the JAVA_HOME environment variable must be set. If you cannot double-click the jar file, you may try [jarfix](https://johann.loefflmann.net/de/software/jarfix/index.html#Download). 
+
+When starting Assimbly by double-click the logs can only be viewed from the  file system (i.e. tail -f) or the GUI. See [logging](#logging).
 
 ### Using Window Services
 
@@ -71,14 +89,17 @@ A flow sends messages between two endpoints. Most basic (Hello World like) examp
                 C:\messages\out
                 C:\messages\error
 
-2. Click on "Create flow" in flow page. Give the flow the name "TestFlow" and leave all general options empty.
+In the "C:\messages\in" create a file test.txt
+
+2. In Assimbly click on "Create flow" in the flows page. Give the flow the name "TestFlow" and leave all general options empty.
 3. Create from, to and error endpoints. All you need to do is choose the File component and put the directories in the URI field like in the following picture:
 
 ![File Component](https://github.com/assimbly/documentation/blob/master/File_Endpoint.JPG)
 
 4) As last step 'Save' the flow. This brings you back to the main page. The new flow should be listed. 
 
-5) Click on the start button to start the flow. Messages in the "C:\messages\in" are picked up by the from endpoint and should appear in the out directory. In case anything goes wrong messages are sent to the error endpoint (In this example the 'C:\messages\error' directory)
+5) Click on the start button to start the flow. Messages in the "C:\messages\in" are picked up by the from endpoint and should appear in the out directory. In case anything goes wrong, messages are sent to the error endpoint (In this example the 'C:\messages\error' directory)
+
 
 # Manuel
 
@@ -92,7 +113,7 @@ Assimbly gateway is message gateway with the following characteristics:
 2. Portal: it's a point of access.
 3. Message: Messages are central. Messages mostly have a payload (for example a XML) and some headers.
 
-Assimbly gateway tries to fulfill these characteristics as it acts as a portal for one or more endpoints. These endpoints are for example an application, a broker or a location. Endpoints that are linked together form a flow. Between the endpoint messages are flowing. 
+Assimbly gateway tries to fulfill these characteristics as it acts as a portal for one or more endpoints. These endpoints are for example an application, a broker or a location. Endpoints that are linked together form a flow. Between the endpoint messages are _flowing_. 
 
 _A gateway has the following fields:_
 
