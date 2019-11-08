@@ -101,7 +101,7 @@ In the "C:\messages\in" create a file test.txt
 5) Click on the start button to start the flow. Messages in the "C:\messages\in" are picked up by the from endpoint and should appear in the out directory. In case anything goes wrong, messages are sent to the error endpoint (In this example the 'C:\messages\error' directory)
 
 
-# Manuel
+# Manual
 
 The sections below explain Assimbly in detail.
 
