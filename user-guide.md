@@ -74,7 +74,7 @@ After login the main page "flows" opens. On first login a Gateway with the name 
 2. broker type
 3. artemis type
 
-In the [manuel](#manuel) paragraph the gateway types and its fields are explained in more detail. 
+In the [manual](#manual) paragraph the gateway types and its fields are explained in more detail. 
 
 
 ## First flow
