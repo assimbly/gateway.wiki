@@ -191,13 +191,31 @@ A flow have 5 basic actions:
 
 From the main page the actions which are available have active buttons. When you start a flow you can see the status of flow change from inactive to active. In case of an error the status button gets red. You can hover the status button to get more info. 
 
-## services
+## endpoints
 
-Services are components that are not endpoints, but can be used by endpoints. For example to set up connection to a remote database or broker.
+An endpoint is source or destination of a flow. An Assimbly endpoint consist of three parts:
 
-## headers
+1. URI 
 
-Message headers are a set of key/value pairs that can be added to the message as header. A header key is just a name. The header value can be set as:
+With an URI (Uniform Resource Identifier) an endpoint can be configured. The URI is set up the same way as in Camel:
+
+* scheme: To identify the component
+* context: To set the source or destination
+* options: Options for the component
+
+For example in Camel you can have to following URI:
+
+file:/pathToDirectory?directoryMustExist=true
+
+In Assimbly you select the scheme "file" then "/pathToDirectory" thereafter. Below you choose options if needed.
+    
+
+2. Headers
+
+Message headers are properties that can be added to messages. Basicly it's a set of key/value pairs. 
+
+A header key is just a name. 
+The header value can be set as:
 
     1) Constant: A fixed value
     2) XPATH: The is retrieved from the body of a XML message with help of a xpath expression.
@@ -207,6 +225,9 @@ The output of the body is by default a text message. By adding the header key "c
 
 When the message header is set on the "From" endpoint the headers will be set for all destinations. When the header is sent on a "To" endpoint, the message header is set for this specific endpoint.
 
+3. Services
+
+Services can be used by endpoints for example to set up connection to a remote database or broker. For these endoints the service is required, otherwise the service field is diabled
 
 ## environment variables
 
