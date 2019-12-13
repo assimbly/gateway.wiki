@@ -1,4 +1,4 @@
-The AWS S3 component passes a storage object to or extracts a storage object from a S3 Bucket in AWS cloud.
+The **AWS S3 component** passes a storage object to or extracts a storage object from a **S3 Bucket** in AWS cloud.
 
 Note: we outline a fast credentials config style which is not recommended, followed by a more elaborate credentials config style which seems to be the more preferred best practice to avoid plain text display of confidential S3 user credentials.
 
@@ -6,7 +6,7 @@ Note: we outline a fast credentials config style which is not recommended, follo
 
 Mandatory main input is:
 
-Name of S3 Bucket
+**Name of S3 Bucket**
 
 together with mostly a mandatory region option, as explained below.
 
@@ -20,29 +20,29 @@ for an S3 bucket named 'csvshare', do not just enter 'csvshare', but rather a un
 
 ## Services
 
-In order to make a custom S3 Bucket you might first consider to achive customization via service of type "[AWS S3 bucket](https://github.com/assimbly/gateway/wiki/service-aws-s3)". This service might be required.
+In order to make a custom S3 Bucket endpoint you might first consider to achieve customization via a service of type "[AWS S3 bucket](https://github.com/assimbly/gateway/wiki/service-aws-s3)". This service might be required.
 
 ## Common options (Bucket endpoint options)
 
 When the target EC2 enviroment does not reside in a default region, you have to specify a mandatory Bucket option as follows:
 
-region=`<region in a so called capitalized enum value notation>` e.g.,
+**region**=`<region in a so called capitalized enum value notation>` e.g.,
 
 region=EU_WEST_1
 
 Fast, insecure method of S3 user access key and secret key credentials:
 
-accesskey=`<S3 user access key>`
-secretkey=`<S3 user secret key>`
+**accesskey**=`<S3 user access key>`
+**secretkey**=`<S3 user secret key>`
 
-You may need to add this to both From and To endpoints, when working with both local EC2 and remote EC2 cloud environments.
+You may need to add the Bucket name parameter mentioned options, to both **From** and **To** endpoints, when working with both local EC2 and remote EC2 cloud environments.
 
-From endpoint options and header data:
+**From** endpoint _options_ and _header_ data:
 
 `<<TODO>>`
 
 
-To endpoint options and header data:
+**To** endpoint _options_ and _header_ data:
 
 `<<TODO>>`
 
