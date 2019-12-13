@@ -42,14 +42,23 @@ You may need to add the Bucket name parameter mentioned options, to both **From*
 
 Typically, you will need this S3 endpoint config for a S3 to File integration flow in Assimbly, as can be seen from the 2 following screenshots:
 
-
-
+S3 Endpoint:
 ![From endpoint sample config](https://github.com/assimbly/documentation/blob/master/s3ToFile.2.13dec2019.DHardjo.PNG)
+
+S3 Endpoint file header details for To File component downstream:
+![From endpoint sample header config](https://github.com/assimbly/documentation/blob/master/s3ToFile.header.1.13dec2019.DHardjo.PNG)
+
 
 **To** endpoint _options_ and _header_ data:
 
-`<<TODO>>`
+S3 Endpoint:
+![From endpoint sample config](https://github.com/assimbly/documentation/blob/master/fileToS3.2.13dec2019.DHardjo.PNG)
 
+S3 Endpoint file header details for From File component upstream: 1/2:
+![From endpoint sample header 1/2 config](https://github.com/assimbly/documentation/blob/master/fileToS3.header.1.13dec2019.DHardjo.PNG)
 
-For all options, see
+S3 Endpoint file header details for From File component upstream: 2/2:
+![From endpoint sample header 1/2 config](https://github.com/assimbly/documentation/blob/master/fileToS3.header2.1.13dec2019.DHardjo.PNG)
+
+For all elaborate Camel options, see
 [Camel documentation](https://camel.apache.org/components/latest/aws-s3-component.html)
