@@ -42,7 +42,9 @@ You may need to add the Bucket name parameter mentioned options, to both **From*
 
 Typically, you will need this S3 endpoint config for a S3 to File integration flow in Assimbly, as can be seen from the 2 following screenshots:
 
-![From endpoint sample](C:\Users\adm_dhardjopraijtno\Pictures\s3ToFile.1.13dec2019.DHardjo.PNG)
+
+
+![From endpoint sample](http://C:/Users/adm_dhardjopraijtno/Pictures/s3ToFile.1.13dec2019.DHardjo.PNG)
 
 **To** endpoint _options_ and _header_ data:
 
