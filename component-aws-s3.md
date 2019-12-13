@@ -44,7 +44,7 @@ Typically, you will need this S3 endpoint config for a S3 to File integration fl
 
 
 
-![From endpoint sample]( image C:/Users/adm_dhardjopraijtno/Pictures/s3ToFile.1.13dec2019.DHardjo.PNG)
+![From endpoint sample config](https://github.com/assimbly/documentation/blob/master/s3ToFile.2.13dec2019.DHardjo.PNG)
 
 **To** endpoint _options_ and _header_ data:
 
