@@ -12,7 +12,7 @@ together with mostly a mandatory region option, as explained below.
 
 ## URI Examples
 
-for an S3 bucket named 'csvshare', do not just enter 'csvshare', but rather a unique name prefixed by the customer organisation and department DNSname prefix e.g., `nl-caesar-sytergration-prod-csvshare-resource-01`
+for an S3 bucket named 'csvshare', do not just enter 'csvshare', but rather a unique name prefixed by the customer organisation and department DNSname prefix e.g., `nl-caesar-syntergration-prod-csvshare-resource-01`
 
 ## Bucket endpoint options
 
