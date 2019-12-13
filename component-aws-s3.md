@@ -1,4 +1,4 @@
-The AWS S3 component sends messages to or receives messages from a S3 Bucket in AWS cloud.
+The AWS S3 component passes a storage object to or extracts a storage object from a S3 Bucket in AWS cloud.
 
 Note: we outline a fast credentials config style which is not recommended, followed by a more elaborate credentials config style which seems to be the more preferred best practice to avoid plain text display of confidential S3 user credentials.
 
