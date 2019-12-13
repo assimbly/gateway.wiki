@@ -16,34 +16,35 @@ for an S3 bucket named 'csvshare', do not just enter 'csvshare', but rather a un
 
 ## Bucket endpoint options
 
-<<TODO>>
+`<<TODO>>`
 
 ## Services
 
-In order to make a custom S3 Bucket you might first consider to achive customization via service of type "[AWS S3 bucket(https://github.com/assimbly/gateway/wiki/service-aws-s3)". This service might be required.
+In order to make a custom S3 Bucket you might first consider to achive customization via service of type "[AWS S3 bucket](https://github.com/assimbly/gateway/wiki/service-aws-s3)". This service might be required.
 
 ## Common options (Bucket endpoint options)
 
 When the target EC2 enviroment does not reside in a default region, you have to specify a mandatory Bucket option as follows:
 
-region=<region in a so called capitalized enum value notation> e.g.}
+region=`<region in a so called capitalized enum value notation>` e.g.,
+
 region=EU_WEST_1
 
 Fast, insecure method of S3 user access key and secret key credentials:
 
-accesskey=<S3 user access key>
-secretkey=<S3 user secret key>
+accesskey=`<S3 user access key>`
+secretkey=`<S3 user secret key>`
 
 You may need to add this to both From and To endpoints, when working with both local EC2 and remote EC2 cloud environments.
 
 From endpoint options and header data:
 
-<<TODO>>
+`<<TODO>>`
 
 
 To endpoint options and header data:
 
-<<TODO>>
+`<<TODO>>`
 
 
 For all options, see
