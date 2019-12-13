@@ -17,6 +17,7 @@ Assimbly supports the following components:
 * [KAFKA](https://github.com/assimbly/gateway/wiki/component-kafka)
 * [RABBITMQ](https://github.com/assimbly/gateway/wiki/component-rabbitmq)
 * [REST](https://github.com/assimbly/gateway/wiki/component-rest)
+* [AWS-S3](https://github.com/assimbly/gateway/wiki/component-aws-s3)
 * [SLACK](https://github.com/assimbly/gateway/wiki/component-slack)
 * [SFTP](https://github.com/assimbly/gateway/wiki/component-sftp)
 * [SJMS](https://github.com/assimbly/gateway/wiki/component-sjms)
