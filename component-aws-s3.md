@@ -33,6 +33,7 @@ region=EU_WEST_1
 Fast, insecure method of S3 user access key and secret key credentials:
 
 **accesskey**=`<S3 user access key>`
+
 **secretkey**=`<S3 user secret key>`
 
 You may need to add the Bucket name parameter mentioned options, to both **From** and **To** endpoints, when working with both local EC2 and remote EC2 cloud environments.
