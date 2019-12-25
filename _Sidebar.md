@@ -3,11 +3,11 @@
 * [Background](https://github.com/assimbly/gateway/wiki/Rationale-&-Advantages)
 * [User Guide](https://github.com/assimbly/gateway/wiki/user-guide)
 * [Download](https://github.com/assimbly/gateway/releases)
-
+-----------------
 * [Design](https://github.com/assimbly/gateway/wiki/design)
 * [Development](https://github.com/assimbly/gateway/wiki/development)
 * [Deployment](https://github.com/assimbly/gateway/wiki/deployment)
-
+-----------------
 * [Components](https://github.com/assimbly/gateway/wiki/components)
 * [Services](https://github.com/assimbly/gateway/wiki/services)
 
