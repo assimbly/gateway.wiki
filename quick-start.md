@@ -1,6 +1,6 @@
 # Quick start
 
-_Prerequisites_:
+## Prerequisites
 
 The standalone version only needs Java (JRE). 
 
@@ -16,7 +16,7 @@ _Download_:
 
 * Get the latest [release](https://github.com/assimbly/gateway/releases)
 
-_Run_:
+## Run Assimbly
 
 * Open a terminal
 * CD naar gateway-[version].jar (for example cd C:\users\user\Download)
