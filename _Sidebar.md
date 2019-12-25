@@ -1,6 +1,7 @@
 
 * [Home](https://github.com/assimbly/gateway/wiki)
 * [Background](https://github.com/assimbly/gateway/wiki/Rationale-&-Advantages)
+* [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start)
 * [User Guide](https://github.com/assimbly/gateway/wiki/user-guide)
 * [Download](https://github.com/assimbly/gateway/releases)
 -----------------
