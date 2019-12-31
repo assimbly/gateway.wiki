@@ -1,6 +1,6 @@
 # User guide
 
-The sections below explain Assimbly in detail.
+The sections below explain Assimbly in detail. Go [here for a Quick Start](https://github.com/assimbly/gateway/wiki/quick-start)
 
 ## Gateway
 
