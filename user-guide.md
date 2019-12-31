@@ -38,6 +38,28 @@ In the second and third option an embedded ActiveMQ broker is started when the g
 
 In case you don't know, just choose "FILE". The component can always be changed during configuration of a flow.
 
+## Installation
+
+### Standalone
+
+See the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start) to start a local Assimbly from command line.
+
+### Window Service
+
+Assimbly can also be installed as a Windows Service. See [How to install as a Windows Service](#How-to-install-the-gateway-as-a-Windows-Service).
+
+### Docker
+
+Assimbly can also be started from Docker:
+
+docker run --name assimbly -p 8080:8080 skin27/assimbly:latest
+
+When started, the gateway can be reached at the following URL:
+
+[http://localhost:8080](http://localhost:8080)
+
+[More info](https://github.com/assimbly/gateway/wiki/Docker)
+
 
 ## What is a flow?
 
