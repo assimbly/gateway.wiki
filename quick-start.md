@@ -2,19 +2,29 @@
 
 ## Prerequisites
 
-The standalone version only needs Java (JRE). 
+### Download
 
-* [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 8 (Java 11 isn't supported)
+Get the latest [release](https://github.com/assimbly/gateway/releases).
 
-The version of a Java can be checked with the command: java -version
+### Java
 
-For the optional MySQL version you need to have an instance of MySQL running with a schema 'gateway'.
+The standalone version only needs [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 8 (Java 11 isn't supported). The version of a Java can be checked with the command: 
 
-* [MySql](https://dev.mysql.com/downloads/installer/) (optional)
+`java -version`
 
-_Download_:
+If you see something like
 
-* Get the latest [release](https://github.com/assimbly/gateway/releases)
+```
+java version "1.8.0_51"
+Java(TM) SE Runtime Environment (build 1.8.0_51-b16)
+Java HotSpot(TM) 64-Bit Server VM (build 25.51-b03, mixed mode)
+```
+
+you are good to go. Otherwise, download the Java Runtime Environment at http://java.com/
+
+### MySQL (Optional)
+
+For [MySql](https://dev.mysql.com/downloads/installer/) as database you need to have an instance of MySQL running with a schema 'gateway'.
 
 ## Run Assimbly
 
@@ -44,22 +54,6 @@ When Assimbly is started it prints the url where it's running. The terminal need
 Assimbly can also be started by double-clicking the jar file. To use double-clicking the JAVA_HOME environment variable must be set. If you cannot double-click the jar file, you may try [jarfix](https://johann.loefflmann.net/de/software/jarfix/index.html#Download). 
 
 When starting Assimbly by double-click the logs can only be viewed from the  file system (i.e. tail -f) or the GUI. See [logging](#logging).
-
-### Using Window Services
-
-Assimbly can also be installed as a Windows Service. See [How to install as a Windows Service](#How-to-install-the-gateway-as-a-Windows-Service).
-
-### Using Docker
-
-Assimbly can also be started from Docker:
-
-docker run --name assimbly -p 8080:8080 skin27/assimbly:latest
-
-When started, the gateway can be reached at the following URL:
-
-[http://localhost:8080](http://localhost:8080)
-
-[More info](https://github.com/assimbly/gateway/wiki/Docker)
 
 
 ## First login
