@@ -20,7 +20,7 @@ There are a lot of protocols and technologies in the world. These not always fit
 
 Get the latest [release](https://github.com/assimbly/gateway/releases)
 
-Follow the [User Guide](https://github.com/assimbly/gateway/wiki/user-guide) to get started.
+Follow the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start) to get started.
 
 All code and resources are on Github. So to develop you have to clone the Git repositories and build the gateway from source (see also [development](https://github.com/assimbly/gateway/wiki/development)). 
 
