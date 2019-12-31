@@ -8,7 +8,7 @@ Get the latest [release](https://github.com/assimbly/gateway/releases).
 
 ### Java
 
-The standalone version only needs [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 8 (Java 11 isn't supported). The version of a Java can be checked with the command: 
+The standalone version only needs [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 8 (Java 9+ isn't supported). The version of a Java can be checked with the command: 
 
 `java -version`
 
