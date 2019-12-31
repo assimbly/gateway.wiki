@@ -28,8 +28,8 @@ For [MySql](https://dev.mysql.com/downloads/installer/) as database you need to 
 
 ## Run Assimbly
 
-* Open a terminal
-* CD naar gateway-[version].jar (for example cd C:\users\user\Download)
+* Open a terminal.
+* CD to the directory which contains "gateway-[version].jar" (for example: cd C:\users\user\Download).
 * Start the application:
 
 `java -jar gateway-[version].jar`
