@@ -22,7 +22,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.51-b03, mixed mode)
 
 you are good to go. Otherwise, download the Java Runtime Environment at http://java.com/
 
-### MySQL (Optional)
+#### MySQL (Optional)
 
 For [MySql](https://dev.mysql.com/downloads/installer/) as database you need to have an instance of MySQL running with a schema 'gateway'.
 
