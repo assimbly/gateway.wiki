@@ -7,6 +7,10 @@ Assimbly gateway is a web application:
 
 As the main technologies are Java & Javascript (Typescript) you can develop it with any editor or IDE. We use [Spring tools 4](https://spring.io/tools4) as all have the Spring tools, but can still choose between Eclipse, Visual Studio Code or Atom. 
 
+You can follow the project activity here:
+
+[https://gitmemory.com/assimbly](https://gitmemory.com/assimbly)
+
 ## Building the project
 
 Before you can build this project, you must install and configure the following dependencies on your machine:
