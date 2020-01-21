@@ -1,42 +1,12 @@
 # User guide
 
-The sections below explain Assimbly in detail. Go [here for a Quick Start](https://github.com/assimbly/gateway/wiki/quick-start)
+The userguide explains Assimbly in detail. First part is about installation. Further the guide follows the GUI of Assimbly. This GUI consists of:
 
-## Gateway
+1) Main page (Flows)
+2) Settings
+3) Administration
+4) Account
 
-Assimbly gateway is message gateway with the following characteristics:
-
-1. Link: it's a link between endpoints, allow them to share information and bypass certain protocols.
-2. Portal: it's a point of access.
-3. Message: Messages are central. Messages mostly have a payload (for example a XML) and some headers.
-
-Assimbly gateway tries to fulfill these characteristics as it acts as a portal for one or more endpoints. These endpoints are for example an application, a broker or a location. Endpoints that are linked together form a flow. Between the endpoint messages are _flowing_. 
-
-_A gateway has the following fields:_
-
-* **Name** The name of the gateway.
-
-Choose here the name where the gateway acts like a portal for. For example the name of an application. However, you're free to give it any name you like. This name is displayed on the flows page.
-
-* **Type** Currently you can choose between two types of gateways:
-
-    1. Adapter
-    2. Broker (ActiveMQ Classic)
-    3. Artemis (ActiveMQ Artemis)
-
-In the first option Assimbly flows acts as an adapter between two points. Assimbly is thus a gateway to an external resource. For example a remote SFTP server or a remote broker.
-
-In the second and third option an embedded ActiveMQ broker is started when the gateway starts. Assimbly is then a gateway for an internal resource.
-
-[More info on brokers](https://github.com/assimbly/gateway/wiki/Brokers)
-
-
-* **Environment** The name of your environment. This is mostly how the environment at this stage is called, like _test1_. If you don't have a name, make the name the same as the stage.
-
-* **Stage** The stage of the environment in a DTAP street: _development_, _test_, _acceptance_, _production_.
-* **Default endpoint** Here you can choose the default components for from (source), to (destination) and error. For example when you want to use SFTP as a gateway, you can choose that component. 
-
-In case you don't know, just choose "FILE". The component can always be changed during configuration of a flow.
 
 ## Installation
 
@@ -46,7 +16,34 @@ See the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start) to s
 
 ### Window Service
 
-Assimbly can also be installed as a Windows Service. See [How to install as a Windows Service](#How-to-install-the-gateway-as-a-Windows-Service).
+Assimbly can also be installed as a Windows Service. 
+
+1) Download [winsw](https://github.com/kohsuke/winsw/releases)
+2) Rename "gateway-version.jar" to "gateway.jar"
+3) Rename winsw file WinSW.NET4 to "gateway.exe"
+4) Create a configuration XML file:
+
+```xml
+ <configuration>
+	<!-- Mandatory fields -->
+	<id>assimbly-gateway</id>
+	<name>Assimbly Gateway</name>
+	<description>Message gateway</description>
+	<executable>java</executable>
+	<!-- Optional fields. For all options check: https://github.com/kohsuke/winsw -->
+    <arguments>-Dserver.port=8090 -jar "gateway.jar"</arguments>	
+	<startmode>Automatic</startmode>
+	<logpath>%BASE%\logs</logpath>
+	<log mode="roll-by-time">
+	  <pattern>yyyyMMdd</pattern>
+	</log>
+ </configuration>
+```
+alternatively you can use [nssm](https://nssm.cc/) to install as a service.
+
+5) Open CMD as administrator and cd to the gateway directory then use following command:
+   
+         gateway.exe install
 
 ### Docker
 
@@ -160,6 +157,44 @@ Now in the flow configuration (or service/headers) you can use the key as variab
  key: connection
  value: prodserver:8090
 
+
+## Gateway
+
+Assimbly gateway is message gateway with the following characteristics:
+
+1. Link: it's a link between endpoints, allow them to share information and bypass certain protocols.
+2. Portal: it's a point of access.
+3. Message: Messages are central. Messages mostly have a payload (for example a XML) and some headers.
+
+Assimbly gateway tries to fulfill these characteristics as it acts as a portal for one or more endpoints. These endpoints are for example an application, a broker or a location. Endpoints that are linked together form a flow. Between the endpoint messages are _flowing_. 
+
+_A gateway has the following fields:_
+
+* **Name** The name of the gateway.
+
+Choose here the name where the gateway acts like a portal for. For example the name of an application. However, you're free to give it any name you like. This name is displayed on the flows page.
+
+* **Type** Currently you can choose between two types of gateways:
+
+    1. Adapter
+    2. Broker (ActiveMQ Classic)
+    3. Artemis (ActiveMQ Artemis)
+
+In the first option Assimbly flows acts as an adapter between two points. Assimbly is thus a gateway to an external resource. For example a remote SFTP server or a remote broker.
+
+In the second and third option an embedded ActiveMQ broker is started when the gateway starts. Assimbly is then a gateway for an internal resource.
+
+[More info on brokers](https://github.com/assimbly/gateway/wiki/Brokers)
+
+
+* **Environment** The name of your environment. This is mostly how the environment at this stage is called, like _test1_. If you don't have a name, make the name the same as the stage.
+
+* **Stage** The stage of the environment in a DTAP street: _development_, _test_, _acceptance_, _production_.
+* **Default endpoint** Here you can choose the default components for from (source), to (destination) and error. For example when you want to use SFTP as a gateway, you can choose that component. 
+
+In case you don't know, just choose "FILE". The component can always be changed during configuration of a flow.
+
+
 ## maintenance
 
 At the maintenance page you set a flow into maintenance mode. Choose the time the flows are paused. When the timer is finished the flows are automatically started again.
@@ -198,35 +233,6 @@ There are three ways to get logging of Assimbly
 Assimbly has SLL/TLS support build-in. This can be used by several components like SFTP/FTPS or HTTPS4. In most cases nothing has to be done in the flow and certificates can be centrally managed:
 
 [How to work with TLS Certificates?](https://github.com/assimbly/gateway/wiki/TLS-Certificates)
-
-# How to install the gateway as a Windows Service
-
-1) Download [winsw](https://github.com/kohsuke/winsw/releases)
-2) Rename "gateway-version.jar" to "gateway.jar"
-3) Rename winsw file WinSW.NET4 to "gateway.exe"
-4) Create a configuration XML file:
-
-```xml
- <configuration>
-	<!-- Mandatory fields -->
-	<id>assimbly-gateway</id>
-	<name>Assimbly Gateway</name>
-	<description>Message gateway</description>
-	<executable>java</executable>
-	<!-- Optional fields. For all options check: https://github.com/kohsuke/winsw -->
-    <arguments>-Dserver.port=8090 -jar "gateway.jar"</arguments>	
-	<startmode>Automatic</startmode>
-	<logpath>%BASE%\logs</logpath>
-	<log mode="roll-by-time">
-	  <pattern>yyyyMMdd</pattern>
-	</log>
- </configuration>
-```
-alternatively you can use [nssm](https://nssm.cc/) to install as a service.
-
-5) Open CMD as administrator and cd to the gateway directory then use following command:
-   
-         gateway.exe install
 
 # REST Client
 
