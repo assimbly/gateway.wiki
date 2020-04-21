@@ -152,7 +152,7 @@ Environment variables are placeholders for a specific environment. For example o
  key: connection
  value: testserver:8080
 
-Now in the flow configuration (or service/headers) you can use the key as variable: ${connection}. This variable will be replaced by the value _testserver:8080_ during start of the flow. You can export the configuration of test and import it in the production environment where you have the same key, but a different value:
+Now in the flow configuration (or service/headers) you can use the key as variable: @{connection}. This variable will be replaced by the value _testserver:8080_ during start of the flow. You can export the configuration of test and import it in the production environment where you have the same key, but a different value:
 
  key: connection
  value: prodserver:8090
