@@ -128,18 +128,11 @@ In Assimbly you select the scheme "file" then "/pathToDirectory" thereafter. Bel
 
 2. Headers
 
-Message headers are properties that can be added to messages. Basicly it's a set of key/value pairs. 
+Message headers are properties messages. Each property consist of key/value. Values can be set as a constant or with 
+a scripting language (jsonpath, xpath, groovy and simple). 
 
-A header key is just a name. 
-The header value can be set as:
+[Message Headers in detail](https://github.com/assimbly/gateway/wiki/Message-Headers)
 
-    1) Constant: A fixed value
-    2) XPATH: The is retrieved from the body of a XML message with help of a xpath expression.
-    3) Simple: Using a [Simple](https://camel.apache.org/simple.html) expression to fill the header value.
-
-The output of the body is by default a text message. By adding the header key "convertBodyTo" with the value "bytes" the output will be a bytes message (byte[]).
-
-When the message header is set on the "From" endpoint the headers will be set for all destinations. When the header is sent on a "To" endpoint, the message header is set for this specific endpoint.
 
 3. Services
 
