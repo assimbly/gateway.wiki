@@ -40,7 +40,7 @@ An example of a header with 5 key/value pairs:
 
 ![Headers](https://github.com/assimbly/documentation/blob/master/headers/CreateHeaders.JPG)
 
-After creation a header can be selection on every endpoint. It's thus possible to use the same header on multiple flows and endpoints.
+After creation a header can be selected on every endpoint. It's thus possible to use the same header on multiple flows and endpoints.
 
 ## Special headers
 
