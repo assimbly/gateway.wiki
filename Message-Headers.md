@@ -1,11 +1,11 @@
 
 ## What are headers?
 
-Every message in Camel consists of a body, header and attachement:
+Every message in Apache Camel consists of a body, header and attachement:
 
 ![Headers](https://github.com/assimbly/documentation/blob/master/headers/camel_headers.png)
 
-Message headers are properties on messages.Each header consist of a key/value pair. For example:
+Message headers are properties on messages. Each header consist of a key/value pair. For example:
 
 `myHeader1=23`
 `myHeader2=someText`
@@ -18,23 +18,25 @@ Every message has headers, but every component (protocol) use them differently. 
 
 The header value can be set as:
 
-    1) Constant: A fixed value
-    2) XPATH: Values are set from the message body with a [xpath](https://camel.apache.org/components/latest/languages/xpath-language.html) expression.
-    3) JSONPATH: Values are set from the message body with a [jsonpath](https://camel.apache.org/components/latest/languages/jsonpath-language.html) expression.
-    4) Simple: Values are set with [Simple](https://camel.apache.org/simple.html) expressions.
-    5) Groovy: Values are set with a [Groovy](https://camel.apache.org/components/latest/languages/groovy-language.html) expressions.
+1. Constant: A fixed value
+2. XPATH: Values are set from the message body with a [xpath](https://camel.apache.org/components/latest/languages/xpath-language.html) expression.
+3. JSONPATH: Values are set from the message body with a [jsonpath](https://camel.apache.org/components/latest/languages/jsonpath-language.html) expression.
+4. Simple: Values are set with [Simple](https://camel.apache.org/simple.html) expressions.
+5. Groovy: Values are set with a [Groovy](https://camel.apache.org/components/latest/languages/groovy-language.html) expressions.
 
 
 ## Headers in Assimbly
 
-In Assimbly a header contains 1 or more key/value pairs. Headers can be set on a from, to or error endpoint. When set on the from endpoint all destinations will receive the header. When set on to and error endpoint only this specific endpoint will receives the headers.
+In Assimbly a header contains 1 or more key/value pairs. Headers can be set on a from, to or error endpoint. When set on the from endpoint all destinations will receive the header. When set on a to or error endpoint only this specific endpoint will receives the headers.
 
-## How to create headers?
+## How to create a header?
 
 There are two ways to create a header
 
 1) Settings --> Header --> Create header
 2) Flows --> Create flow --> Endpoint (From/To/Error) --> Header
+
+An example of a header with 5 key/value pairs:
 
 ![Headers](https://github.com/assimbly/documentation/blob/master/headers/CreateHeaders.JPG)
 
@@ -46,7 +48,7 @@ Within Assimbly there are some special headers. These headers apply an action, l
 
 ### ConvertFormat
 
-This headers converts body of message from one dataformat to another. For this Assimbly uses [Assimbly DocConvert](https://github.com/assimbly/docconverter). The following headers are valid:
+This headersconverts the body of message from one dataformat to another. For this Assimbly uses [Assimbly DocConverter](https://github.com/assimbly/docconverter). The following entries are valid:
 
 
 | Header Key    | Header Value | Remark                     |
@@ -66,7 +68,7 @@ This headers converts body of message from one dataformat to another. For this A
 
 ### ConvertType
 
-The output of the body is by default a text message. By adding the header key "convertBodyTo" with the value "bytes" the output will be a bytes message (byte[]).
+The output of the body is by default a text message. By adding the header key "convertBodyTo" with the value "bytes" the output will be a bytes message (byte[]). The following entries are valid:
 
 | Header Key    | Header Value    | Remark                             |
 |---------------|-----------------|------------------------------------|
@@ -77,7 +79,7 @@ The output of the body is by default a text message. By adding the header key "c
 
 ### ReplyTo
 
-The 'ReplyTo' header set the reply destination from a URI. For example 'direct://someDestination' or 'file://C:\saveReply'
+The 'ReplyTo' header sets the reply destination from an URI. For example 'direct://someDestination' or 'file://C:\saveReply'. When a to endpoint returns a message the destination is used, otherwise ignored.
 
 | Header Key    | Header Value    | Remark                             |
 |---------------|-----------------|------------------------------------|
