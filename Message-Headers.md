@@ -48,7 +48,7 @@ Within Assimbly there are some special headers. These headers apply an action, l
 
 ### ConvertFormat
 
-This header converts the body of message from one dataformat to another. For this Assimbly uses [Assimbly DocConverter](https://github.com/assimbly/docconverter). The following entries are valid:
+This header converts the body of a message from one dataformat to another. For this Assimbly uses [Assimbly DocConverter](https://github.com/assimbly/docconverter). The following entries are valid:
 
 
 | Header Key    | Header Value | Remark                     |
