@@ -1,7 +1,7 @@
 
 ## What are headers?
 
-Every message in Apache Camel consists of a body, header and attachement:
+Every message in Apache Camel consists of a body, headers and attachements:
 
 ![Headers](https://github.com/assimbly/documentation/blob/master/headers/camel_headers.png)
 
@@ -10,7 +10,7 @@ Message headers are properties on messages. Each header consist of a key/value p
 `myHeader1=23`
 `myHeader2=someText`
 
-A header key is just a name. Values can be set as a constant or by a scripting language (jsonpath, xpath, groovy and simple). 
+In this example 'myHeader1' and 'myHeader2' are the header keys and '23' and 'someText' the header values. A header key is just a name. Values can be set as a constant or by a scripting language (jsonpath, xpath, groovy and simple). 
 
 Every message has headers, but every component (protocol) use them differently. For example there are HTTP headers or JMS Headers, whereas file only contains the body. Camel will automatically convert headers between components. For example JMS Headers to HTTP Headers.
 
