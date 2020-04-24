@@ -14,8 +14,6 @@ At the end we discuss how to use clients.
 
 ### Standalone
 
-## Run Assimbly
-
 * Open a terminal.
 * CD to the directory which contains "gateway-[version].jar" (for example: cd C:\users\user\Download).
 * Start the application:
@@ -49,11 +47,12 @@ Assimbly can also be installed as a Windows Service.
 	</log>
  </configuration>
 ```
-alternatively you can use [nssm](https://nssm.cc/) to install as a service.
-
 5) Open CMD as administrator and cd to the gateway directory then use following command:
    
-         gateway.exe install
+`         gateway.exe install`
+
+Note: Alternatively you can use [nssm](https://nssm.cc/) to install Assimbly as a Windows service.
+
 
 ### Docker
 
@@ -99,15 +98,16 @@ A flow is in the background executed as a Camel route, so why is it call a flow?
 
 There are four ways to create a new flow:
 
-**1) Wizard**
+**1) GUI**
 
-The default way to create a new flow is to use the wizard. 
+The default way to create a new flow is to use the gui. 
 
-* On the main page click the button "Create new flow"
-* Give the flow a name and choose autostart (if autostart is true the flow starts when the gateway starts).
-* Fill in the From endpoint. For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoints, for example to create a connection. Headers are always available.
-* Fill in the To endpoint. This works the same as for the from endpoint. To only difference as that you can add more endpoints (maximum is 3).
-* Fill in the Error endpoint. This works the same as for the from and to endpoint. The error endpoint is the destination if something goes wrong.
+* On the main page (flows) click the button "Create flow"
+* Give the flow a name.
+* There are various generic flow setting, that are explained in the 'i' (info)
+* **From endpoint**: For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoints, for example to create a connection. Headers are always available.
+* **To endpoint**: This works the same as for the from endpoint. To only difference as that you can add more endpoints (maximum is 3).
+* **Error endpoint**: This works the same as for the from and to endpoint. The error endpoint is the destination if something goes wrong.
 * Save the flow.
 
 **2) Import from Gateway settings**
@@ -122,6 +122,36 @@ When clicking on the name of flow in the main page you get a view of the flow co
 
 The REST API can be called. For this four resources need to be called, namely: flow, from endpoint, to endpoint and error endpoint.
 
+
+## Endpoints
+
+An endpoint is source or destination of a flow. An Assimbly endpoint consists of three parts:
+
+1. URI
+2. [Header](https://github.com/assimbly/gateway/wiki/Headers)
+3. [Service](https://github.com/assimbly/gateway/wiki/Services)
+
+### URI
+
+With an URI (Uniform Resource Identifier) an endpoint can be configured. The URI is set up the same way as in Camel:
+
+scheme://context?options
+
+* scheme: To identify the component
+* context: To set the source or destination
+* options: Options for the component
+
+For example in Camel you can have to following URI:
+
+file:/pathToDirectory?directoryMustExist=true
+
+In Assimbly you select the scheme "file" then set the context "/pathToDirectory". Below the context you choose options if needed.
+
+![FromEndpoint](https://github.com/assimbly/documentation/blob/master/File_From_Endpoint.JPG)
+    
+When you need more information about the component and its options you can click on the Camel button. The links to the latest [Camels Component Reference](https://camel.apache.org/components/latest/). The Assimbly buttons links to information on this wike.
+
+
 ## Running a flow
 
 A flow have 5 basic actions:
@@ -134,37 +164,19 @@ A flow have 5 basic actions:
 
 From the main page the actions which are available have active buttons. When you start a flow you can see the status of flow change from inactive to active. In case of an error the status button gets red. You can hover the status button to get more info. 
 
-## endpoints
-
-An endpoint is source or destination of a flow. An Assimbly endpoint consist of three parts:
-
-1. URI 
-
-With an URI (Uniform Resource Identifier) an endpoint can be configured. The URI is set up the same way as in Camel:
-
-* scheme: To identify the component
-* context: To set the source or destination
-* options: Options for the component
-
-For example in Camel you can have to following URI:
-
-file:/pathToDirectory?directoryMustExist=true
-
-In Assimbly you select the scheme "file" then "/pathToDirectory" thereafter. Below you choose options if needed.
-    
-Besides an URI also headers and services can be set.
-
 # Settings
+
+Settings are configuration that can be used in flows.
 
 ## Gateway
 
-Assimbly gateway is message gateway with the following characteristics:
+In Assimbly a gateway is collection of flows. The flows are moving messages between endpoints. Basicly Assimbly is a message gateway with the following characteristics:
 
 1. Link: it's a link between endpoints, allow them to share information and bypass certain protocols.
 2. Portal: it's a point of access.
 3. Message: Messages are central. Messages mostly have a payload (for example a XML) and some headers.
 
-Assimbly gateway tries to fulfill these characteristics as it acts as a portal for one or more endpoints. These endpoints are for example an application, a broker or a location. Endpoints that are linked together form a flow. Between the endpoint messages are _flowing_. 
+Assimbly gateway tries to fulfill these characteristics as it acts as a portal for one or more endpoints. These endpoints are for example an application, a broker or a location. Endpoints that are linked together form a flow. 
 
 [More info on Gateway](https://github.com/assimbly/gateway/wiki/Gateway)
 
