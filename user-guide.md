@@ -170,6 +170,9 @@ Choose here the name where the gateway acts like a portal for. For example the n
     2. Broker (ActiveMQ Classic)
     3. Artemis (ActiveMQ Artemis)
 
+[Gateway in detail](https://github.com/assimbly/gateway/wiki/Gateway)
+
+
 In the first option Assimbly flows acts as an adapter between two points. Assimbly is thus a gateway to an external resource. For example a remote SFTP server or a remote broker.
 
 In the second and third option an embedded ActiveMQ broker is started when the gateway starts. Assimbly is then a gateway for an internal resource.
@@ -197,19 +200,24 @@ The configuration of Assimbly is stored in a database. It's possible to export/i
 
 ## Broker
 
-[More info on brokers](https://github.com/assimbly/gateway/wiki/Brokers)
+On the broker page you can configure and manage an embedded [ActiveMQ](https://activemq.apache.org/) Broker. Bother ActiveMQ Classic (v5) en ActiveMQ Artemis are supported.
+
+[More info on brokers](https://github.com/assimbly/gateway/wiki/Broker)
+
 
 ## Headers
 
 Message headers are properties messages. Each property consist of key/value. Values can be set as a constant or with 
 a scripting language (jsonpath, xpath, groovy and simple). 
 
-[Message Headers in detail](https://github.com/assimbly/gateway/wiki/Message-Headers)
+More on headers](https://github.com/assimbly/gateway/wiki/Headers)
 
 
 ## Services
 
 Services can be used by endpoints for example to set up connection to a remote database or broker. For these endoints the service is required, otherwise the service field is diabled
+
+[More on services](https://github.com/assimbly/gateway/wiki/Services)
 
 ## environment variables
 
