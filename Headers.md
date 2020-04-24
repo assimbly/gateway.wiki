@@ -32,7 +32,7 @@ In Assimbly a header contains 1 or more key/value pairs. Headers can be set on a
 
 There are two ways to create a header
 
-1) Settings --> Header --> Create header
+1) Settings --> Headers --> Create header
 2) Flows --> Create flow --> Endpoint (From/To/Error) --> Header
 
 An example of a header with 5 key/value pairs:
