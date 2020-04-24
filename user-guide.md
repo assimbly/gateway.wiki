@@ -189,25 +189,20 @@ Services can be used by endpoints for example to set up connection to a remote d
 
 [More info on Services](https://github.com/assimbly/gateway/wiki/Services)
 
-## environment variables
 
-Environment variables are placeholders for a specific environment. For example on the testserver there is a variable:
+## Environment variables
 
- key: connection
- value: testserver:8080
-
-Now in the flow configuration (or service/headers) you can use the key as variable: @{connection}. This variable will be replaced by the value _testserver:8080_ during start of the flow. You can export the configuration of test and import it in the production environment where you have the same key, but a different value:
-
- key: connection
- value: prodserver:8090
+Environment variables make is possible to set values specific for an environment. When the variable is set it can be used with a flow.
 
 [More info on Environment Variables](https://github.com/assimbly/gateway/wiki/Environment-Variables)
+
 
 ## Offloading
 
 Offloading is a special "to endpoint" where a copy of a message is send to.
 
-[More on Offloading](https://github.com/assimbly/gateway/wiki/Offloading)
+[More info on Offloading](https://github.com/assimbly/gateway/wiki/Offloading)
+
 
 ## Security (TLS)
 
@@ -218,9 +213,18 @@ Assimbly has SLL/TLS support build-in. This can be used by several components li
 
 # Administration
 
-## maintenance
+Administration contains pages to administer Assimbly
 
-At the maintenance page you set a flow into maintenance mode. Choose the time the flows are paused. When the timer is finished the flows are automatically started again.
+1.  **User Management** Add, Edit or Delete users. User have either admin rights (manage and configure flows) or user rights (only manage flows).
+2.  **Metrics** Application metrics like CPU, Memory and number of threads.
+3.  **Health** Health endpoint like DiskSpace. Also available as REST Endpoint.
+4.  **Configuration** The application configuration (application.yml). This can be overwritten on startup.
+5.  **Maintenance** At the maintenance page you set a flow into maintenance mode. Choose the time the flows are paused. When the timer is finished the flows are automatically started again.
+6.  **Audits** Audit log of login of users.
+7.  **Logs** Application log of each class.
+8.  **Log viewer** Shows the last lines of the log file.
+9.  **API** All REST API endpoints.
+10. **Database** Database client (not in production mode).
 
 
 # Clients
