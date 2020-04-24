@@ -10,7 +10,7 @@ Assimbly let you reuse the flow configuration by cloning another flow. When clon
 
 ## Step 2: Configure the flow
 
-* The flow is completly configured but the name of the cloned flow is empty. We give it the name 'tutorial1'
+* The flow is completely configured but the name of the cloned flow is empty. We give it the name 'tutorial1'
 * To give more logging we change the log level from "OFF" to "INFO". 
 
 ![SetLogLevel](https://github.com/assimbly/documentation/blob/master/tutorial1/SetLogLevel.JPG)
@@ -118,6 +118,6 @@ You notice that the 'tutorial1' flow will not start. This is because the other f
 
 ![FlowStartError](https://github.com/assimbly/documentation/blob/master/tutorial1/FlowStartError.JPG)
 
-Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-request-reply) with an example of Request/Reply flow.
+Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-request-reply) with an example of a request/reply flow.
 
 
