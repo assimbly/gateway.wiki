@@ -14,7 +14,15 @@ At the end we discuss how to use clients.
 
 ### Standalone
 
-See the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start) to start a local Assimbly from command line.
+## Run Assimbly
+
+* Open a terminal.
+* CD to the directory which contains "gateway-[version].jar" (for example: cd C:\users\user\Download).
+* Start the application:
+
+`java -jar gateway-[version].jar`
+
+See the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start) to start a local Assimbly from command line in detail.
 
 ### Window Service
 
@@ -158,51 +166,13 @@ Assimbly gateway is message gateway with the following characteristics:
 
 Assimbly gateway tries to fulfill these characteristics as it acts as a portal for one or more endpoints. These endpoints are for example an application, a broker or a location. Endpoints that are linked together form a flow. Between the endpoint messages are _flowing_. 
 
-_A gateway has the following fields:_
-
-* **Name** The name of the gateway.
-
-Choose here the name where the gateway acts like a portal for. For example the name of an application. However, you're free to give it any name you like. This name is displayed on the flows page.
-
-* **Type** Currently you can choose between two types of gateways:
-
-    1. Adapter
-    2. Broker (ActiveMQ Classic)
-    3. Artemis (ActiveMQ Artemis)
-
-[Gateway in detail](https://github.com/assimbly/gateway/wiki/Gateway)
-
-
-In the first option Assimbly flows acts as an adapter between two points. Assimbly is thus a gateway to an external resource. For example a remote SFTP server or a remote broker.
-
-In the second and third option an embedded ActiveMQ broker is started when the gateway starts. Assimbly is then a gateway for an internal resource.
-
-* **Environment** The name of your environment. This is mostly how the environment at this stage is called, like _test1_. If you don't have a name, make the name the same as the stage.
-
-* **Stage** The stage of the environment in a DTAP street: _development_, _test_, _acceptance_, _production_.
-* **Default endpoint** Here you can choose the default components for from (source), to (destination) and error. For example when you want to use SFTP as a gateway, you can choose that component. 
-
-In case you don't know, just choose "FILE". The component can always be changed during configuration of a flow.
-
-### Export/Import
-
-The configuration of Assimbly is stored in a database. It's possible to export/import this configuration as XML. This can also be used for backup (for example when upgrading) or put the configuration to another stage (for example from DEVELOPMENT to TEST).
-
-### Export
-
-* Go to: Settings --> Gateway. Use the export button to export the complete gateway configuration.
-* From main screen. Click on Edit button of Flow. On the flow edit page use the export button to export a specific flow.
-
-### Import
-
-* * Go to: Settings --> Gateway. Use the import button to import the gateway or flow configuration.
- 
+[More info on Gateway](https://github.com/assimbly/gateway/wiki/Gateway)
 
 ## Broker
 
 On the broker page you can configure and manage an embedded [ActiveMQ](https://activemq.apache.org/) Broker. Bother ActiveMQ Classic (v5) en ActiveMQ Artemis are supported.
 
-[More info on brokers](https://github.com/assimbly/gateway/wiki/Broker)
+[More info on Broker](https://github.com/assimbly/gateway/wiki/Broker)
 
 
 ## Headers
@@ -210,14 +180,14 @@ On the broker page you can configure and manage an embedded [ActiveMQ](https://a
 Message headers are properties messages. Each property consist of key/value. Values can be set as a constant or with 
 a scripting language (jsonpath, xpath, groovy and simple). 
 
-More on headers](https://github.com/assimbly/gateway/wiki/Headers)
+[More info on Headers](https://github.com/assimbly/gateway/wiki/Headers)
 
 
 ## Services
 
 Services can be used by endpoints for example to set up connection to a remote database or broker. For these endoints the service is required, otherwise the service field is diabled
 
-[More on services](https://github.com/assimbly/gateway/wiki/Services)
+[More info on Services](https://github.com/assimbly/gateway/wiki/Services)
 
 ## environment variables
 
@@ -231,13 +201,19 @@ Now in the flow configuration (or service/headers) you can use the key as variab
  key: connection
  value: prodserver:8090
 
+[More info on Environment Variables](https://github.com/assimbly/gateway/wiki/Environment-Variables)
+
 ## Offloading
+
+Offloading is a special "to endpoint" where a copy of a message is send to.
+
+[More on Offloading](https://github.com/assimbly/gateway/wiki/Offloading)
 
 ## Security (TLS)
 
 Assimbly has SLL/TLS support build-in. This can be used by several components like SFTP/FTPS or HTTPS4. In most cases nothing has to be done in the flow and certificates can be centrally managed:
 
-[How to work with TLS Certificates?](https://github.com/assimbly/gateway/wiki/TLS-Certificates)
+[More info on Security (TLS)](https://github.com/assimbly/gateway/wiki/TLS-Certificates)
 
 
 # Administration
