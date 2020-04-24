@@ -1,6 +1,10 @@
-Assimbly supports the following service:
+Services are additional functions for a component. Assimbly autodetects if a service is required for a component or not. For example the file component has no service, because everything can be configured through options. For some other component a service is needed, mainly for connecting to a broker or database.
+
+Assimbly supports the following services:
 
 * [ACTIVEMQ](https://github.com/assimbly/gateway/wiki/service-activemq)
+* [AMAZONMQ](https://github.com/assimbly/gateway/wiki/service-amazonmq)
 * [JDBC](https://github.com/assimbly/gateway/wiki/service-jdbc)
 * [SONICMQ](https://github.com/assimbly/gateway/wiki/service-sonicmq)
+* [MQ](https://github.com/assimbly/gateway/wiki/service-mq)
 
