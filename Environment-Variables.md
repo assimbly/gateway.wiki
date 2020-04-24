@@ -6,7 +6,7 @@ Environment variables are placeholders for a specific environment. The variable 
 
 The configuration of endpoints are mostly specific for a particular environment. For example send a message to a testserver. The configuration cannot be copied as for production another server is used. To avoid this, variables can be set specific for an environment. In this way each environment dev, test, acceptance and production will all have the same flow configuration.
 
-## How to user environment Variables
+## How to configure Environment Variables?
 
 1. Go to Settings --> Environment Variables
 2. Click "Create Environment Variable"
