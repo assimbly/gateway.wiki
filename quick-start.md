@@ -1,5 +1,7 @@
 # Quick start
 
+Welcome to the quick start guide. Aim is to get Assimbly running and create your first flow!
+
 ## Prerequisites
 
 ### Download
@@ -8,7 +10,7 @@ Get the latest [release](https://github.com/assimbly/gateway/releases).
 
 ### Java
 
-The standalone version only needs [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 8 (Java 9+ isn't supported). The version of a Java can be checked with the command: 
+The standalone version only needs [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Version 8 or 11 are recommended. The version of a Java can be checked with the command: 
 
 `java -version`
 
@@ -24,7 +26,7 @@ you are good to go. Otherwise, download the Java Runtime Environment at http://j
 
 #### MySQL (Optional)
 
-For [MySql](https://dev.mysql.com/downloads/installer/) as database you need to have an instance of MySQL running with a schema 'gateway'.
+For [MySql](https://dev.mysql.com/downloads/installer/) as a database you need to have an instance of MySQL running with a schema 'gateway'.
 
 ## Run Assimbly
 
@@ -49,16 +51,15 @@ To use another port:
 * java -Dserver.port=8888 -jar gateway-[version].jar
 
 
-When Assimbly is started it prints the url where it's running. The terminal needs to stay open to keep the appliction running and to check the log.
+When Assimbly is started it prints the url where it's running. The terminal needs to stay open to keep the appliction running.
 
 Assimbly can also be started by double-clicking the jar file. To use double-clicking the JAVA_HOME environment variable must be set. If you cannot double-click the jar file, you may try [jarfix](https://johann.loefflmann.net/de/software/jarfix/index.html#Download). 
-
-When starting Assimbly by double-click the logs can only be viewed from the  file system (i.e. tail -f) or the GUI. See [logging](#logging).
+When starting Assimbly by double-click the logs can only be viewed from the  file system (i.e. tail -f) or the GUI.
 
 
 ## First login
 
-On first login you can use username/password: admin/admin
+On first login you can use the username/password: admin/admin
 
 After login the main page "flows" opens. On first login a Gateway with the name "default" is created. This is a gateway of the type "Adapter". A Gateway can be of three types:
 
