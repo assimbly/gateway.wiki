@@ -1,4 +1,6 @@
-Environment variables are placeholders for a specific environment.
+## What are environment variables?
+
+Environment variables are placeholders for a specific environment. The variable is set for each environment differently.
 
 ## Use case
 
