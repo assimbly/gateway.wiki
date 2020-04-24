@@ -1,3 +1,5 @@
+## What is offloading?
+
 Offloading is a special "to endpoint" where a copy of a message is send to. The endpoint is configured centrally (Settings Offloading). From there it can be used within every flow, by setting offloading to true.
 
 ## Use Case
