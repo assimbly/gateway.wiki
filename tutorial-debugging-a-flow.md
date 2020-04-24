@@ -114,7 +114,7 @@ In the last step of this tutorial we will force an error on startup.
 * Stop the 'tutorial1' flow and start the 'TestFlow'
 * Now start the 'tutorial1' flow again.
 
-You'll notice that the flow 'tutorial1' doesn't start. This is because the other flow already listens to the same directory and this is not allowed. Click on the flow name to see the details message.
+You'll notice that the flow 'tutorial1' doesn't start. This is because the other flow already listens to the same directory and this is not allowed. Click on the flow name to see a detailed error message.
 
 ![FlowStartError](https://github.com/assimbly/documentation/blob/master/tutorial1/FlowStartError.JPG)
 
