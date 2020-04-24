@@ -6,7 +6,7 @@ Offloading is a special "to endpoint" where a copy of a message is send to. The 
 
 The main use case for offloading is to have one endpoint for monitoring and analysis. For example you want to send a copy of messages to ElasticSearch. 
 
-## How to configure?
+## How to configure offloading?
 
 1. Go to Setting --> Offloading
 2. Configure the endpoint (just like a to endpoint in flow)
