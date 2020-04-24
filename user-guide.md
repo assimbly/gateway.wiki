@@ -1,11 +1,13 @@
 # User guide
 
-The userguide explains Assimbly in detail. First part is about installation. Further the guide follows the GUI of Assimbly. This GUI consists of:
+The userguide explains Assimbly in detail. First part is about installation and logging. Further the guide follows the GUI of Assimbly. This GUI consists of:
 
 1) Main page (Flows)
 2) Settings
 3) Administration
 4) Account
+
+At the end we discuss how to use clients.
 
 
 ## Installation
@@ -57,6 +59,23 @@ When started, the gateway can be reached at the following URL:
 
 [More info](https://github.com/assimbly/gateway/wiki/Docker)
 
+## Logging
+
+There are three ways to get logging of Assimbly
+
+1) Command Line: When started from command line (with java -jar) you see the log in System.out.
+2) File System: The log file of Assimbly is created in the user.home directory:
+
+           ${user.home}/.assimbly/%d{yyyy-MM-dd}.assimbly.log
+
+(on Windows for example: C:\Users\username\.assimbly\2019-01-01.assimbly.log). 
+
+3) GUI. The log is also directly reachable from the browser:
+
+          Administration --> Log viewer
+
+
+# Flows
 
 ## What is a flow?
 
@@ -125,31 +144,9 @@ file:/pathToDirectory?directoryMustExist=true
 
 In Assimbly you select the scheme "file" then "/pathToDirectory" thereafter. Below you choose options if needed.
     
+Besides an URI also headers and services can be set.
 
-2. Headers
-
-Message headers are properties messages. Each property consist of key/value. Values can be set as a constant or with 
-a scripting language (jsonpath, xpath, groovy and simple). 
-
-[Message Headers in detail](https://github.com/assimbly/gateway/wiki/Message-Headers)
-
-
-3. Services
-
-Services can be used by endpoints for example to set up connection to a remote database or broker. For these endoints the service is required, otherwise the service field is diabled
-
-## environment variables
-
-Environment variables are placeholders for a specific environment. For example on the testserver there is a variable:
-
- key: connection
- value: testserver:8080
-
-Now in the flow configuration (or service/headers) you can use the key as variable: @{connection}. This variable will be replaced by the value _testserver:8080_ during start of the flow. You can export the configuration of test and import it in the production environment where you have the same key, but a different value:
-
- key: connection
- value: prodserver:8090
-
+# Settings
 
 ## Gateway
 
@@ -177,9 +174,6 @@ In the first option Assimbly flows acts as an adapter between two points. Assimb
 
 In the second and third option an embedded ActiveMQ broker is started when the gateway starts. Assimbly is then a gateway for an internal resource.
 
-[More info on brokers](https://github.com/assimbly/gateway/wiki/Brokers)
-
-
 * **Environment** The name of your environment. This is mostly how the environment at this stage is called, like _test1_. If you don't have a name, make the name the same as the stage.
 
 * **Stage** The stage of the environment in a DTAP street: _development_, _test_, _acceptance_, _production_.
@@ -187,53 +181,73 @@ In the second and third option an embedded ActiveMQ broker is started when the g
 
 In case you don't know, just choose "FILE". The component can always be changed during configuration of a flow.
 
-
-## maintenance
-
-At the maintenance page you set a flow into maintenance mode. Choose the time the flows are paused. When the timer is finished the flows are automatically started again.
-
-# Export/Import
+### Export/Import
 
 The configuration of Assimbly is stored in a database. It's possible to export/import this configuration as XML. This can also be used for backup (for example when upgrading) or put the configuration to another stage (for example from DEVELOPMENT to TEST).
 
-## Export
+### Export
 
 * Go to: Settings --> Gateway. Use the export button to export the complete gateway configuration.
 * From main screen. Click on Edit button of Flow. On the flow edit page use the export button to export a specific flow.
 
-## Import
+### Import
 
 * * Go to: Settings --> Gateway. Use the import button to import the gateway or flow configuration.
  
 
-# Logging
+## Broker
 
-There are three ways to get logging of Assimbly
+[More info on brokers](https://github.com/assimbly/gateway/wiki/Brokers)
 
-1) Command Line: When started from command line (with java -jar) you see the log in System.out.
-2) File System: The log file of Assimbly is created in the user.home directory:
+## Headers
 
-           ${user.home}/.assimbly/%d{yyyy-MM-dd}.assimbly.log
+Message headers are properties messages. Each property consist of key/value. Values can be set as a constant or with 
+a scripting language (jsonpath, xpath, groovy and simple). 
 
-(on Windows for example: C:\Users\username\.assimbly\2019-01-01.assimbly.log). 
+[Message Headers in detail](https://github.com/assimbly/gateway/wiki/Message-Headers)
 
-3) GUI. The log is also directly reachable from the browser:
 
-          Administration --> Log viewer
+## Services
 
-# Security
+Services can be used by endpoints for example to set up connection to a remote database or broker. For these endoints the service is required, otherwise the service field is diabled
+
+## environment variables
+
+Environment variables are placeholders for a specific environment. For example on the testserver there is a variable:
+
+ key: connection
+ value: testserver:8080
+
+Now in the flow configuration (or service/headers) you can use the key as variable: @{connection}. This variable will be replaced by the value _testserver:8080_ during start of the flow. You can export the configuration of test and import it in the production environment where you have the same key, but a different value:
+
+ key: connection
+ value: prodserver:8090
+
+## Offloading
+
+## Security (TLS)
 
 Assimbly has SLL/TLS support build-in. This can be used by several components like SFTP/FTPS or HTTPS4. In most cases nothing has to be done in the flow and certificates can be centrally managed:
 
 [How to work with TLS Certificates?](https://github.com/assimbly/gateway/wiki/TLS-Certificates)
 
-# REST Client
+
+# Administration
+
+## maintenance
+
+At the maintenance page you set a flow into maintenance mode. Choose the time the flows are paused. When the timer is finished the flows are automatically started again.
+
+
+# Clients
+
+## REST Client
 
 Assimbly has an extensive REST API. This means that all functionality in the GUI can also be call from any REST client. More information can be found:
 
 [How to call Assimbly from an external REST client?](https://github.com/assimbly/gateway/wiki/REST-Clients)
 
-# Hawtio
+## Hawtio
 
 [Hawtio](https://hawt.io/) is a web console to monitor and manage Java applications.
 
