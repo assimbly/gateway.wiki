@@ -12,5 +12,13 @@ Assimbly supports the following services:
 * [SONICMQ](https://github.com/assimbly/gateway/wiki/service-sonicmq)
 * [MQ](https://github.com/assimbly/gateway/wiki/service-mq)
 
-Click on the service on how to create the service.
+
+## How to create a service?
+
+There are two ways to create a header
+
+1) Settings --> Services--> Create Service
+2) Flows --> Create flow --> Endpoint (From/To/Error) --> Service
+
+Click on the service type in last paragraph on how to create the service.
 
