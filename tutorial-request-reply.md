@@ -51,9 +51,13 @@ After the changes you can save the flow
 
 You should now see the reply message in "C:\messages\reply". In the file you get the answer of the calculation (In case you didn't know already :))
 
-By default a flow is one way (InOnly) so nothing is done with any reply. By setting the "ReplyTo" header you can send it to any endpoint. When you need another flow to use the reply you can just give it name. For example 'myReply'. Then you can use in another FROM endpoint the following URI: VM:myReply.
+### Explanation on Request/Reply
+
+By default a flow is one way (InOnly) so nothing is done with any reply. By setting the "ReplyTo" header you can send it to any endpoint. When you need another flow to use the reply then you can only need to set a name as value. For example 'myReply'. Then you can use in another FROM endpoint with the following URI: VM:myReply.
 
 Note: The JMS component has it own option "exchangePattern=InOut" to set the replyto.
+
+-------------
 
 Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) with an example of a message queueing flow.
 
