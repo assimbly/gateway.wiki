@@ -52,9 +52,25 @@ The username/password are the default one. You can change them when editing the 
 
 After the changes you can save the flow
 
-## Step 3: Test the flow
+## Step 4: JMSToolbox
 
-* Create a file "calculatie.xml" (you can reuse the one of tutorial2). The file should have to following content:
+JMSToolbox is universal JMS client. It can used to view queues and send messages to it.
+
+* Download: https://github.com/jmstoolbox/jmstoolbox/releases
+* Unzip the file and start JMSToolbox
+* Go to File --> New Session
+** Create a new connection with same parameters as used in Asssimbly
+
+![CreateReplyHeader](https://github.com/assimbly/documentation/blob/master/tutorial2/CreateReplyHeader.JPG)
+
+Save the connection 
+
+By double-clicking on the name it will connect to the broker.
+
+## Step 5: Test the flow
+
+* Go to JMSToolbox and right-click on queue "TestQ1"
+* Send message. Put the following in the Payload (=body) of the message:
 
 ```xml
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tem="http://tempuri.org/">
@@ -68,12 +84,9 @@ After the changes you can save the flow
 </soapenv:Envelope>
 ```
 
-
 * Start the flow 'tutorial3'
 
-You should now see the reply message in "C:\messages\reply". In the file you get the answer of the calculation (In case you didn't know already :))
-
-### Explanation on Request/Reply
+As a result the messages will be moved from "TestQ1" to "TestQ2". This will not be a normal use. Most use cases will have a queue or topic as endpoint while the other endpoint has another protocol, like JBDC, FILE and so on. The broker will then act as a buffer and transport layer.
 
 -------------
 
