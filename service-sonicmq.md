@@ -11,3 +11,6 @@ The SonicMQ services creates a (shared) connection to a SonicMQ broker
 * url: tcp://localhost:2506
 * username: Administator
 * password: ********
+
+![SonicMQ_Connection](https://github.com/assimbly/documentation/blob/master/services/sonicmq/SonicMQ_Connection.JPG)
+
