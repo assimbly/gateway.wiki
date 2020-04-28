@@ -1,6 +1,6 @@
-The SonicMQ component sends messages to or receives messages from a SonicMQ broker. It is an extension on the SJMS component, so it inherits all options.
+The **SonicMQ component** sends messages to or receives messages from a SonicMQ broker. It is an extension on the SJMS component, so it inherits all options.
 
-Note: Because it's pure JMS implementation it doesn't support XQmessages (If just clearing a queue you can use the option allowNullBody=true)
+Note: Because it's pure JMS implementation it doesn't support multi-part (XQ) messages. If you just clearing a queue you can use the option allowNullBody=true. This will also pick multi-part messages.
 
 ## URI
 
@@ -15,6 +15,8 @@ for a queue named 'order' just add
 for a topic named 'order' you must include the topic: prefix
 
 `topic:order`
+
+![To-Endpoint-SonicMQ](https://github.com/assimbly/documentation/blob/master/components/sonicmq/To-Endpoint-SonicMQ.JPG)
 
 ## Services
 
