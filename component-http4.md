@@ -1,22 +1,26 @@
-The http(s)4 component calls a http(s) urls. It can be used on the client site to get or post HTTP messages.
+The **http component** calls a http(s) url. It can be used on the client site to get or post HTTP messages.
 
 ## URI
 
-If you have to call a http url then you can use the HTTP4 component. When calling a https url use the HTTPS4 component. For the URI you only need the part after 'http(s)://'.
+**URL Path**
 
-For example for the URL: https://example.com/order you need only need to add _example.com/order_ to Assimbly. 
+If you have to call a http url then you can use the **HTTP component**. When calling a https url use the **HTTPS component**. 
+
+You only need the _path_ after 'http(s)'.For example for the URL: https://example.com/order you need only need to add 
+
+_example.com/order_ to Assimbly. 
 
 ## URI Examples
 
-`http4://localhost:8080/order`
+For the url http://localhost:8080/order file in the following URI context:
 
-or
+`localhost:8080/order`
 
-`https4://example.com/order`
+![To-Enpoint_HTTPS](https://github.com/assimbly/documentation/blob/master/components/http/To-Enpoint_HTTPS.JPG)
 
 ## HTTPS
 
-For HTTPS (SSL/TLS certificates) you can use the HTTPS4 component. Assimbly has TLS support build-in.
+For HTTPS (SSL/TLS certificates) you can use the HTTPS component. Assimbly has TLS support build-in.
 
 [How to work with TLS Certificates?](https://github.com/assimbly/gateway/wiki/TLS-Certificates)
 
@@ -40,8 +44,12 @@ For example the property: ReplyTo=articleResponse. In that case the response mes
 
 ## Common options
 
+Most common option is
+
+**method**=<HTTP methode> e.g. GET or POST
+
 For all options, see
-[Camel documentation](https://github.com/apache/camel/blob/master/components/camel-http4/src/main/docs/http4-component.adoc)
+[Camel documentation](https://camel.apache.org/components/latest/http-component.html)
 
 ## Hosting an endpoint
 
