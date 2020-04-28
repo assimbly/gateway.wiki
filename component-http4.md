@@ -12,7 +12,7 @@ _example.com/order_ to Assimbly.
 
 ## URI Examples
 
-For the url http://localhost:8080/order file in the following URI context:
+For the url http://localhost:8080/order file add the following URI context:
 
 `localhost:8080/order`
 
