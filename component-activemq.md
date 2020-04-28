@@ -1,4 +1,4 @@
-The activemq component send messages to or receives messages from an ActiveMQ broker.
+The **Activemq component** send messages to or receives messages from an [ActiveMQ](https://activemq.apache.org/) broker.
 
 ## URI
 
@@ -13,6 +13,10 @@ for a queue named 'order' just add
 for a queue named 'order' you must include the topic: prefix
 
 `topic:order`
+
+### Screenshot: Creating endpoint for queue Test3
+
+![From_Endpoint_ActiveMQ](https://github.com/assimbly/documentation/blob/master/components/activemq/From_Endpoint_ActiveMQ.JPG)
 
 ## Service
 
