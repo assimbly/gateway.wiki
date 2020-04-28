@@ -4,7 +4,7 @@ The ActiveMQ service creates a (shared) connection to an ActiveMQ broker
 
 * url
 
-Note: When using the embedded broker (Gateway type=Broker): tcp://localhost:61616
+Note: When using the embedded [broker](https://github.com/assimbly/gateway/wiki/Broker): tcp://localhost:61616
 
 ## Example
 
