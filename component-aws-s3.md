@@ -18,9 +18,7 @@ For an S3 bucket named 'csvshare', just enter 'csvshare'. However to give a buck
 
 When the target EC2 enviroment does not reside in a default region, you have to specify a mandatory Bucket option as follows:
 
-**region**=`<region in a so called capitalized enum value notation>` e.g.,
-
-region=EU_WEST_1
+**region**=`<region in a so called capitalized enum value notation>` e.g. region=EU_WEST_1
 
 User access key and secret key credentials:
 
