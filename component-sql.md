@@ -1,8 +1,8 @@
-The SQL component lets you query a database.
+The **SQL component** lets you query a database.
 
 ## URI
 
-query
+**query**
 
 Note: The query is just a normal SQL query like a select, insert or call. However you don't need the `;` to close the statement. Recommended is to first test the query with a SQL Client like [DBeaver](https://dbeaver.io/) and then copy the SQL to Assimbly.
 
