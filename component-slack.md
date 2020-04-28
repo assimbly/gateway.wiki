@@ -1,4 +1,4 @@
-The slack component enables to send messages to Slack channels or users
+The **Slack component** enables to send messages to Slack channels or users
 
 ## URI
 
@@ -8,6 +8,8 @@ Name of the channel or user
 
 `#channelname`
     
+![To_Endpoint_Slack](https://github.com/assimbly/documentation/blob/master/components/slack/To_Endpoint_Slack.JPG)
+
 ## Common options
 
 Most common option is the 'webhookUrl'.
