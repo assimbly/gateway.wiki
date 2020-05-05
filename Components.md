@@ -1,12 +1,12 @@
 ## Introduction
 
-A Camel component adds support for a specific technology or protocol. The SFTP component for example let you send or receive files from a SFTP server. All components are listed on the [Camel Component Reference](https://camel.apache.org/components/latest/). Every component has extensive documentation.
+A Camel component adds support for a specific technology or protocol. The SFTP component for example let you send or receive files from a SFTP server. All components are listed on the [Camel Component Reference](https://camel.apache.org/components/latest/). Every component has extensive documentation.When selecting a component a component in an Assimbly endpoint this links directly to Camels Component reference. 
 
-When selecting a component a component in an Assimbly endpoint this links directly to the Component reference. There is also a links to [components](https://github.com/assimbly/gateway/wiki/components) information on this wiki. The Assimbly wiki enhances the Camel documentation with explanation, examples and screenshots.
+There is also a link to the component page on this wiki. The Assimbly wiki enhances the Camel documentation with explanation, examples and screenshots.
 
-## Links
+## Component pages
 
-Not every Camel component has an entry on the Assimbly wiki. You add a component or enhance one with extra information and add this to this page:
+Not every Camel component has an entry on the Assimbly wiki. You can add a component or enhance one with extra information and add the component to this page:
 
 * [ACTIVEMQ](https://github.com/assimbly/gateway/wiki/component-activemq)
 * [AMAZONMQ](https://github.com/assimbly/gateway/wiki/component-amazonmq)
