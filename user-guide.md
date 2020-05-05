@@ -148,8 +148,10 @@ file:/pathToDirectory?directoryMustExist=true
 In Assimbly you select the scheme "file" then set the context "/pathToDirectory". Below the context you choose options if needed.
 
 ![FromEndpoint](https://github.com/assimbly/documentation/blob/master/File_From_Endpoint.JPG)
+
+### Components
     
-When you need more information about the component and its options you can click on the Camel button. The links to the latest [Camels Component Reference](https://camel.apache.org/components/latest/). The Assimbly buttons links to information on this wike.
+When you need more information about the components and its options you can click on the Camel button. This links to the latest [Camel Component Reference](https://camel.apache.org/components/latest/). The Assimbly buttons links to the [components](https://github.com/assimbly/gateway/wiki/components) information on this wiki. The Assimbly wiki enhances the Camel documentation with explanation, examples and screenshots.
 
 
 ## Running a flow
