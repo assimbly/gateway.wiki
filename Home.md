@@ -12,7 +12,7 @@ The gateway lets you send data messages between endpoints (a flow). The purpose 
 
 On the background Apache Camel does the actual work. Assimbly only implements the point-to-point(s) intergration pattern of Camel. So if data only needs to transfered it can connect any supported endpoint by the [Assimbly Connector](https://github.com/assimbly/connector) directly.
 
-![Assimbly](https://github.com/assimbly/documentation/blob/master/assimbly.png)
+![Assimbly](https://github.com/assimbly/documentation/blob/master/Assimbly.png)
 
 # Why Assimbly Gateway?
 
