@@ -12,6 +12,8 @@ The gateway lets you send data messages between endpoints (a flow). The purpose 
 
 On the background Apache Camel does the actual work. Assimbly only implements the point-to-point(s) intergration pattern of Camel. So if data only needs to transfered it can connect any supported endpoint by the [Assimbly Connector](https://github.com/assimbly/connector) directly.
 
+![Assimbly](https://github.com/assimbly/documentation/blob/master/assimbly.png)
+
 # Why Assimbly Gateway?
 
 There are a lot of protocols and technologies in the world. These not always fit well together. Apache Camel is a great integration framework to let two parties exchange data. Camel provides several ways to create integration solutions, but is very extensive. The gateway provides a web application where you can easily configure flows (or routes as Camel calls them) and keep oversight. More on the rationale and advantages of Assimbly can be found at the [background page](https://github.com/assimbly/gateway/wiki/Rationale-&-Advantages) page.
