@@ -16,13 +16,25 @@ username@host/directoryName
 
 `server/order`
 
+## Screenshot
+
+![From_Endpoint_SFTP](https://github.com/assimbly/documentation/blob/master/components/sftp/FROM_ENDPOINT_SFTP.JPG)
+
+# Testing
+
+For local testing you can install freeFTPd as a local FTP/SFTP server:
+
+[freeFTPd Download](http://www.freesshd.com/?ctt=download)
+
+[Installing and configuring freeTPS](https://support.vyopta.com/hc/en-us/articles/360035160993-Vyopta-Monitoring-Installing-and-Configuring-freeFTPd)
+
 ## Common options
 
 Example of most common options:
 
-username=johndoe (this option isn't needed when using the URI: username@server/directory) 
-password=secret
-delete=true (Will delete file on FTP server after consuming)
+* username=johndoe (this option isn't needed when using the URI: username@server/directory) 
+* password=secret
+* delete=true (Will delete file on FTP server after consuming)
 
 
 For enabling scheduling you can use the following options:
