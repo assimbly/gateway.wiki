@@ -16,6 +16,10 @@ username@host/directoryName
 
 `server/order`
 
+## Screenshot
+
+![From_Endpoint_FTP](https://github.com/assimbly/documentation/blob/master/components/ftp/FROM_ENDPOINT_FTP.JPG)
+
 # Testing
 
 For local testing you can install freeFTPd as a local FTP/SFTP server:
@@ -29,10 +33,9 @@ For local testing you can install freeFTPd as a local FTP/SFTP server:
 
 Example of most common options:
 
-username=johndoe (this option isn't needed when using the URI: username@server/directory) 
-password=secret
-delete=true (Will delete file on FTP server after consuming)
-
+* username=johndoe (this option isn't needed when using the URI: username@server/directory) 
+* password=secret
+* delete=true (Will delete file on FTP server after consuming)
 
 For enabling scheduling you can use the following options:
 
