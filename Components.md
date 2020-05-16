@@ -4,6 +4,10 @@ A Camel component adds support for a specific technology or protocol. The SFTP c
 
 There is also a link to the component page on this wiki. The Assimbly wiki enhances the Camel documentation with explanation, examples and screenshots.
 
+# Support of Camel components
+
+Some Camel components will work out of the box with just the URI (for example the FILE component). Others need extra configuration. Assimbly doesn't support all components. I you need support please create a new [issue](https://github.com/assimbly/gateway/issues)
+
 ## Component pages
 
 Not every Camel component has an entry on the Assimbly wiki. You can add a component or enhance one with extra information and add the component to this page:
