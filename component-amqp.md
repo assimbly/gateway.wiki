@@ -14,19 +14,17 @@ for a queue named 'order' you must include the topic: prefix
 
 `topic:order`
 
-### Screenshot: Creating endpoint for queue Test3
+### Screenshot: Creating an endpoint
 
-![From_Endpoint_ActiveMQ](https://github.com/assimbly/documentation/blob/master/components/activemq/From_Endpoint_ActiveMQ.JPG)
+![TO_ENDPOINT_AMQP](https://github.com/assimbly/documentation/blob/master/components/amqp/TO_ENDPOINT_AMQP.JPG)
 
 ## Service
 
-In order to make a connection to a running broker there are two options. Either you choose a broker gateway which started an embedded ActiveMQ broker. Then no service (connection) is needed. 
-
-If you are connection to a remote ActiveMQ Broker you first need to create a service of type "[ActiveMQ connection](https://github.com/assimbly/gateway/wiki/service-activemq)". This service is then required.".
+To connect to a remote AMQP Broker you first need to create a service of type "[AMQP connection](https://github.com/assimbly/gateway/wiki/service-amqp)". This service is required.
 
 ## Common options
 
 clientId 
 
 For all options, see
-[Camel documentation](https://github.com/apache/camel/blob/master/components/camel-jms/src/main/docs/jms-component.adoc)
+[Camel documentation](https://camel.apache.org/components/latest/amqp-component.html)
