@@ -8,6 +8,7 @@ Assimbly supports the following services:
 
 * [ACTIVEMQ](https://github.com/assimbly/gateway/wiki/service-activemq)
 * [AMAZONMQ](https://github.com/assimbly/gateway/wiki/service-amazonmq)
+* [AMQP](https://github.com/assimbly/gateway/wiki/service-amqp)
 * [JDBC](https://github.com/assimbly/gateway/wiki/service-jdbc)
 * [SONICMQ](https://github.com/assimbly/gateway/wiki/service-sonicmq)
 * [MQ](https://github.com/assimbly/gateway/wiki/service-mq)
