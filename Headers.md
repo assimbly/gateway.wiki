@@ -41,6 +41,13 @@ An example of a header with 5 key/value pairs:
 
 After creation a header can be selected on every endpoint. It's thus possible to use the same header on multiple flows and endpoints.
 
+## How to use a header?
+You can use a header to set an option with a value.
+For example set the fileName property of the camel File scheme from a JMS property "X-Originalfilename":
+
+![Headers](https://github.com/assimbly/documentation/blob/master/headers/CreateHeaders.JPG)
+
+
 ## Special headers
 
 Within Assimbly there are some special headers. These headers apply an action, like conversion of the message body.
