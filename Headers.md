@@ -81,7 +81,7 @@ The output of the body is by default a text message. By adding the header key "c
 | ConvertType   | Body2Bytes      | Converts body to a byte[] message  |
 | ConvertType   | Body2String     | Converts body to a text message    |
 | ConvertType   | Body2File       | Converts body to a File message	   |
-| ConvertType   | Body2InputStream| Converts body to a byte[] message  |
+| ConvertType   | Body2InputStream| Converts body to a inputstream message  |
 
 ### ReplyTo
 
