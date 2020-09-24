@@ -45,7 +45,7 @@ This file can be sent to Zabbix using the following command:<br/>
 ## create zabbix items and triggers for your data
 Example zabbix template
 
-
+You should replace {flowname} for your own flow name as in your text file sent to zabbix. Copy all items and triggers from the example below for each flow you want to monitor.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
