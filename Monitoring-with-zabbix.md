@@ -7,7 +7,7 @@ Steps:
 
 
 ## get the data out of Assimbly using the REST service
-Create a REST client in any language you want
+Create a REST client in any programming language you want (i will include a groovy example later)
 
 Get an initial token by calling this URL and store the parameter XSRF-TOKEN it in a cookie named X-XSRF-TOKEN<br/>
 `GET http://your_assimbly_server:assimbly_port/api/account`
