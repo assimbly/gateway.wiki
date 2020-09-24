@@ -30,9 +30,9 @@ Save the retrieved data in a textfile, values are separated by a `<space>`<br/>
 `hostname zabbixkeyname unixtimestamp value`
 
 for example:<br/>
-`ASSIMBLYSERVER01 flow.maxprocessingtime[flow_name_from_a_to_b] 1600947605 188`<br/>
-`ASSIMBLYSERVER01 flow.lastprocessingtime[flow_name_from_a_to_b] 1600947605 31`<br/>
-`ASSIMBLYSERVER01 flow.meanprocessingtime[flow_name_from_a_to_b] 1600947605 54`<br/>
+`ASSIMBLYSERVER01 flow.status[flow_name_from_a_to_b] 1600947605 started`<br/>
+`ASSIMBLYSERVER01 flow.autostart[flow_name_from_a_to_b] 1600947605 true`<br/>
+`ASSIMBLYSERVER01 flow.alertcount[flow_name_from_a_to_b] 1600947605 1`<br/>
 `ASSIMBLYSERVER01 flow.lastexchangefailureexchangeid[flow_name_from_a_to_b] 1600947605 0`<br/>
 `ASSIMBLYSERVER01 flow.firstexchangefailuretimestamp[flow_name_from_a_to_b] 1600947605 0`<br/>
 `ASSIMBLYSERVER01 flow.firstexchangecompletedexchangeid[flow_name_from_a_to_b] 1600947605 ID-1221`<br/>
