@@ -18,15 +18,15 @@ Post the login form data to (make sure you re-use your cookie data from the prev
 Retrieve all flows from the assimbly instance<br/>
 `GET http://your_assimbly_server:assimbly_port/api/flows?page=0&size=250&sort=name,asc`
 
-Loop through the retrieved JSON with flowdata and GET their stats
-use these parameters out of each object for the stats request:<br/>
+Loop through the retrieved JSON with flowdata and GET their stats.<br/>
+Use these parameters from each object for the stats request:<br/>
 `<object>.gatewayId => <Gateway ID>`<br/>
 `<object>.id => <Flow ID>`<br/>
 `GET http://your_assimbly_server:assimbly_port/api/connector/<Gateway ID>/flow/stats/<Flow ID>`
 
 
 ## create the input file for zabbix_sender executable
-Save the retrieved data in a textfile, values are separated by a <space><br/>
+Save the retrieved data in a textfile, values are separated by a `<space>`<br/>
 `hostname zabbixkeyname unixtimestamp value`
 
 for example:<br/>
