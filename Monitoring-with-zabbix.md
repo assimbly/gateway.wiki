@@ -53,7 +53,7 @@ Example zabbix template with auto discovery
 <?xml version="1.0" encoding="UTF-8"?>
 <zabbix_export>
     <version>3.2</version>
-    <date>2020-10-09T07:03:07Z</date>
+    <date>2020-10-09T11:34:16Z</date>
     <groups>
         <group>
             <name>Templates</name>
@@ -102,7 +102,7 @@ Example zabbix template with auto discovery
                         <formula/>
                         <conditions/>
                     </filter>
-                    <lifetime>30</lifetime>
+                    <lifetime>10</lifetime>
                     <description/>
                     <item_prototypes>
                         <item_prototype>
@@ -375,7 +375,7 @@ Example zabbix template with auto discovery
                             <expression>{Assimbly Flow Status:flow.alertcount[{#FLOWNAME}].min(15m)}&gt;10</expression>
                             <recovery_mode>0</recovery_mode>
                             <recovery_expression/>
-                            <name>flow alert count is high:{#FLOWNAME}</name>
+                            <name>flow alert count is high:{#FLOWNAME} on {HOST.NAME}</name>
                             <correlation_mode>0</correlation_mode>
                             <correlation_tag/>
                             <url/>
@@ -391,7 +391,7 @@ Example zabbix template with auto discovery
                             <expression>{Assimbly Flow Status:flow.failureshandled[{#FLOWNAME}].last()}&gt;0</expression>
                             <recovery_mode>0</recovery_mode>
                             <recovery_expression/>
-                            <name>flow failures count rising: {#FLOWNAME}</name>
+                            <name>flow failures count rising: {#FLOWNAME} on {HOST.NAME}</name>
                             <correlation_mode>0</correlation_mode>
                             <correlation_tag/>
                             <url/>
@@ -407,7 +407,7 @@ Example zabbix template with auto discovery
                             <expression>{Assimbly Flow Status:flow.autostart[{#FLOWNAME}].str(true)}=1 and {Assimbly Flow Status:flow.status[{#FLOWNAME}].str(started)}=0</expression>
                             <recovery_mode>0</recovery_mode>
                             <recovery_expression/>
-                            <name>flow is not started: {#FLOWNAME}</name>
+                            <name>flow is not started: {#FLOWNAME} on {HOST.NAME}</name>
                             <correlation_mode>0</correlation_mode>
                             <correlation_tag/>
                             <url/>
@@ -423,7 +423,7 @@ Example zabbix template with auto discovery
                             <expression>{Assimbly Flow Status:flow.alertcount[{#FLOWNAME}].nodata(1h)}&lt;&gt;0</expression>
                             <recovery_mode>0</recovery_mode>
                             <recovery_expression/>
-                            <name>Flow no data for {ITEM.NAME&lt;1&gt;} on {HOST.NAME}</name>
+                            <name>Flow no data for {#FLOWNAME} on {HOST.NAME}</name>
                             <correlation_mode>0</correlation_mode>
                             <correlation_tag/>
                             <url/>
@@ -447,7 +447,6 @@ Example zabbix template with auto discovery
         </template>
     </templates>
 </zabbix_export>
-
 ```
 
 
