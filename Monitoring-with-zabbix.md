@@ -39,6 +39,7 @@ for example:<br/>
 `ASSIMBLYSERVER01 flow.firstexchangecompletedexchangeid[flow_name_from_a_to_b] 1600947605 ID-1221`<br/>
 `ASSIMBLYSERVER01 flow.lastexchangecompletedtimestamp[flow_name_from_a_to_b] 1600947605 2020-09-24T12:13:49`<br/>
 `ASSIMBLYSERVER01 flow.exchangescompleted[flow_name_from_a_to_b] 1600947605 9`<br/>
+The first line in this example is used for auto-discovery <br />
 
 This file can be sent to Zabbix using the following command:<br/>
 `zabbix_sender.exe -vv -c zabbix_agentd.win.conf -T -i zabbix_data_file.txt`
