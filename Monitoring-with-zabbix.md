@@ -1,12 +1,19 @@
-# This tutorial shows how you can monitor your flows in Zabbix
+In this tutorial you learn how to monitor an Assimbly Flow with [Zabbix](https://www.zabbix.com/)
 
-Steps:
-1. get the data out of Assimbly using the REST service
-2. create the input file for zabbix_sender executable
-3. create zabbix items and triggers for your data
+## Introduction
+
+Zabbix is an open source monitoring tool. It can alert you when something is wrong in Assimbly. The main flow to get data from Assimbly to Zabbix is as follow:
+
+![DataToZabboix](https://github.com/assimbly/documentation/blob/master/Assimbly_Monitoring_With_Zabbix.jpg)
+
+Main steps:
+1. Get the data out of Assimbly using the REST API
+2. Create the input file for zabbix_sender executable
+3. Create zabbix items and triggers for your data
 
 
-## get the data out of Assimbly using the REST service
+## Step 1: Get the data out of Assimbly using the REST service
+
 Create a REST client in any programming language you want (i will include a groovy example later)
 
 Get an initial token by calling this URL and store the parameter XSRF-TOKEN it in a cookie named X-XSRF-TOKEN<br/>
@@ -25,7 +32,8 @@ Use these parameters from each object for the stats request:<br/>
 `GET http://your_assimbly_server:assimbly_port/api/connector/<Gateway ID>/flow/stats/<Flow ID>`
 
 
-## create the input file for zabbix_sender executable
+## Step 2: Create the input file for zabbix_sender executable
+
 Save the retrieved data in a textfile, values are separated by a `<space>`<br/>
 `hostname zabbixkeyname unixtimestamp value`
 
@@ -44,10 +52,9 @@ The first line in this example is used for auto-discovery <br />
 This file can be sent to Zabbix using the following command:<br/>
 `zabbix_sender.exe -vv -c zabbix_agentd.win.conf -T -i zabbix_data_file.txt`
 
-## create zabbix items and triggers for your data
+## Step 3: Create zabbix items and triggers for your data
+
 Example zabbix template with auto discovery 
-
-
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -448,7 +455,3 @@ Example zabbix template with auto discovery
     </templates>
 </zabbix_export>
 ```
-
-
-
-
