@@ -81,6 +81,7 @@ There are three ways to view the logging of Assimbly
 
           Administration --> Log viewer
 
+[More info](https://github.com/assimbly/gateway/wiki/Logging)
 
 # Flows
 
