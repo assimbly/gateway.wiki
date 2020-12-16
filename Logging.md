@@ -3,17 +3,17 @@
 There are three ways to view the logging of Assimbly
 
 1. Command Line: When started from command line (with java -jar) you see the log in System.out.
-2. File System: When start as a service the log file of Assimbly is created in the user.home directory:
+2. File System: The log file of Assimbly is by default created in the user.home directory:
 
            ${user.home}/.assimbly/%d{yyyy-MM-dd}.assimbly.log
 
-(on Windows for example: C:\Users\username\\.assimbly\2019-01-01.assimbly.log). 
+(on Windows for example: C:\Users\username\.assimbly\2019-01-01.assimbly.log). 
 
 3. GUI. It's also possible to view the log within the browser:
 
           Administration --> Log viewer
 
-By default both FILE and CONSOLE are written.
+By default logs are written to FILE and CONSOLE.
 
 
 # Change log location
