@@ -18,6 +18,10 @@ for a queue named 'order' you must include the topic: prefix
 
 ![TO_ENDPOINT_AMQP](https://github.com/assimbly/documentation/blob/master/components/amqp/TO_ENDPOINT_AMQP.JPG)
 
+## SSL/TLS
+
+AMQPS makes use of the build-in Certificate store of Assimbly. More info you find [here](https://github.com/assimbly/gateway/wiki/TLS-Certificates)
+
 ## Service
 
 To connect to a remote AMQP Broker you first need to create a service of type "[AMQP connection](https://github.com/assimbly/gateway/wiki/service-amqp)". This service is required.
