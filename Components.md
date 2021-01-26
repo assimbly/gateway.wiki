@@ -18,6 +18,7 @@ Not every Camel component has an entry on the Assimbly wiki. You can add a compo
 * [ACTIVEMQ](https://github.com/assimbly/gateway/wiki/component-activemq)
 * [AMAZONMQ](https://github.com/assimbly/gateway/wiki/component-amazonmq)
 * [AMQP](https://github.com/assimbly/gateway/wiki/component-amqp)
+* [AMQPS](https://github.com/assimbly/gateway/wiki/component-amqps)
 * [AS2](https://github.com/assimbly/gateway/wiki/component-as2)
 * [AWS-S3](https://github.com/assimbly/gateway/wiki/component-aws-s3)
 * [DIRECT](https://github.com/assimbly/gateway/wiki/component-direct)
