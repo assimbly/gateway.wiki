@@ -1,4 +1,4 @@
-The **AMQP component** send messages to or receives messages from an AMQP broker.
+The **AMQP component** send messages to or receives messages from an AMQP broker over a SSL/TLS connection.
 
 ## URI
 
