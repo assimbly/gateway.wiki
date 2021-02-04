@@ -28,6 +28,7 @@ Not every Camel component has an entry on the Assimbly wiki. You can add a compo
 * [FTPS](https://github.com/assimbly/gateway/wiki/component-ftps)
 * [HTTP](https://github.com/assimbly/gateway/wiki/component-http)
 * [HTTPS](https://github.com/assimbly/gateway/wiki/component-http)
+* [IBMMQ](https://github.com/assimbly/gateway/wiki/component-ibmmq)
 * [IMAP](https://github.com/assimbly/gateway/wiki/component-imap)
 * [IMAPS](https://github.com/assimbly/gateway/wiki/component-imap)
 * [JETTY](https://github.com/assimbly/gateway/wiki/component-jetty)
