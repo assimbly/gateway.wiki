@@ -1,4 +1,4 @@
-The SonicMQ services creates a (shared) connection to a SonicMQ broker
+The SonicMQ service creates a (shared) connection to a SonicMQ broker
 
 ## Required fields
 
