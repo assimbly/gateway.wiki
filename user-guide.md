@@ -37,6 +37,8 @@ Assimbly can also be installed as a Windows Service.
 	<id>assimbly-gateway</id>
 	<name>Assimbly Gateway</name>
 	<description>Message gateway</description>
+	<!-- Set alternative path to Java executable -->
+    <!--<executable>D:\gateway\java\jdk11\bin\java.exe</executable>-->
 	<executable>java</executable>
 	<!-- Optional fields. For all options check: https://github.com/kohsuke/winsw -->
     <arguments>-Dserver.port=8090 -jar "gateway.jar"</arguments>	
