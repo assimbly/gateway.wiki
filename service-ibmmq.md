@@ -70,6 +70,7 @@ SSL isn't supported yet.
 
 ### Screenshot
 
+![IBMMQ_Connection.JPG](https://github.com/assimbly/documentation/blob/master/services/ibmmq/IBMMQ_Connection.JPG)
 
 ### More info
 
