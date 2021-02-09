@@ -60,8 +60,8 @@ SSL isn't supported yet.
 
 ## Example
 
-* host: localhost
-* port: 1416
+* url: localhost: localhost:1416
+* queuemanager: "QUEUE.MGR"
 * channel: "MQ.Channel"
 * username: Administator
 * password: ********
