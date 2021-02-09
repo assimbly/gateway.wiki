@@ -14,6 +14,10 @@ for a topic named 'order' you must include the topic: prefix
 
 `topic:order`
 
+![To-Endpoint-IBMMQ](https://github.com/assimbly/documentation/blob/master/IBMMQ_Endpoint.JPG)
+
+
+
 ## Services
 
 In order to make a connection to a running broker you first need to create a service of type "[IBMMQ connection](https://github.com/assimbly/gateway/wiki/service-ibmmq)". This service is required.
