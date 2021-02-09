@@ -12,7 +12,9 @@ A comma-separated list of host and port information which can be used to connect
 
 host[(port)],[host[(port)]]
 
-The port is optional and defaults to 1414 if it is not set.
+The port is optional and defaults to 1414 if it is not set. 
+
+Example: 127.0.0.1(1414),host2.example.com(1400) The default setting of this property is 'localhost(1414)' 
 
 ## Optional fields
 
