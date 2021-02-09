@@ -62,9 +62,9 @@ SSL isn't supported yet.
 
 ## Example
 
-* url: localhost: localhost:1416
-* queuemanager: "QUEUE.MGR"
-* channel: "MQ.Channel"
+* url: localhost: localhost(1416)
+* queuemanager: QUEUE.MGR
+* channel: MQ.Channel
 * username: Administator
 * password: ********
 
