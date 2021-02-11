@@ -24,7 +24,7 @@ OpenJDK 64-Bit Server VM AdoptOpenJDK (build 11.0.9.1+1, mixed mode)
 
 You are good to go. Otherwise, download the Java Runtime Environment at https://adoptopenjdk.net/
 
-Note: Java 8 (1.8) is need until Assimbly 3.0
+_Note:_ Java 8 (1.8) is used until Assimbly 3.0.
 
 
 ## Run Assimbly
