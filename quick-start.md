@@ -10,23 +10,22 @@ Get the latest [release](https://github.com/assimbly/gateway/releases).
 
 ### Java
 
-The standalone version only needs [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html). Version 8 or 11 are recommended. The version of a Java can be checked with the command: 
+The standalone version only needs [Java](https://adoptopenjdk.net/). Version 11 is needed. The version of a Java can be checked with the command: 
 
 `java -version`
 
-If you see something like
+If you see something like:
 
 ```
-java version "1.8.0_51"
-Java(TM) SE Runtime Environment (build 1.8.0_51-b16)
-Java HotSpot(TM) 64-Bit Server VM (build 25.51-b03, mixed mode)
+openjdk version "11.0.9.1" 2020-11-04
+OpenJDK Runtime Environment AdoptOpenJDK (build 11.0.9.1+1)
+OpenJDK 64-Bit Server VM AdoptOpenJDK (build 11.0.9.1+1, mixed mode)
 ```
 
-you are good to go. Otherwise, download the Java Runtime Environment at http://java.com/
+You are good to go. Otherwise, download the Java Runtime Environment at https://adoptopenjdk.net/
 
-#### MySQL (Optional)
+Note: Java 8 (1.8) is need until Assimbly 3.0
 
-For [MySql](https://dev.mysql.com/downloads/installer/) as a database you need to have an instance of MySQL running with a schema 'gateway'.
 
 ## Run Assimbly
 
