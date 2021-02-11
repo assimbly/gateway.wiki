@@ -68,6 +68,21 @@ When started, the gateway can be reached at the following URL:
 
 [More info](https://github.com/assimbly/gateway/wiki/Docker)
 
+
+### Scoop
+
+If you are on Windows you can also use scoop. This makes it easier installing and no admin right are needed. 
+
+Open a Windows PowerShell and use the following commands:
+
+```
+Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://get.scoop.sh')
+scoop bucket add java
+scoop install adopt11-hotspot
+
+java -jar gateway-[version].jar
+```
+
 ## Logging
 
 There are three ways to view the logging of Assimbly
