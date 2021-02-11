@@ -10,7 +10,7 @@ Get the latest [release](https://github.com/assimbly/gateway/releases).
 
 ### Java
 
-The standalone version only needs [Java](https://adoptopenjdk.net/). Version 11 is needed. The version of a Java can be checked with the command: 
+The standalone version only needs [Java](https://adoptopenjdk.net/) (Version 11). The version of a Java can be checked with the command: 
 
 `java -version`
 
