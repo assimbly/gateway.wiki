@@ -12,17 +12,32 @@ At the end we discuss how to use clients.
 
 ## Installation
 
+### Prerequisites
+
+[Java](https://adoptopenjdk.net/) (Version 11)
+
 ### Standalone
 
-* Open a terminal.
-* CD to the directory which contains "gateway-[version].jar" (for example: cd C:\users\user\Download).
-* Start the application:
+1) Get the latest [release](https://github.com/assimbly/gateway/releases).
+2) Open a terminal.
+3) CD to the directory which contains "gateway-[version].jar" (for example: cd C:\users\user\Download).
+4) Start the application:
 
 `java -jar gateway-[version].jar`
 
 See the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start) to start a local Assimbly from command line in detail.
 
-### Window Service
+### Windows Powershell
+ 
+Install Assimbly including Java using a Powershell script:
+
+1) [Download](https://github.com/assimbly/documentation/releases/download/1.0.0/install_assimbly.ps1) the script.
+2) Open a [Powershell](https://github.com/PowerShell/PowerShell) and cd  to download directory (for example cd "C:\users\myusername\Downloads").
+3) Run the script:
+
+`.\install_assimbly.ps1`
+
+### Windows Service
 
 Assimbly can also be installed as a Windows Service. 
 
@@ -68,20 +83,6 @@ When started, the gateway can be reached at the following URL:
 
 [More info](https://github.com/assimbly/gateway/wiki/Docker)
 
-
-### Scoop
-
-If you are on Windows you can also use scoop. This makes it easier installing and no admin right are needed. 
-
-Open a Windows PowerShell and use the following commands:
-
-```
-Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://get.scoop.sh')
-scoop bucket add java
-scoop install adopt11-hotspot
-
-java -jar gateway-[version].jar
-```
 
 ## Logging
 
