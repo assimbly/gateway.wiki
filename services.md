@@ -17,10 +17,10 @@ Assimbly supports the following services:
 
 ## How to create a service?
 
-There are two ways to create a header
+There are two ways to create a service:
 
 1) Settings --> Services--> Create Service
 2) Flows --> Create flow --> Endpoint (From/To/Error) --> Service
 
-Click on the service type in last paragraph on how to create the service.
+Click on the service type in the previous paragraph on how to create a specific service.
 
