@@ -1,69 +1,116 @@
 ## The project
 
-Assimbly gateway is a web application:
+Assimbly uses two Github repositories: 
 
-* Backend: Spring boot
-* Frontend: Angular 5+
+* https://github.com/assimbly/connector/ 
+* https://github.com/assimbly/gateway 
 
-As the main technologies are Java & Javascript (Typescript) you can develop it with any editor or IDE. We use [Spring tools 4](https://spring.io/tools4) as all have the Spring tools, but can still choose between Eclipse, Visual Studio Code or Atom. 
+The **Connector** contains all integration logic (Apache Camel and Apache ActiveMQ) and the **Gateway** contains the web application to manage and configure Assimbly Connector from the browser. The main technologies of the Gateway are:
 
-You can follow the project activity here:
+* Backend: Spring Boot
+* Frontend: Angular 8+
 
-[https://gitmemory.com/assimbly](https://gitmemory.com/assimbly)
+You can develop it with any editor or IDE. We use [Spring Tools 4](https://spring.io/tools), but you can of course choose other IDE's like Intellij, Eclipse or Visual Studio Code. 
 
-## Building the project
+The project activity can be tracked here:
 
-Before you can build this project, you must install and configure the following dependencies on your machine:
+* [https://gitmemory.com/assimbly](https://gitmemory.com/assimbly)
 
-1. [Node.js][]: We use Node to run a development web server and build the project.
-   Depending on your system, you can install Node either from source or as a pre-packaged bundle.
-2. [Yarn][]: We use Yarn to manage Node dependencies.
-   Depending on your system, you can install Yarn either from source or as a pre-packaged bundle.
-3. [Assimbly Connector](https://github.com/assimbly/connector): You first need to check out and build this Maven project.
+## Prerequisites
 
-After installing Node, you should be able to run the following command to install development tools.
-You will only need to run this command when dependencies change in [package.json](package.json).
+Before you can build the project, you must install and configure the following prerequisites on your machine:
 
-    yarn install
+1) [JDK 11](https://adoptopenjdk.net)
+2) [GIT](https://git-scm.com/downloads)
+3) [Maven](https://maven.apache.org/download.cgi)
+4) [NodeJS](https://nodejs.org/en/download/)
+5) [YARN](https://classic.yarnpkg.com/en/docs/install/#windows-stable)
 
-We use yarn scripts and [Webpack][] as our build system.
+If you are on Windows you can also [download and run](https://github.com/assimbly/documentation/releases/download/1.0.0/setup_assimbly_dev_environment.ps1) a PowerShell script (Powershell v5 or higher is needed). This script will download and install all prerequisites.
+
+### Optional install
+
+Jhipster 6.8: (https://www.jhipster.tech/installation/)
 
 
-Run the following commands in two separate terminals to create a blissful development experience where your browser
-auto-refreshes when files change on your hard drive.
 
-    ./gradlew
-    yarn start
+# Building the project
 
-[Yarn][] is also used to manage CSS and JavaScript dependencies used in this application. You can upgrade dependencies by
-specifying a newer version in [package.json](package.json). You can also run `yarn update` and `yarn install` to manage dependencies.
-Add the `help` flag on any command to see how you can use it. For example, `yarn help update`.
+## Assimbly connector
 
-The `yarn run` command will list all of the scripts available to run for this project.
+Here are the steps to setup [Assimbly Connector](https://github.com/assimbly/connector)
 
-### Managing dependencies
+### git
 
-For example, to add [Leaflet][] library as a runtime dependency of your application, you would run following command:
+```
+git clone https://github.com/assimbly/connector.git
+git fetch
+git checkout -t origin/develop
+```
 
-    yarn add --exact leaflet
+### maven
 
-To benefit from TypeScript type definitions from [DefinitelyTyped][] repository in development, you would run following command:
+```mvn clean install```
 
-    yarn add --dev --exact @types/leaflet
+_Note 1:_ Assimbly uses the Oracle driver that is downloaded from Oracle's own Maven Repository. If you don't have the Oracle Maven repository configured, you can also uncomment the Oracle dependencies/plugin in the pom.xml of the connectorModule.
 
-Then you would import the JS and CSS files specified in library's installation instructions so that [Webpack][] knows about them:
-Edit [src/main/webapp/app/vendor.ts](src/main/webapp/app/vendor.ts) file:
-~~~
-import 'leaflet/dist/leaflet.js';
-~~~
+_Note 2:_ To compile with with a specifiek JDK we have a toolchains.xml in our .m2 directory. 
 
-Edit [src/main/webapp/content/css/vendor.css](src/main/webapp/content/css/vendor.css) file:
-~~~
-@import '~leaflet/dist/leaflet.css';
-~~~
-Note: there are still few other things remaining to do for Leaflet that we won't detail here.
 
-For further instructions on how to develop with JHipster, have a look at [Using JHipster in development][].
+**Toolchains.xml Example:**
+
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<toolchains>
+	<!-- JDK toolchains -->
+	<toolchain>
+		<type>jdk</type>
+		<provides>
+			<version>8</version>
+		</provides>
+		<configuration>
+			<jdkHome>C:\\Program Files\\Java\\jdk1.8.0_172</jdkHome>
+		</configuration>
+	</toolchain>
+	<toolchain>
+		<type>jdk</type>
+		<provides>
+			<version>11</version>
+		</provides>
+		<configuration>
+			<jdkHome>C:\\Program Files\\AdoptOpenJDK\\jdk-11.0.9.101-hotspot</jdkHome>
+		</configuration>
+	</toolchain>
+</toolchains>
+```
+
+
+## Assimbly gateway
+
+Here are the steps to setup: [Assimbly Gateway](https://github.com/assimbly/gateway). The setup of the connector needs to be finished.
+
+### git
+
+```
+git clone https://github.com/assimbly/gateway.git
+git fetch
+git checkout -t origin/develop
+```
+
+### Gradle
+
+```./gradlew```
+
+
+### Running backend and frontend seperately
+
+When running in a separate terminal you can run the backend/frontend separately:
+
+Backend: ```gradlew -x webpack```
+Frontend: ```npm start```
+
 
 ## Building for production
 
@@ -85,14 +132,6 @@ Refer to [Using JHipster in production][] for more details.
 To launch your application's tests, run:
 
     ./gradlew test
-
-### Client tests
-
-Unit tests are run by [Karma][] and written with [Jasmine][]. They're located in [src/test/javascript/](src/test/javascript/) and can be run with:
-
-    yarn test
-
-For more information, refer to the [Running tests page][].
 
 ## Using Docker to simplify development (optional)
 
@@ -117,9 +156,6 @@ Then run:
 
 For more information refer to [Using Docker and Docker-Compose][], this page also contains information on the docker-compose sub-generator (`jhipster docker-compose`), which is able to generate docker configurations for one or several JHipster applications.
 
-## Continuous Integration (optional)
-
-To configure CI for your project, run the ci-cd sub-generator (`jhipster ci-cd`), this will let you generate configuration files for a number of Continuous Integration systems. Consult the [Setting up Continuous Integration][] page for more information.
 
 ## Add a new Camel component
 
@@ -136,26 +172,6 @@ Now rebuild the gateway as well and test the component. Some components work out
 
 ## JHipster
 
-Assimbly gateway was generated using JHipster 4.13.3, you can find documentation and help at [http://www.jhipster.tech/documentation-archive/v4.13.3](http://www.jhipster.tech/documentation-archive/v4.13.3).
+Assimbly gateway was generated using JHipster 6.8.0, you can find documentation and help at [http://www.jhipster.tech/documentation-archive/v6.8.0](http://www.jhipster.tech/documentation-archive/v6.8.0).
 
 [JHipster Homepage and latest documentation]: http://www.jhipster.tech
-[JHipster 4.13.3 archive]: http://www.jhipster.tech/documentation-archive/v4.13.3
-
-[Using JHipster in development]: http://www.jhipster.tech/documentation-archive/v4.13.3/development/
-[Using Docker and Docker-Compose]: http://www.jhipster.tech/documentation-archive/v4.13.3/docker-compose
-[Using JHipster in production]: http://www.jhipster.tech/documentation-archive/v4.13.3/production/
-[Running tests page]: http://www.jhipster.tech/documentation-archive/v4.13.3/running-tests/
-[Setting up Continuous Integration]: http://www.jhipster.tech/documentation-archive/v4.13.3/setting-up-ci/
-
-
-[Node.js]: https://nodejs.org/
-[Yarn]: https://yarnpkg.org/
-[Webpack]: https://webpack.github.io/
-[Angular CLI]: https://cli.angular.io/
-[BrowserSync]: http://www.browsersync.io/
-[Karma]: http://karma-runner.github.io/
-[Jasmine]: http://jasmine.github.io/2.0/introduction.html
-[Protractor]: https://angular.github.io/protractor/
-[Leaflet]: http://leafletjs.com/
-[DefinitelyTyped]: http://definitelytyped.org/
-
