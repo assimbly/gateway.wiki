@@ -123,8 +123,9 @@ The default way to create a new flow is to use the gui.
 * On the main page (flows) click the button "Create flow"
 * Give the flow a name.
 * There are various generic flow setting, that are explained in the 'i' (info)
-* **From endpoint**: For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoints, for example to create a connection. Headers are always available.
-* **To endpoint**: This works the same as for the from endpoint. To only difference as that you can add more endpoints (maximum is 3).
+* **From endpoint**: For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoints, for example to create a connection. Headers are always available. (maximum is 3)
+* **To endpoint**: Configuration works the same as for the from endpoint.
+* **Response endpoint**: Configuration works the same as for the from endpoint. Resonse Endpoint is attached to a specific To endpoint.
 * **Error endpoint**: This works the same as for the from and to endpoint. The error endpoint is the destination if something goes wrong.
 * Save the flow.
 
@@ -166,6 +167,8 @@ file:/pathToDirectory?directoryMustExist=true
 In Assimbly you select the scheme "file" then set the context "/pathToDirectory". Below the context you choose options if needed.
 
 ![FromEndpoint](https://github.com/assimbly/documentation/blob/master/File_From_Endpoint.JPG)
+
+Mostly the context is fixed, but you can also set it dynamically with a header ${header.MyHeader}.
 
 ### Components
     
