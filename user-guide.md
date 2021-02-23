@@ -84,6 +84,13 @@ When started, the gateway can be reached at the following URL:
 [More info](https://github.com/assimbly/gateway/wiki/Docker)
 
 
+## Command Line Parameters
+
+Assimbly support several command line parameters. 
+
+[More info](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters)
+
+
 ## Logging
 
 There are three ways to view the logging of Assimbly
@@ -229,7 +236,7 @@ Services can be used by endpoints for example to set up connection to a remote d
 
 Environment variables make is possible to set values specific for an environment. When the variable is set it can be used with a flow.
 
-[More info on Environment Variables](https://github.com/assimbly/gateway/wiki/Environment-Variables)
+[More info](https://github.com/assimbly/gateway/wiki/Environment-Variables)
 
 
 ## Offloading
