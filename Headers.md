@@ -47,6 +47,12 @@ For example set the fileName property of the camel File scheme from a JMS proper
 
 ![Headers](https://github.com/assimbly/documentation/blob/master/set-property-from-header.png)
 
+## RemoveHeaders
+
+To remove on or multiple headers you can add the following header
+
+Header key: RemoveHeaders (constant)
+Header value: {pattern} (for example: JMS*)
 
 ## Special headers
 
