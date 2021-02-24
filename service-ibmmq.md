@@ -33,10 +33,11 @@ Example: 127.0.0.1(1414),host2.example.com(1400) The default setting of this pro
 * **transporttype**: Type of transport (default=0)
 * **pollinginterval**:  The interval between scans of all receivers during asynchronous message delivery.
 * **maxbuffersize**: The maximum buffer size (integer)
+* **userauthenticationmqcp**: true (MQCSP authentication mode) or false (Compatibility mode)
 
 ### TransportType
 
-The default transporttype is 0 (BINDINGS or WMQ_CM_BINDINGS)
+The default transporttype is 1 (CLIENTor WMQ_CM_CLIENT)
 
 WMQ_CM_BINDINGS 				0
 WMQ_CM_CLIENT 					1
