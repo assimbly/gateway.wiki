@@ -22,12 +22,6 @@ Assimbly Gateway can be started with several command line parameters:
 * **Example:**   --application.gateway.base-directory=/path/todir
 * **Explanation:** Directory where resources stored (logs, certificates, database)
 
-### Base Directory
-
-* **Parameter:** application.gateway.base-directory
-* **Example:**   --application.gateway.base-directory=/path/todir
-* **Explanation:** Directory where resources stored (logs, certificates, database)
-
 ### Tracing
 
 * **Parameter:** application.gateway.tracing
