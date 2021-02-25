@@ -1,6 +1,6 @@
 ## Command Line Parameters
 
-Assimbly Gateway can be start with command line paramters as follows:
+Assimbly Gateway can be started with several command line parameters:
 
 `java -jar gataway.jar --parameter1=value1 --parameter2=value2`
 
@@ -40,3 +40,29 @@ Assimbly Gateway can be start with command line paramters as follows:
 * **Example:**   --application.gateway.debugging=true
 * **Explanation:** Turns on debug logging
 
+### Clean
+
+* **Parameter:** clean
+* **Example:**   --clean=true
+* **Explanation:** Delete the base-directory of .assimbly (removes all logs, alerts and data)
+
+### Backup
+
+* **Parameter:** backup
+* **Example:**   --backup=/pathto/directory
+* **Explanation:** Backup the base-directory to a specified directory
+
+### Restore
+
+* **Parameter:** restore
+* **Example:**   --restore=/pathto/directory
+* **Explanation:** Restore a previous made backup to the base-directory (overwrites existing base-directory)
+
+
+## Spring boot configuration
+
+Assimbly is a Spring Boot application. This means that it possible to set command line parameters from the Spring Boot configuration. You can find the configuration files [here](https://github.com/assimbly/gateway/tree/master/src/main/resources/config)
+
+### More info:
+
+[Spring Boot Externalized Configuration](https://docs.spring.io/spring-boot/docs/2.4.0/reference/html/spring-boot-features.html#boot-features-external-config)
