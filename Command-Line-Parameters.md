@@ -38,19 +38,19 @@ Assimbly Gateway can be started with several command line parameters:
 
 * **Parameter:** clean
 * **Example:**   --clean=true
-* **Explanation:** Delete the base-directory of .assimbly (removes all logs, alerts and data)
+* **Explanation:** Deletes the base-directory of .assimbly (removes all logs, alerts and data)
 
 ### Backup
 
 * **Parameter:** backup
 * **Example:**   --backup=/pathto/directory
-* **Explanation:** Backup the base-directory to a specified directory
+* **Explanation:** Backups the base-directory to a specified directory
 
 ### Restore
 
 * **Parameter:** restore
 * **Example:**   --restore=/pathto/directory
-* **Explanation:** Restore a previous made backup to the base-directory (overwrites existing base-directory)
+* **Explanation:** Restores a previous made backup to the base-directory (overwrites existing base-directory)
 
 
 ## Spring boot configuration
