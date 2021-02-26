@@ -65,8 +65,8 @@ Now create a new service:
 * Click on the '+' button of Service
 * Give the service the name 'EmbeddedBroker'
 	* URL=tcp://localhost:61616 
-	* Username=myUsername
-	* Password=myPassword
+	* Username=admin
+	* Password=admin
 * Save the service
 
 The username/password are the default one. You can change them when editing the broker file.
