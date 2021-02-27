@@ -52,6 +52,25 @@ Assimbly Gateway can be started with several command line parameters:
 * **Example:**   --restore=/pathto/directory
 * **Explanation:** Restores a previous made backup to the base-directory (overwrites existing base-directory)
 
+### Database url
+
+* **Parameter:** spring.datasource.url
+* **Example:**   --spring.datasource.url=jdbc:mysql://localhost:3306/gateway 
+* **Explanation:** JDBC url of an external database (MySQL, PostrgreSQL etc)
+
+### Database username
+
+* **Parameter:** spring.datasource.username
+* **Example:**   --spring.datasource.username=myUsername
+* **Explanation:** Username of an external database
+
+### Database username
+
+* **Parameter:** spring.datasource.password
+* **Example:**   --spring.datasource.password=myPassword
+* **Explanation:** Password of an external database
+
+
 
 ## Spring boot configuration
 
