@@ -100,7 +100,7 @@ The 'ReplyTo' header, sets the reply destination from an URI. For example 'direc
 
 ### Enrich
 
-The 'Enrich' header, sets an endpoint to enrich data. Example values are 'to' or 'response'. This means it doesn't send data, but receives the data.
+The 'Enrich' header, sets an endpoint to enrich data. Example values are 'to' or 'response'. This means it doesn't send data, but pulls (enrich) the data from the endpoint.
 
 | Header Key    | Header Value    | Remark                             |
 |---------------|-----------------|------------------------------------|
