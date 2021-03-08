@@ -91,8 +91,18 @@ The output of the body is by default a text message. By adding the header key "c
 
 ### ReplyTo
 
-The 'ReplyTo' header sets the reply destination from an URI. For example 'direct://someDestination' or 'file://C:\saveReply'. When a to endpoint returns a message the destination is used, otherwise ignored.
+The 'ReplyTo' header, sets the reply destination from an URI. For example 'direct://someDestination' or 'file://C:\saveReply'. When a to endpoint returns a message the destination is used, otherwise ignored.
 
 | Header Key    | Header Value    | Remark                             |
 |---------------|-----------------|------------------------------------|
 | ReplyTo       | {Camel URI}     | The destination of the reply       |
+
+
+### Enrich
+
+The 'Enrich' header, sets an endpoint to enrich data. Example values are 'to' or 'response'. This means it doesn't send data, but receives the data.
+
+| Header Key    | Header Value    | Remark                             |
+|---------------|-----------------|------------------------------------|
+| Enrich        | to              | Enrich to endpoint                 |
+| Enrich        | response        | Enrich response endpoint           |
