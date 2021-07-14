@@ -118,14 +118,21 @@ To optimize the gateway application for production, run:
 
     ./gradlew -Pprod clean bootJar
 
-This will concatenate and minify the client CSS and JavaScript files. It will also modify `index.html` so it references these new files.
+To only release the connector gateway application for production, run:
+
+    ./gradlew -Pconnector=true -Pprod clean bootJar
+
+To only release the connector gateway application for production, run:
+
+    ./gradlew -Pbroker=true -Pprod clean bootJar
+
+The jar file is place in /gateway/build/libs. The -Pprod flag will concatenate and minify the client CSS and JavaScript files. It will also modify `index.html` so it references these new files.
+
 To ensure everything worked, run:
 
     java -jar build/libs/*.war
 
 Then navigate to [http://localhost:8080](http://localhost:8080) in your browser.
-
-Refer to [Using JHipster in production][] for more details.
 
 ## Testing
 
