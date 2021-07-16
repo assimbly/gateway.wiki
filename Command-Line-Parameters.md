@@ -40,6 +40,13 @@ Assimbly Gateway can be started with several command line parameters:
 * **Example:**   --clean=true
 * **Explanation:** Deletes the base-directory of .assimbly (removes all logs, alerts and data)
 
+### Clean Database
+
+* **Parameter:** cleandb
+* **Example:**   --cleandb=true
+* **Explanation:** Deletes the database .assimbly (removes all data)
+
+
 ### Backup
 
 * **Parameter:** backup
