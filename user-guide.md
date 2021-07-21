@@ -248,7 +248,21 @@ Offloading is a special "to endpoint" where a copy of a message is send to.
 
 ## Security (TLS)
 
-Assimbly has SLL/TLS support build-in. This can be used by several components like SFTP/FTPS or HTTPS4. In most cases nothing has to be done in the flow and certificates can be centrally managed:
+Assimbly has SLL/TLS support build-in. This can be used by several components like:
+
+* HTTPS
+* SFTP/FTPS
+* IMAPS
+* SMTPS 
+* KAFKA
+* NETTY / NETTY-HTTP
+* VERTX-HTTP
+
+You can add certifcates through:
+
+Settings --> Certificates
+
+Certificates in the certificate store are automatically detected by a flow. You can specifically choose to only use the keystore or truststore by adding the "SSLContextParameter" option to a flow with the value #keystore or #truststore.
 
 [More info on Security (TLS)](https://github.com/assimbly/gateway/wiki/TLS-Certificates)
 
