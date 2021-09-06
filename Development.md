@@ -118,11 +118,11 @@ To optimize the gateway application for production, run:
 
     ./gradlew -Pprod clean bootJar
 
-To only release the connector gateway application for production, run:
+To only release the connector application for production, run:
 
     ./gradlew -Pconnector=true -Pprod clean bootJar
 
-To only release the connector gateway application for production, run:
+To only release the broker application for production, run:
 
     ./gradlew -Pbroker=true -Pprod clean bootJar
 
