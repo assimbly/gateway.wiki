@@ -2,15 +2,20 @@ The AMQP service creates a (shared) connection to an AMQP broker. For this it us
 
 ## Required fields
 
-* url
-
 Note: On an authorized client you need username and password. If not needed you can delete them from the service properties
 
-Example
+* url
 
-* url (amqp): amqp://localhost:5672
+Basic url is amqp://host:port
+
+Examples
+
+* amqp url: amqp://localhost:5672
+* amqps url: amqps://localhost:5672
 * multiple urls: failover:(amqp://localhost:5673,amqp://localhost:5674)
 * urls with options: failover:(amqp://localhost:5673,amqp://localhost:5674)?maxInactivityDurationInitialDelay=60000
+
+Note: amqps urls are automatically connected to the [certificate store](https://github.com/assimbly/gateway/wiki/TLS-Certificates).
 
 ### Screenshot
 
