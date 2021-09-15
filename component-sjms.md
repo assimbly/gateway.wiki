@@ -20,6 +20,13 @@ For the SJMS a MQ Connection is also needed (this sets up the connection factory
 
 When using "Artemis" as embedded broker use the properties from the broker.xml (otherwise just use the url:  tcp://localhost:61616)
 
+## Screenshot
+
+![To-Endpoint-SJMS](https://github.com/assimbly/documentation/blob/master/components/sjms/TO_ENDPOINT_SJMS.JPG)
+
+
+
+
 ## Common options
 
 For all options, see
