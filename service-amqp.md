@@ -9,6 +9,8 @@ Note: On an authorized client you need username and password. If not needed you 
 Example
 
 * url (amqp): amqp://localhost:5672
+* multiple urls: failover:(amqp://localhost:5673,amqp://localhost:5674)
+* urls with options: failover:(amqp://localhost:5673,amqp://localhost:5674)?maxInactivityDurationInitialDelay=60000
 
 ### Screenshot
 
