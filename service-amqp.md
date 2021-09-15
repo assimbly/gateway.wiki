@@ -8,7 +8,7 @@ Note: On an authorized client you need username and password. If not needed you 
 
 Basic url is amqp://host:port
 
-Examples
+_Examples:_
 
 * amqp url: amqp://localhost:5672
 * amqps url: amqps://localhost:5672
