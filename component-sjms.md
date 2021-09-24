@@ -16,7 +16,7 @@ for a queue named 'order' you must include the topic: prefix
 
 ## Service
 
-For the SJMS a MQ Connection is also needed (this sets up the connection factory). At least the broker url is needed and when used by the broker also an username and password.
+For the SJMS a [MQ Connection](https://github.com/assimbly/gateway/wiki/service-mq) is also needed (this sets up the connection factory). At least the broker url is needed and when used by the broker also an username and password.
 
 When using "Artemis" as embedded broker use the properties from the broker.xml (otherwise just use the url:  tcp://localhost:61616)
 
