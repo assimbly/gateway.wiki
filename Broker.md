@@ -55,3 +55,10 @@ Complete reference is on the ActiveMQ website:
 Complete reference is on the ActiveMQ website: 
 
 [https://activemq.apache.org/components/artemis/documentation/latest/configuration-index.html](https://activemq.apache.org/components/artemis/documentation/latest/configuration-index.html)
+
+### Clustered broker
+
+Mostly on production the broker has several nodes. Together these nodes form a cluster. Read more:
+
+[How to set up a cluster broker?](https://github.com/assimbly/gateway/wiki/Broker-Clustered)
+
