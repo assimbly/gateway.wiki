@@ -194,29 +194,6 @@ A flow have 5 basic actions:
 
 From the main page the actions which are available have active buttons. When you start a flow you can see the status of flow change from inactive to active. In case of an error the status button gets red. You can hover the status button to get more info. 
 
-# Settings
-
-Settings are configuration that can be used in flows.
-
-## Gateway
-
-In Assimbly a gateway is collection of flows. The flows are moving messages between endpoints. Basicly Assimbly is a message gateway with the following characteristics:
-
-1. Link: it's a link between endpoints, allow them to share information and bypass certain protocols.
-2. Portal: it's a point of access.
-3. Message: Messages are central. Messages mostly have a payload (for example a XML) and some headers.
-
-Assimbly gateway tries to fulfill these characteristics as it acts as a portal for one or more endpoints. These endpoints are for example an application, a broker or a location. Endpoints that are linked together form a flow. 
-
-[More info on Gateway](https://github.com/assimbly/gateway/wiki/Gateway)
-
-## Broker
-
-On the broker page you can configure and manage an embedded [ActiveMQ](https://activemq.apache.org/) Broker. Bother ActiveMQ Classic (v5) en ActiveMQ Artemis are supported.
-
-[More info on Broker](https://github.com/assimbly/gateway/wiki/Broker)
-
-
 ## Headers
 
 Message headers are properties messages. Each property consist of key/value. Values can be set as a constant or with 
@@ -232,6 +209,33 @@ Services can be used by endpoints for example to set up connection to a remote d
 [More info on Services](https://github.com/assimbly/gateway/wiki/Services)
 
 
+# Broker
+
+On the broker page you can configure and manage an embedded [ActiveMQ](https://activemq.apache.org/) broker. Both [ActiveMQ Classic](https://activemq.apache.org/components/classic/) (v5) and [ActiveMQ Artemis](https://activemq.apache.org/components/artemis/) are supported.
+
+The default broker is ActiveMQ Artemis, but this can be switched in the GUI.
+
+[More info on Broker](https://github.com/assimbly/gateway/wiki/Broker)
+
+
+# Settings
+
+Settings are configuration that can be used generally.
+
+## Gateway
+
+In Assimbly a gateway is a connector or broker gateway. 
+
+The connector flows are moving messages between endpoints. Basicly Assimbly is a message gateway with the following characteristics:
+
+1. Link: it's a link between endpoints, allow them to share information and bypass certain protocols.
+2. Portal: it's a point of access.
+3. Message: Messages are central. Messages mostly have a payload (for example a XML) and some headers.
+
+Assimbly gateway tries to fulfill these characteristics as it acts as a portal for one or more endpoints. These endpoints are for example an application, a broker or a location. Endpoints that are linked together form a flow. 
+
+[More info on Gateway](https://github.com/assimbly/gateway/wiki/Gateway)
+
 ## Environment variables
 
 Environment variables make is possible to set values specific for an environment. When the variable is set it can be used with a flow.
@@ -239,14 +243,7 @@ Environment variables make is possible to set values specific for an environment
 [More info](https://github.com/assimbly/gateway/wiki/Environment-Variables)
 
 
-## Offloading
-
-Offloading is a special "to endpoint" where a copy of a message is send to.
-
-[More info on Offloading](https://github.com/assimbly/gateway/wiki/Offloading)
-
-
-## Security (TLS)
+## Certificates (TLS)
 
 Assimbly has SLL/TLS support build-in. This can be used by several components like:
 
