@@ -3,33 +3,33 @@
 This chapter explains the steps to set up a clustered broker with the following goals:
 
 * Symmetric cluster: Every node in the cluster is connected to every other node in the cluster.
-* High availability: Continuiaton of the environment after failure (without message loss).
-* Encryption: Communication between broker nodes and client is encrypted (with SSL/TLS).
+* High availability: Continuation of the environment after failure (without message loss).
+* Encryption: Communication between broker nodes and clients is encrypted (with SSL/TLS).
 * Dynamic discovery: Broker nodes and clients can automatically detect each other.
 * Load balancing: Message load get spreaded over the cluster.
 
-Within ActiveMQ Artemis there are often multiple ways to achieve those goals. They are extensively described in the official documentation:
+Within ActiveMQ Artemis there are often multiple ways to achieve those goals. They are extensively described in the official ActiveMQ documentation:
 
 * [Clusters](https://activemq.apache.org/components/artemis/documentation/latest/clusters.html)
 * [High availability and Failover](https://activemq.apache.org/components/artemis/documentation/latest/ha.html)
 * [SSL/TLS](https://activemq.apache.org/components/artemis/migration-documentation/ssl.html)
 
 For the various possible configurations, there are a lot of [examples](https://activemq.apache.org/components/artemis/documentation/latest/examples.html 
-). In this guide we focus an typical set up for a cluster with Assimbly.
-
-
-## Basic setup
+). In this guide we focus on a typical set up for a cluster with Assimbly.
 
 This setup assumes there are two broker nodes on two servers. Thus
 
 * An Assimbly instance is installed on server1
 * An Assimbly instance is installed on server2
 
-1. Now go the broker page (Broker --> Manage) 
-2. Create a default ActiveMQ Artemis
-3. Give the broker the name "01" and save the broker (all setting can be default).
 
-Now the broker is a local single node broker. It already can be started and stopped.
+## Basic setup
+
+1. Go to the broker page (Broker --> Manage) 
+2. Create a default ActiveMQ Artemis
+3. Give the broker the name "01" and save the broker (all other settings can be default).
+
+Now the broker is a local single node broker. It can already be started and stopped.
 
 ## Encryption (TLS/SSL)
 
@@ -62,7 +62,7 @@ The broker configuration can normally be changed from within Assimbly or on the 
 
 1. Go to broker --> manage --> edit
 
-2. First thing we do is change the default cluster password
+2. First thing we do is change the default cluster password:
 
       <cluster-user>admin</cluster-user>
       <cluster-password>admin</cluster-password>
@@ -73,7 +73,7 @@ The broker configuration can normally be changed from within Assimbly or on the 
       <cluster-password>ENC(GAWgr6Mmf8m4xDV43zhm17Qa19lO6lNbhHJWOmOscPFqY7uZsnRV8ikj7S0vMG15)</cluster-password>
 	  <password-codec>org.assimbly.broker.decoder.AssimblyCodec</password-codec>
 
-if the broker is installed on Linux and [ASYNC library](https://activemq.apache.org/components/artemis/documentation/latest/persistence.html) (libaio) is installed it is recommend to change the journaltype form
+if the broker is installed on Linux and [ASYNC library](https://activemq.apache.org/components/artemis/documentation/latest/persistence.html) (libaio) is installed it is recommend to change the journaltype from:
 
       <journal-type>NIO</journal-type>
 
@@ -81,7 +81,7 @@ to
 
       <journal-type>ASYNCIO</journal-type>
 
-Last is enable SSL on the acceptors:
+Last step of the setup is to enable SSL on the acceptors:
 
 ```xml
       <acceptors>
@@ -102,7 +102,7 @@ Now we can setup dynamic discovery:
         </connectors>
 ```
 
-Note the acceptor should point at your truststore. The place where assimbly stores can be set either by command line parameters (otherwise it's store in the user home directory). This directory is printed on startup
+_Note:_ the connector acts like a client, so it should point at your truststore. The place of the keystore.jks and truststore.jks in Assimbly is in the base directory. This directory can either be set by [command line parameters](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters) (otherwise it's store in the user home directory). The base directory is printed on startup.
 
 2. Add broadcast group
 
@@ -129,7 +129,7 @@ Note the acceptor should point at your truststore. The place where assimbly stor
       </discovery-groups>
 ```
 
-**Note:** to use dynamic discovery there must an open UDP port by the firewall on each server. In this case it's port 9876. If the port is configured correctly you can use the netstat command. If that's not the case then you need to configure the firewall. If this is not possible than you can use either jgroups or static connectors (see cluster documentation of Artemis).
+**Note:** to use dynamic discovery each group address must be unique for every environment.  Also there must an open **UDP** port by the firewall on each server. In this case it's UDP port 9876. To check if the port is configured correctly you can use the netstat command. If that's not the case then you need to configure the firewall. If this is not possible than you can use either jgroups or static connectors (see [cluster documentation](https://activemq.apache.org/components/artemis/documentation/latest/clusters.html) of ActiveMQ Artemis).
 
 4. Add cluster connection:
 
@@ -149,7 +149,7 @@ Note the acceptor should point at your truststore. The place where assimbly stor
 
 ### Load balancing
 
-In the example "message-load-balancing" is set to "STRICT". This means every node get exactly the same amount of messages. For example sending 10 messages to the cluster with two nodes then each nodes gets 5 messages. The other option is to set the parameter to "ON-DEMAND". This is the default parameter where the broker determines itself where to load goes.
+In the example "message-load-balancing" is set to "STRICT". This means every node get exactly the same amount of messages. For example sending 10 messages to the cluster with two nodes then each nodes gets 5 messages. The other option is to set the parameter to "ON-DEMAND". This is the default parameter where the broker determines itself where the message load goes.
 
 ### High Availability
 
@@ -186,13 +186,18 @@ There are multiple options for high availibility. In this case we want every nod
 
 ## Clients
 
+Clients can connect with any of the supported/enabled protocols in the broker acceptors. In our configuration its most likely to connect through a [AMQPS component](https://github.com/assimbly/gateway/wiki/component-amqps). This is possible when making a Assimbly connector flow using the [AMQPS component](https://github.com/assimbly/gateway/wiki/component-amqps) and a [AMQP connection](https://github.com/assimbly/gateway/wiki/service-amqp).
+
 
 ## Complete example
 
-Here is a complete example of the broker configuration (broker.xml). You can copy this into the configuration of Assimbly and only need to
-change the cluster password and localhost to your server name in the connector.
+Here is a complete example of the broker configuration (broker.xml). You can copy this into the configuration of Assimbly and change the configuration for your environment. Think of:
 
-Also various option for the high availibility are added default chosen is option 3 (colocated), but master-slave failover (option 1) or live-nodes with scale down (option 2) can also be chosen.
+* The cluster password
+* The connector server. From localhost to the server name in the connector.
+* Name of the discovery-group
+
+Also various options for the high availibility are added. Default chosen is option 3 (colocated), but master-slave failover (option 1) or live-nodes with scale down (option 2) can also be chosen. Just put option 3 in comment and uncomment the option you need.
 
 
 ```xml
