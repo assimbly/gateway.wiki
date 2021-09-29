@@ -101,6 +101,7 @@ Now we can setup dynamic discovery:
            <connector name="netty-connector">tcp://server1:61616?sslEnabled=true;trustStorePath=/data/assimbly/broker/.assimbly/security/truststore.jks;trustStorePassword=supersecret</connector>
         </connectors>
 ```
+ Replace server1 with the server Hostname
 
 _Note:_ the connector acts like a client, so it should point at your truststore. The place of the keystore.jks and truststore.jks in Assimbly is in the base directory. This directory can either be set by [command line parameters](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters) (otherwise it's store in the user home directory). The base directory is printed on startup.
 
