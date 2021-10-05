@@ -201,6 +201,8 @@ Here is a complete example of the broker configuration (broker.xml). You can cop
 Also various options for the high availibility are added. Default chosen is option 3 (colocated), but master-slave failover (option 1) or live-nodes with scale down (option 2) can also be chosen. Just put option 3 in comment and uncomment the option you need.
 
 
+Previous version
+
 ```xml
 <?xml version='1.0'?>
 <!-- Example broker.xml -->
@@ -377,6 +379,225 @@ Also various options for the high availibility are added. Default chosen is opti
             <expiry-address>ExpiryQueue</expiry-address>
             <redelivery-delay>0</redelivery-delay>
             <!-- with -1 only the global-max-size is in use for limiting -->
+            <max-size-bytes>-1</max-size-bytes>
+            <management-message-attribute-size-limit>1024000</management-message-attribute-size-limit>
+            <message-counter-history-day-limit>10</message-counter-history-day-limit>
+            <address-full-policy>PAGE</address-full-policy>
+            <auto-create-queues>true</auto-create-queues>
+            <auto-create-addresses>true</auto-create-addresses>
+            <auto-create-jms-queues>true</auto-create-jms-queues>
+            <auto-create-jms-topics>true</auto-create-jms-topics>
+         </address-setting>
+      </address-settings>
+
+      <addresses>
+         <address name="DLQ">
+            <anycast>
+               <queue name="DLQ" />
+            </anycast>
+         </address>
+         <address name="ExpiryQueue">
+            <anycast>
+               <queue name="ExpiryQueue" />
+            </anycast>
+         </address>
+
+      </addresses>
+
+      <broker-plugins>
+         <broker-plugin class-name="org.apache.activemq.artemis.core.server.plugin.impl.LoggingActiveMQServerPlugin">
+            <property key="LOG_ALL_EVENTS" value="true"/>
+            <property key="LOG_CONNECTION_EVENTS" value="true"/>
+            <property key="LOG_SESSION_EVENTS" value="true"/>
+            <property key="LOG_CONSUMER_EVENTS" value="true"/>
+            <property key="LOG_DELIVERING_EVENTS" value="true"/>
+            <property key="LOG_SENDING_EVENTS" value="true"/>
+            <property key="LOG_INTERNAL_EVENTS" value="true"/>
+         </broker-plugin>
+      </broker-plugins>
+
+	  <jmx-management-enabled>true</jmx-management-enabled>
+	  
+   </core>
+</configuration>
+```
+
+Last version
+
+```xml
+<?xml version='1.0'?>
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:activemq" xsi:schemaLocation="urn:activemq /schema/artemis-server.xsd">
+   <core xmlns="urn:activemq:core">
+
+      <name>01</name>
+
+      <persistence-enabled>true</persistence-enabled>
+
+      <cluster-user>admin</cluster-user>
+      <cluster-password>admin</cluster-password>
+      
+      <journal-type>ASYNCIO</journal-type>
+
+      <paging-directory>/data/assimbly/broker/shared-data/amq/paging</paging-directory>
+
+      <bindings-directory>/data/assimbly/broker/shared-data/amq/bindings</bindings-directory>
+
+      <journal-directory>/data/assimbly/broker/shared-data/amq/journal</journal-directory>
+
+      <large-messages-directory>/data/assimbly/broker/shared-data/amq/large-messages</large-messages-directory>
+
+      <journal-datasync>true</journal-datasync>
+
+      <journal-min-files>2</journal-min-files>
+
+      <journal-pool-files>10</journal-pool-files>
+
+      <journal-file-size>10M</journal-file-size>
+
+      <!-- how often we are looking for how many bytes are being used on the disk in ms -->
+      <disk-scan-period>5000</disk-scan-period>
+
+      <!-- once the disk hits this limit the system will block, or close the connection in certain protocols
+           that won't support flow control. -->
+      <max-disk-usage>99</max-disk-usage>
+
+         <!--
+        <connectors>
+           <connector name="netty-connector">tcp://server1:61616?sslEnabled=true;trustStorePath=/data/assimbly/broker/.assimbly/security/truststore-01.jks;truststorePassword=supersecret</connector>
+        </connectors>
+        
+      <acceptors>
+         <acceptor name="netty-acceptor">tcp://0.0.0.0:61616?protocols=CORE,AMQP,STOMP,HORNETQ,OPENWIRE;sslEnabled=true;keyStorePath=/data/assimbly/broker/.assimbly/security/keystore-01.jks;keyStorePassword=supersecret;tcpSendBufferSize=1048576;tcpReceiveBufferSize=1048576;useEpoll=true</acceptor>
+         
+         <acceptor name="amqp">tcp://0.0.0.0:5672?protocols=CORE,AMQP;sslEnabled=true;keyStorePath=/data/assimbly/broker/.assimbly/security/keystore-01.jks;keyStorePassword=supersecret;tcpSendBufferSize=1048576;tcpReceiveBufferSize=1048576;useEpoll=true</acceptor>
+      </acceptors>
+         -->
+
+
+        <connectors>
+           <connector name="netty-connector">tcp://server1:61616</connector>
+        </connectors>
+        
+      <acceptors>
+         <acceptor name="netty-acceptor">tcp://0.0.0.0:61616?protocols=CORE,AMQP,STOMP,HORNETQ,OPENWIRE</acceptor>
+         
+         <acceptor name="amqp">tcp://0.0.0.0:5672?protocols=CORE,AMQP</acceptor>
+      </acceptors>
+
+    <broadcast-groups>
+       <broadcast-group name="test-broadcast-group">
+        <group-address>231.6.6.6</group-address>
+        <group-port>9876</group-port>
+        <broadcast-period>2000</broadcast-period>
+        <connector-ref>netty-connector</connector-ref>
+       </broadcast-group>
+    </broadcast-groups>
+
+      <discovery-groups>
+         <discovery-group name="test-discovery-group">
+            <group-address>231.6.6.6</group-address>
+            <group-port>9876</group-port>
+            <refresh-timeout>10000</refresh-timeout>
+         </discovery-group>
+      </discovery-groups>
+      
+      <!--
+      <grouping-handler name="my-grouping-handler">
+         <type>REMOTE</type>
+         <address>TestFed</address>
+         <timeout>5000</timeout>
+      </grouping-handler>
+    -->
+      
+    <cluster-connections>
+       <cluster-connection name="test-cluster">
+          <connector-ref>netty-connector</connector-ref>
+          <retry-interval>1000</retry-interval>
+          <use-duplicate-detection>false</use-duplicate-detection>
+          <message-load-balancing>ON_DEMAND</message-load-balancing>
+          <max-hops>1</max-hops>
+          <discovery-group-ref discovery-group-name="test-discovery-group"/>
+       </cluster-connection>
+    </cluster-connections>
+
+    <!-- Option 1: High available Master Node -->
+    <!--<ha-policy>
+       <replication>
+          <master>
+             <check-for-live-server>true</check-for-live-server>
+          </master>
+       </replication>
+    </ha-policy>-->
+
+    <!-- Option 2: High available Live Node (load balanced) -->
+    <!--
+    <ha-policy>
+       <live-only>
+          <scale-down>
+              --><!--
+            <connectors>
+               <connector-ref>server-live-connector</connector-ref>
+            </connectors>--><!--
+             <discovery-group-ref discovery-group-name="test-discovery-group"/>
+          </scale-down>
+       </live-only>
+    </ha-policy>
+    -->
+    
+    <!-- Option 3: High available Live Node (load balanced with backup) -->
+    <!--
+      <ha-policy>
+         <shared-store>
+            <colocated>
+               <backup-port-offset>100</backup-port-offset>
+               <backup-request-retries>-1</backup-request-retries>
+               <backup-request-retry-interval>2000</backup-request-retry-interval>
+               <max-backups>1</max-backups>
+               <request-backup>true</request-backup>
+               <master>
+                  <failover-on-shutdown>true</failover-on-shutdown>
+               </master>
+               <slave>
+                  <scale-down/>
+               </slave>
+            </colocated>
+         </shared-store>
+      </ha-policy>
+       -->
+
+      <security-settings>
+         <security-setting match="#">
+            <permission type="createAddress" roles="user"/>
+            <permission type="createDurableQueue" roles="user"/>
+            <permission type="deleteDurableQueue" roles="user"/>
+            <permission type="createNonDurableQueue" roles="user"/>
+            <permission type="deleteNonDurableQueue" roles="user"/>
+            <permission type="consume" roles="user"/>
+            <permission type="send" roles="user"/>
+         </security-setting>
+      </security-settings>
+	  
+	  <address-settings>
+         <!-- if you define auto-create on certain queues, management has to be auto-create -->
+         <address-setting match="activemq.management#">
+            <dead-letter-address>DLQ</dead-letter-address>
+            <expiry-address>ExpiryQueue</expiry-address>
+            <redelivery-delay>0</redelivery-delay>
+            <!-- with -1 only the global-max-size is in use for limiting -->
+            <max-size-bytes>-1</max-size-bytes>
+            <message-counter-history-day-limit>10</message-counter-history-day-limit>
+            <address-full-policy>PAGE</address-full-policy>
+            <auto-create-queues>true</auto-create-queues>
+            <auto-create-addresses>true</auto-create-addresses>
+            <auto-create-jms-queues>true</auto-create-jms-queues>
+            <auto-create-jms-topics>true</auto-create-jms-topics>
+         </address-setting>
+         <!--default for catch all-->
+         <address-setting match="#">
+            <dead-letter-address>DLQ</dead-letter-address>
+            <expiry-address>ExpiryQueue</expiry-address>
+            <redelivery-delay>0</redelivery-delay>
+            <redistribution-delay>0</redistribution-delay>
             <max-size-bytes>-1</max-size-bytes>
             <management-message-attribute-size-limit>1024000</management-message-attribute-size-limit>
             <message-counter-history-day-limit>10</message-counter-history-day-limit>
