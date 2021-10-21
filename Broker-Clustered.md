@@ -461,7 +461,7 @@ Also various options for the high availibility are added. Default chosen is opti
       <max-disk-usage>99</max-disk-usage>
 
         <connectors>
-           <connector name="netty-connector">tcp://server1:61616?sslEnabled=true;trustStorePath=/data/assimbly/broker/.assimbly/security/truststore-01.jks;truststorePassword=supersecret</connector>
+           <connector name="netty-connector">tcp://server1:61616?sslEnabled=true;trustStorePath=/data/assimbly/broker/.assimbly/security/truststore-01.jks;trustStorePassword=supersecret</connector>
         </connectors>
         
       <acceptors>
