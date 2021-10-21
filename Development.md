@@ -1,3 +1,5 @@
+This page describes how to set up and build Assimbly for developers.
+
 ## The project
 
 Assimbly uses two Github repositories: 
