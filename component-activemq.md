@@ -14,7 +14,7 @@ for a queue named 'order' you must include the topic: prefix
 
 `topic:order`
 
-### Screenshot: Creating endpoint for a queue
+### Example: Creating endpoint for a queue
 
 ![From_Endpoint_ActiveMQ](https://github.com/assimbly/documentation/blob/master/components/activemq/From_Endpoint_ActiveMQ.JPG)
 
