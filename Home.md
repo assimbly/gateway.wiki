@@ -4,19 +4,15 @@ At this wiki you can find information on [using](https://github.com/assimbly/gat
 
 # What is Assimbly?
 
-Assimbly is an open source initiative to create modular integration components which users can 'Assemble' together. 
+Assimbly is an open source initiative to create modular integration modules which users can 'Assemble' together. Examples of modules are:
 
-# What is Assimbly Gateway?
+* Connector
+* Broker
 
-The gateway lets you send data messages between endpoints (a flow). The purpose of Assimbly is to connect these endpoints with the help of a webgui. 
-
-Mostly one of these points is always the same (for example a broker or REST API) and the other endpoint varies.
-
-![Assimbly Connector](https://github.com/assimbly/documentation/blob/master/assimbly_connector.jpg)
-
-On the background Apache Camel does the actual work. Assimbly only implements the point-to-point(s) intergration pattern of Camel. So if data only needs to transfered it can connect any supported endpoint by the [Assimbly Connector](https://github.com/assimbly/connector) directly.
+On the background Apache Camel and Apache ActiveMQ do the actual work. Assimbly just target at a specific integration module and creates a convenient webapplication for it:
 
 ![Assimbly](https://github.com/assimbly/documentation/blob/master/Assimbly.png)
+
 
 # Why Assimbly Gateway?
 
