@@ -2,7 +2,7 @@
 Assimbly gateway is a web application built with [Jhipster](https://www.jhipster.tech/) this means:
 
 * The backend = Spring boot/Java
-* The frontend = Angular/Typscript
+* The frontend = Angular/Typescript
 
 There are three interfaces for Assimbly:
 
