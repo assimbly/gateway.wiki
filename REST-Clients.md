@@ -9,7 +9,7 @@ Assimbly is an API-driven application. This means almost any action can be perfo
 * [Hoppscotch](https://hoppscotch.io/) (webapp)
 
 
-## Online example (Swagger)
+## Online (Swagger)
 
 The easiest way to call an API endpoint is through the Swagger documentation (OpenAPI 3.0 is used). An overview of all REST endpoints can be found on the following page:
 
@@ -20,7 +20,7 @@ The user needs admin rights to see the "Administration" menu. On the API page al
 https://www.jhipster.tech/security/
 
 
-## Command line example (CURL)
+## Command line (CURL)
 
 In this section we are using the REST API to start a flow. For this we use the external REST client CURL to make the API calls. 
 
@@ -62,7 +62,7 @@ curl -v --cookie-jar cookies.txt --cookie cookies.txt --header "Accept: applicat
 _Note that now you don't to set "X-XSRF-TOKEN" anymore_
 
 
-### App or Webapp example (Insomnia)
+### App or Webapp (Insomnia)
 
 In this section we are using the REST API to start a flow. For this we use the external REST client Insomnia (https://insomnia.rest/download/) to make the API calls. 
 
