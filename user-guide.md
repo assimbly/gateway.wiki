@@ -89,13 +89,14 @@ Assimbly support several command line parameters.
 
 There are three ways to view the logging of Assimbly
 
-1) Command Line: When started from command line (with java -jar) you see the log in System.out.
-2. File System: The log file of Assimbly is by default created in the user.home directory:
+1. **Command Line**: When started from command line (with java -jar) you see the log in System.out.
+2. **File System**: The log file of Assimbly is by default created in the user.home directory:
 
-           ${user.home}/.assimbly/%d{yyyy-MM-dd}.assimbly.log
+`${user.home}/.assimbly/logs/%d{yyyy-MM-dd}.assimbly.log`
 
-(on Windows for example: C:\Users\username\.assimbly\2019-01-01.assimbly.log). 
-3) GUI. It's also possible to view the log within the browser:
+On Windows for example: C:\Users\username\.assimbly\logs\2019-01-01.assimbly.log. 
+
+3. **GUI**. It's also possible to view the log within the browser:
 
           Administration --> Log viewer
 
@@ -103,26 +104,27 @@ There are three ways to view the logging of Assimbly
 
 # What is an integration?
 
-Assimbly is a tool to create integrations. But what is an integration? In Assimbly it's the end-to-end way to integrate software. Software can be anything like applications, database, directories or API's. The data needs to go from one or multiple sources, throught various processing steps to one or multiple destinations. Consider an order of a supermarket:
+Assimbly is a tool to create and run integrations. But what is an integration? In Assimbly it's the end-to-end way to integrate software. Software can be anything like applications, database, directories or API's. The data needs to go from one or multiple sources, throught various processing steps to one or multiple destinations. Consider an order of a supermarket:
 
-Source (ERP database) --> connector --> queue --> log message --> transform --> queue --> connector --> Destination (API of supplier)
+Source (ERP database) --> connector --> inbox queue --> log message --> transform --> outbox queue --> connector --> Destination (API of supplier)
 
 All these steps together form the integration.
 
 ### What is a integration function?
 
-In practic some steps can best performed by specialized modules, each specialized in a specific integration function:
+In practice some integration steps can best performed by specialized modules, each specialized in a specific integration function:
 
-* Connector: connects endpoints
-* Service: process message through integration patterns
-* Broker: Transport through queues and topics
+* **Connector**: Connects endpoints
+* **Service**: Process message through integration patterns
+* **Broker**: Transport through queues and topics
 
 In our example:
 
 * Get data from the ERP System --> Connector
-* Send data to a REST API --> Connector
-* Manage queues --> Broker
+* Inbox queue --> Broker
 * Perform actions (like log or transform) --> Service
+* Outbox queue --> Broker
+* Send data to a REST API --> Connector
 
 # User interface
 
