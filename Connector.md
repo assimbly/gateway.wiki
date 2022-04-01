@@ -1,16 +1,6 @@
 # Connector
 
-## What is a flow?
-
-A flow moves data messages between endpoints. Its starts at the _from endpoint_ and ends at the _to endpoint_. There can be multiple _to endpoints_ as destination. If something goes wrong the message is send to an _error endpoint_. This endpoint is obligatory, so the message can always be delivered.
-
-A flow is in the background executed as a Camel route, so why is it call a flow? There are two reasons for this:
-
-1. A Camel route supports all kind of integration patterns. So a flow is always a route, but not the other way around. It's a simplification of a route. For Assimbly we decide explicitly not to support all integration patterns, you need some kind of ESB or dataflow system for that functionality. We may support a simple filter or transform mechanism if really needed.
-2. A Java API (Assimbly connector) is build on top of the Camel implementation. So if needed one can implement another Integration framework like Spring Integration or create an own implementation. 
-   
-
-## Creating a flow
+## Creating a connector
 
 There are four ways to create a new flow:
 
@@ -84,6 +74,9 @@ A flow have 5 basic actions:
 * Restart
 
 From the main page the actions which are available have active buttons. When you start a flow you can see the status of flow change from inactive to active. In case of an error the status button gets red. You can hover the status button to get more info. 
+
+There are various other of [running flows](https://github.com/assimbly/gateway/wiki/flow_lifeycle) like using the API or the deploy directory.
+
 
 ## Headers
 
