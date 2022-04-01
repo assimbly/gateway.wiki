@@ -8,9 +8,9 @@ There are multiple ways to create a new connector:
 
 The default way to create a new flow is to use the gui. 
 
-* On the main page (flows) click the button "Create flow"
+* On the main page (flows) click the action button "Create connector"
 * Give the flow a name.
-* There are various generic flow setting, that are explained in the 'i' (info)
+* There are various generic settings, that are explained in the 'i' (info)
 * **From endpoint**: For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoints, for example to create a connection. Headers are always available. (maximum is 3)
 * **To endpoint**: Configuration works the same as for the from endpoint.
 * **Response endpoint**: Configuration works the same as for the from endpoint. Resonse Endpoint is attached to a specific To endpoint.
@@ -36,7 +36,7 @@ The REST API can be called. For this four resources need to be called, namely: f
 
 ## Endpoints
 
-An endpoint is source or destination of a flow. An Assimbly endpoint consists of multiple parts:
+An endpoint is a source or destination of a flow. An Assimbly endpoint consists of multiple parts:
 
 1. URI
 2. [Header](https://github.com/assimbly/gateway/wiki/Headers)
