@@ -1,14 +1,6 @@
 # User guide
 
-The userguide explains Assimbly in detail. First part is about installation and logging. Further the guide follows the GUI of Assimbly. This GUI consists of:
-
-1) Main page (Flows)
-2) Settings
-3) Administration
-4) Account
-
-At the end we discuss how to use clients.
-
+This user guide explains Assimbly in detail. First part is about installation and logging. Further the guide follows the GUI of Assimbly. The last part explains how to use REST clients. If you just want to start creating integrations follow the [quick start](https://github.com/assimbly/gateway/wiki/quick-start).
 
 ## Installation
 
@@ -73,6 +65,8 @@ Note: Alternatively you can use [nssm](https://nssm.cc/) to install Assimbly as 
 
 ### Docker
 
+Note: The docker will start an older 1.x version of Assimbly (will be updated)
+
 Assimbly can also be started from Docker:
 
 docker run --name assimbly -p 8080:8080 skin27/assimbly:latest
@@ -107,11 +101,69 @@ There are three ways to view the logging of Assimbly
 
 [More info](https://github.com/assimbly/gateway/wiki/Logging)
 
-# Connector
+# What is an integration?
+
+Assimbly is a tool to create integrations. But what is an integration? In Assimbly it's the end-to-end way to integrate software. Software can be anything like applications, database, directories or API's. The data needs to go from one or multiple sources, throught various processing steps to one or multiple destinations. Consider an order of a supermarket:
+
+Source (ERP database) --> connector --> queue --> log message --> transform --> queue --> connector --> Destination (API of supplier)
+
+All these steps together form the integration.
+
+### What is a integration function?
+
+In practic some steps can best performed by specialized modules, each specialized in a specific integration function:
+
+* Connector: connects endpoints
+* Service: process message through integration patterns
+* Broker: Transport through queues and topics
+
+In our example:
+
+* Get data from the ERP System --> Connector
+* Send data to a REST API --> Connector
+* Manage queues --> Broker
+* Perform actions (like log or transform) --> Service
+
+# User interface
+
+The UI consists of:
+
+1. Flows
+2. Broker
+3. Settings
+4. Administration
+5. Account
+
+# Flows
+
+A flow processes messages through various steps. On the flows page all flows are listed. There the flow can be run. 
+
+There are two types of flows:
+
+1. A connector
+2. A service
+
+A flow is in the background executed as a [Camel route](https://camel.apache.org/manual/routes.html), so why is it called a flow? There are two reasons for this:
+
+1. A Camel route supports all kind of integration patterns. So a flow is always a route, but not the other way around. It's a simplification of a route. For Assimbly we decide explicitly not to support all integration patterns, you need some kind of ESB or dataflow system for that functionality. We may support a simple filter or transform mechanism if really needed.
+2. A Java API (an Assimbly integration) is build on top of the Camel implementation. So if needed one can implement another Integration framework like Spring Integration or create an own implementation. 
+
+
+## Connector
+
+A connector flow connects endpoints. Its starts at the _from endpoint_ and ends at the _to endpoint_. If something goes wrong the message is send to an _error endpoint_. The error endpoint is obligatory, so the message can always be delivered.
 
 On the Connector page you can configure and manage connector flows. These connector flows are a bridge between various [Apache Camel Components](https://camel.apache.org/components/latest/). 
 
 [More info on Connectors](https://github.com/assimbly/gateway/wiki/Connector)
+
+## Service (from 3.7.0)
+
+A service flow processes data message. It's typically a service you can find on an Enterprise Service Bus. It basically is a collection of Camel routes.
+
+On the Service page you can configure and manage connector flows. These service flows perform all kind of [enterprise integration patterns](https://camel.apache.org/components/3.15.x/eips/enterprise-integration-patterns.html). 
+
+[More info on Service](https://github.com/assimbly/gateway/wiki/Service)
 
 # Broker
 
@@ -120,7 +172,6 @@ On the broker page you can configure and manage an embedded [ActiveMQ](https://a
 The default broker is ActiveMQ Artemis, but this can be switched in the GUI.
 
 [More info on Broker](https://github.com/assimbly/gateway/wiki/Broker)
-
 
 # Settings
 
