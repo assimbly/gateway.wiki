@@ -23,7 +23,7 @@ In this tutorial you learn how to create a route flow.
 
 ## Step 3: Test the route
 
-* Start the route
+* Start the flow on the flows page
 * Put the XML below in C:\messages\in
 
 ```xml
@@ -47,5 +47,5 @@ Result is the file is moving from the in to the out directory
 
 -------------
 
-Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/route-with-split) with an example of a message queueing flow.
+Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-routes-with-split) with an example of more complex route.
 
