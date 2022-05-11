@@ -1,89 +1,17 @@
 # User guide
 
-This user guide explains Assimbly in detail. First part is about installation and logging. Further the guide follows the GUI of Assimbly. The last part explains how to use REST clients. If you just want to start creating integrations follow the [quick start](https://github.com/assimbly/gateway/wiki/quick-start).
+This user guide explains Assimbly in detail. First part is about installation and logging. Further the guide follows the GUI of Assimbly. The last part explains how to use REST clients. If you just want to start creating integrations follow the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start).
 
 ## Installation
 
-### Prerequisites
+The easiest way to install Assimbly is to follow the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start).
 
-[Java](https://adoptopenjdk.net/) (Version 11)
-
-### Standalone
-
-1) Get the latest [release](https://github.com/assimbly/gateway/releases).
-2) Open a terminal.
-3) CD to the directory which contains "gateway-[version].jar" (for example: cd C:\users\user\Download).
-4) Start the application:
-
-`java -jar gateway-[version].jar`
-
-See the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start) to start a local Assimbly from command line in detail.
-
-### Windows Powershell
+Other ways of [installation](https://github.com/assimbly/gateway/wiki/Installation) include using PowerShell, Windows Service or Docker.
  
-Install Assimbly including Java using a Powershell script:
-
-1) [Download](https://github.com/assimbly/documentation/releases/download/1.0.0/install_assimbly.ps1) the script.
-2) Open a [Powershell](https://github.com/PowerShell/PowerShell) and cd  to download directory (for example cd "C:\users\myusername\Downloads").
-3) Run the script:
-
-`.\install_assimbly.ps1`
-
-### Windows Service
-
-Assimbly can also be installed as a Windows Service. 
-
-1) Download [winsw](https://github.com/kohsuke/winsw/releases)
-2) Rename "gateway-version.jar" to "gateway.jar"
-3) Rename winsw file WinSW.NET4 to "gateway.exe"
-4) Create a configuration XML file:
-
-```xml
- <configuration>
-	<!-- Mandatory fields -->
-	<id>assimbly-gateway</id>
-	<name>Assimbly Gateway</name>
-	<description>Message gateway</description>
-	<!-- Set alternative path to Java executable -->
-    <!--<executable>D:\gateway\java\jdk11\bin\java.exe</executable>-->
-	<executable>java</executable>
-	<!-- Optional fields. For all options check: https://github.com/kohsuke/winsw -->
-    <arguments>-Dserver.port=8090 -jar "gateway.jar"</arguments>	
-	<startmode>Automatic</startmode>
-	<logpath>%BASE%\logs</logpath>
-	<log mode="roll-by-time">
-	  <pattern>yyyyMMdd</pattern>
-	</log>
- </configuration>
-```
-5) Open CMD as administrator and cd to the gateway directory then use following command:
-   
-`         gateway.exe install`
-
-Note: Alternatively you can use [nssm](https://nssm.cc/) to install Assimbly as a Windows service.
-
-
-### Docker
-
-Note: The docker will start an older 1.x version of Assimbly (will be updated)
-
-Assimbly can also be started from Docker:
-
-docker run --name assimbly -p 8080:8080 skin27/assimbly:latest
-
-When started, the gateway can be reached at the following URL:
-
-[http://localhost:8080](http://localhost:8080)
-
-[More info](https://github.com/assimbly/gateway/wiki/Docker)
-
 
 ## Command Line Parameters
 
-Assimbly support several command line parameters. 
-
-[More info](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters)
-
+Assimbly support several [command line parameters](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters).
 
 ## Logging
 
@@ -102,11 +30,25 @@ On Windows for example: C:\Users\username\.assimbly\logs\2019-01-01.assimbly.log
 
 [More info](https://github.com/assimbly/gateway/wiki/Logging)
 
+
 # What is an integration?
 
-Assimbly is a tool to create and run integrations. But what is an integration? In Assimbly it's the end-to-end way to integrate software. Software can be anything like applications, database, directories or API's. The data needs to go from one or multiple sources, throught various processing steps to one or multiple destinations. Consider an order of a supermarket:
+Assimbly is a tool to create and run integrations. 
 
-Source (ERP database) --> connector --> inbox queue --> log message --> transform --> outbox queue --> connector --> Destination (API of supplier)
+But what is an integration? In Assimbly it's the end-to-end way to integrate software. Software can be anything like an application, a database, a directory or an API. Assimbly ensures that data flows from a source, throught various processing steps, to one or multiple destinations. 
+
+An example is the order flow of a supermarket:
+
+```
+ 1. Source (ERP database)
+ 2. Connect Source with a queue
+ 3. Inbox queue
+ 4. log message
+ 5. transform
+ 6. Outbox queue
+ 7. Connect queue to destination
+ 8. Destination (API of supplier)
+```
 
 All these steps together form the integration.
 
@@ -115,14 +57,14 @@ All these steps together form the integration.
 In practice some integration steps can best performed by specialized modules, each specialized in a specific integration function:
 
 * **Connector**: Connects endpoints
-* **Service**: Process message through integration patterns
+* **Route**: Process message through integration patterns
 * **Broker**: Transport through queues and topics
 
 In our example:
 
 * Get data from the ERP System --> Connector
 * Inbox queue --> Broker
-* Perform actions (like log or transform) --> Service
+* Perform actions (like log or transform) --> Route
 * Outbox queue --> Broker
 * Send data to a REST API --> Connector
 
@@ -143,12 +85,13 @@ A flow processes messages through various steps. On the flows page all flows are
 There are two types of flows:
 
 1. A connector
-2. A service
+2. A route
 
-A flow is in the background executed as a [Camel route](https://camel.apache.org/manual/routes.html), so why is it called a flow? There are two reasons for this:
+A flow is in the background executed as a [Camel route](https://camel.apache.org/manual/routes.html), so why is it called a flow? There are several reasons for this:
 
-1. A Camel route supports all kind of integration patterns. So a flow is always a route, but not the other way around. It's a simplification of a route. For Assimbly we decide explicitly not to support all integration patterns, you need some kind of ESB or dataflow system for that functionality. We may support a simple filter or transform mechanism if really needed.
-2. A Java API (an Assimbly integration) is build on top of the Camel implementation. So if needed one can implement another Integration framework like Spring Integration or create an own implementation. 
+1. A flow consist of one or more routes. It's a collection of routes.
+2. A flow is on a higher level, making it easier to configure.
+3. A flow API is build on top of the Camel routes. So if needed one can implement another Integration frameworks like Spring Integration or create an own implementation.
 
 
 ## Connector
@@ -159,13 +102,15 @@ On the Connector page you can configure and manage connector flows. These connec
 
 [More info on Connectors](https://github.com/assimbly/gateway/wiki/Connector)
 
-## Service (from 3.7.0)
+## Route 
 
-A service flow processes data message. It's typically a service you can find on an Enterprise Service Bus. It basically is a collection of Camel routes.
+**from 3.7.0**
 
-On the Service page you can configure and manage connector flows. These service flows perform all kind of [enterprise integration patterns](https://camel.apache.org/components/3.15.x/eips/enterprise-integration-patterns.html). 
+A route flow processes data messages. It's typically a service you can find on an Enterprise Service Bus. 
 
-[More info on Service](https://github.com/assimbly/gateway/wiki/Service)
+On the Route page you can configure and manage route flows. These flows perform all kind of [enterprise integration patterns](https://camel.apache.org/components/3.15.x/eips/enterprise-integration-patterns.html). 
+
+[More info on Route](https://github.com/assimbly/gateway/wiki/Route)
 
 # Broker
 
