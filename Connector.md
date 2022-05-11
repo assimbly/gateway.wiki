@@ -8,7 +8,7 @@ There are multiple ways to create a new connector:
 
 The default way to create a new flow is to use the gui. 
 
-* On the main page (flows) click the action button "Create connector"
+* On the main page (flows) click the Actions button and choose "Create connector"
 * Give the flow a name.
 * There are various generic settings, that are explained in the 'i' (info)
 * **From endpoint**: For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoints, for example to create a connection. Headers are always available. (maximum is 3)
@@ -17,7 +17,7 @@ The default way to create a new flow is to use the gui.
 * **Error endpoint**: This works the same as for the from and to endpoint. The error endpoint is the destination if something goes wrong.
 * Save the flow.
 
-**2) Editor
+**2) Editor**
 
 Use a text editor to a text editor (like Notepad++ or Visual Studio Code) and create an XML file. The XML file can be either in [Assimbly format](https://github.com/assimbly/modules/wiki/XML-Configuration-Example) or in [Camel XML format](https://camel.apache.org/manual/spring-xml-extensions.html)
 
