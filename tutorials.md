@@ -5,3 +5,4 @@ Assimbly Tutorials
 * [Tutorial 3: Message queueing](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing)
 * [Tutorial 4: Monitoring with zabbix](https://github.com/assimbly/gateway/wiki/Monitoring-with-zabbix)
 * [Tutorial 5: Calling a REST API with a scheduler](https://github.com/assimbly/gateway/wiki/tutorial-scheduled-rest-call)
+* [Tutorial 6: Create a route](https://github.com/assimbly/gateway/wiki/tutorial-route-with-split)
