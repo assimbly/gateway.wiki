@@ -110,7 +110,7 @@ A route flow processes data messages. It's typically a service you can find on a
 
 On the Route page you can configure and manage route flows. These flows perform all kind of [enterprise integration patterns](https://camel.apache.org/components/3.15.x/eips/enterprise-integration-patterns.html). 
 
-[More info on Route](https://github.com/assimbly/gateway/wiki/Route)
+[More info on Routes](https://github.com/assimbly/gateway/wiki/Route)
 
 # Broker
 
