@@ -7,4 +7,4 @@ Assimbly Tutorials
 * [Tutorial 5: Calling a REST API with a scheduler](https://github.com/assimbly/gateway/wiki/tutorial-scheduled-rest-call)
 * [Tutorial 6: Create a simple route](https://github.com/assimbly/gateway/wiki/tutorial-simple-route)
 * [Tutorial 7: A route with queues and a split](https://github.com/assimbly/gateway/wiki/tutorial-routes-with-split)
-* [Tutorial 8: Run a route from a directory](https://github.com/assimbly/gateway/wiki/tutorial-run-route-from-directory)
+* [Tutorial 8: Alternative ways to run a flow](https://github.com/assimbly/gateway/wiki/tutorial-alternative-ways-running-flows)
