@@ -1,0 +1,51 @@
+In this tutorial you learn how to create a route flow.
+
+## Step 1: Create a route
+
+* On the flows page click on "Actions" button and then "Create Routes"
+* Give the flow the name: "SimpleRoute"
+* On the Routes tab create "New route" (Blue button). This will open an XML Editor 
+
+
+## Step 2: Configure the route
+
+* Name the route "MoveFiles"
+* Add the following XML in the XML Editor:
+
+```xml
+<route>
+    <from uri="file:C:\messages\in"/>
+    <log message="Received a new customer!"/>
+    <to uri="file:C:\messages\out"/>
+</route>
+``` 
+* Save
+
+## Step 3: Test the route
+
+* Start the route
+* Put the XML below in C:\messages\in
+
+```xml
+<names>
+    <name>
+       <firstname>John</firstname>
+       <lastname>Doe</lastname>
+    </name>
+    <name>
+       <firstname>Michael</firstname>
+       <lastname>Kay</lastname>
+    </name>
+    <name>
+       <firstname>Jane</firstname>
+       <lastname>Smith</lastname>
+    </name>
+</names>
+``` 
+
+Result is the file is moving from the in to the out directory
+
+-------------
+
+Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/route-with-split) with an example of a message queueing flow.
+
