@@ -2,10 +2,6 @@
 
 ## Creating a connector
 
-There are multiple ways to create a new connector:
-
-**1) GUI**
-
 The default way to create a new flow is to use the gui. 
 
 * On the main page (flows) click the Actions button and choose "Create connector"
@@ -16,23 +12,6 @@ The default way to create a new flow is to use the gui.
 * **Response endpoint**: Configuration works the same as for the from endpoint. Resonse Endpoint is attached to a specific To endpoint.
 * **Error endpoint**: This works the same as for the from and to endpoint. The error endpoint is the destination if something goes wrong.
 * Save the flow.
-
-**2) Editor**
-
-Use a text editor to a text editor (like Notepad++ or Visual Studio Code) and create an XML file. The XML file can be either in [Assimbly format](https://github.com/assimbly/modules/wiki/XML-Configuration-Example) or in [Camel XML format](https://camel.apache.org/manual/spring-xml-extensions.html)
-
-**3) Import from Gateway settings**
-
-Under settings --> gateway there is an import button where a XML configuration can be imported.
-
-**4) Clone**
-
-When clicking on the name of flow in the main page you get a view of the flow configuration. When clicking on the "Clone" button the wizard opens with this configuration. There you can change every part of the configuration (for example giving the flow a new name) and save the configuration. 
-
-**5) REST API**
-
-The REST API can be called. For this four resources need to be called, namely: flow, from endpoint, to endpoint and error endpoint.
-
 
 ## Endpoints
 
@@ -92,6 +71,24 @@ A flow have 5 basic actions:
 * Restart
 
 From the main page the actions which are available have active buttons. When you start a flow you can see the status of flow change from inactive to active. In case of an error the status button gets red. You can hover the status button to get more info. 
+
+# Alternative ways to create a flow
+
+There are various other ways to create a flow
+
+**1) Editor**
+
+Use a text editor to a text editor (like Notepad++ or Visual Studio Code) and create an XML file. The XML file can be either in [Assimbly format](https://github.com/assimbly/modules/wiki/XML-Configuration-Example) or in [Camel XML format](https://camel.apache.org/manual/spring-xml-extensions.html)
+
+Under settings --> gateway there is an import button where a XML configuration can be imported.
+
+**2) Clone**
+
+When clicking on the name of flow in the main page you get a view of the flow configuration. When clicking on the "Clone" button the wizard opens with this configuration. There you can change every part of the configuration (for example giving the flow a new name) and save the configuration. 
+
+
+
+# Alternative ways to run a flow
 
 There are various other ways of [running flows](https://github.com/assimbly/gateway/wiki/flow_lifeycle) like using the API or the deploy directory.
 
