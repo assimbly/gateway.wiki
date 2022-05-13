@@ -8,9 +8,10 @@ In this tutorial you learn how to create a request/reply flow. We start with the
 
 ## Step 2: Configure the flow
 
-* Give the flow the name 'tutorial2'.
-* Change the URI scheme of the _To endpoint_ to HTTP and the URI context to "www.dneonline.com/calculator.asmx"
-* Set the URI option "httpMethod" to "POST"
+* Give the flow the name 'Calculator'.
+* Change the component of the _To endpoint_ to HTTP
+* Change the path to "www.dneonline.com/calculator.asmx"
+* Set the URI option _Http Method_ to "POST"
 
 ![SetHTTPEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial2/SetHTTPEndpoint.JPG)
 
@@ -18,16 +19,16 @@ Now create a new header:
 
 * Click on the '+' button of Header
 * Give the header the name 'Reply'
-* Make two key/value pairs:
-
-  Key: ReplyTo
-  Value: file://C:/messages/reply
+* Add the following key/value pair:
 
   Key: 'Content-Type'
   Value: 'text/xml'
 * Save the header
 
 ![CreateReplyHeader](https://github.com/assimbly/documentation/blob/master/tutorial2/CreateReplyHeader.JPG)
+
+* Click on "Add Response Endpoint" button.  
+* Add "C:/messages/reply" as path to Response Endpoint
 
 After the changes you can save the flow
 
@@ -46,16 +47,18 @@ After the changes you can save the flow
    </soapenv:Body>
 </soapenv:Envelope>
 ```
-* Start the flow 'tutorial2'
-* Put the file "calculator.xml" in the directory: "C:\messages\in"
+
+* Save the file "calculator.xml" in the directory: "C:\messages\in"
+
+* Start the flow 'Calculator'
 
 You should now see the reply message in "C:\messages\reply". In the file you get the answer of the calculation (In case you didn't know already :))
 
 ### Explanation on Request/Reply
 
-By default a flow is one way (InOnly) so nothing is done with any reply. By setting the "ReplyTo" header you can send it to any endpoint. When you need another flow to use the reply then you can only need to set a name as value. For example 'myReply'. Then you can use in another FROM endpoint with the following URI: VM:myReply.
+By default a flow is one way (InOnly) so nothing is done with any reply. By setting the "Response" endpoint you can send the reply to any endpoint. 
 
-Note: The JMS component has it own option "exchangePattern=InOut" to set the replyto.
+It's also possible that another flow uses the reply. For example you can use the 'VM' component with the path 'myReply'. Then you can set the FROM endpoint in another to: VM:myReply.
 
 -------------
 
