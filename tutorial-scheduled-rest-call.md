@@ -49,4 +49,4 @@ The REST Component can be used to host a REST endpoint (as a server) or call a R
 
 -------------
 
-[next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-simple-route) with an example of a simple route.
+[next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-simple-route) to create simple route.
