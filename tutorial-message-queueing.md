@@ -8,17 +8,14 @@ ActiveMQ  has two variants, namely _Classic_ and _Artemis_. When Artemis reaches
 
 ## Step 1: Create a broker
 
-* Go to Broker --> Manage
-* Click on "+ Create Broker"
-
-Note: Click on the ActiveMQ or Assimbly logo's to go to online documentation.
-
-* Give the broker the name "TestBroker"
+* Go to Broker --> Manage.
+* Click on "Create Broker".
+* Give the broker the name "TestBroker".
+* Leave all other options default
 
 ![CreateBroker](https://github.com/assimbly/documentation/blob/master/tutorial3/CreateBroker.JPG)
 
-* Leave all other options default
-* Add the following queues to the configuration file. Best to place it at the end, just above ```</core>```.
+* Add the following queues to the configuration file. Best to place it at the end of the XML, just above ```</core>```.
 
 ```xml
         <addresses>
@@ -35,14 +32,14 @@ Note: Click on the ActiveMQ or Assimbly logo's to go to online documentation.
         </addresses>
 ```
 
-
-
-* Save the broker
+* Save the broker.
 * Start the broker. Like a flow the broker is started when it turns green.
+
+_Note: Click on the ActiveMQ or Assimbly logo to go to the online documentation._
 
 ## Step 2: Clone flow
 
-* Go to the flows page
+* Go to the flows page.
 * Like in tutorial1 clone the 'TestFlow'.
 
 ![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorial1/CloneFlow.jpg)
@@ -71,9 +68,9 @@ The username/password are the default one. You can change them when editing the 
 
 ![CreateService](https://github.com/assimbly/documentation/blob/master/tutorial3/CreateService.JPG)
 
-* Change the component of the _To endpoint_ to "sjms"
-* Change the path to "TestQ2"
-* Select the same connection: "EmbeddedBroker"
+* Change the component of the _To endpoint_ to "sjms".
+* Change the path to "TestQ2".
+* Select the same connection: "EmbeddedBroker".
 
 After the changes you can save the flow
 
@@ -81,7 +78,7 @@ After the changes you can save the flow
 
 * Start the flow "Queues".
 * Go to Broker --> Queues
-* Choose the action "Send" on queue "TestQ1"
+* Choose the action "Send" on queue "TestQ1".
 * Paste the following XML into the body:
 
 ```xml
@@ -96,11 +93,13 @@ After the changes you can save the flow
 </soapenv:Envelope>
 ```
 
-* Choose Actions "Send and Return"
+* Choose Actions "Send and Return".
 
 ![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorial3/SendMessageToQueue.JPG)
 
-As a result the messages will be moved from "TestQ1" to "TestQ2". This will not be a normal use. Most use cases will have a queue or topic as endpoint while the other endpoint has another protocol, like JBDC, FILE and so on. The broker will then act as a buffer and transport layer.
+As a result the messages will be moved from "TestQ1" to "TestQ2". You can browse the "TestQ2" to see the content.
+
+Sending messages from one queue to another queue is not a common use. Most use cases will have a queue or topic as endpoint while the other endpoint has another protocol, like JBDC, FILE and so on. The broker will then act as a buffer and transport layer.
 
 -------------
 
