@@ -1,8 +1,8 @@
-In this tutorial you learn how to debug a flow. We start with the flow created in the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start).
+In this tutorial you learn how to debug a flow.
 
 ## Step 1: Clone another flow
 
-Assimbly will let you reuse the flow configuration by cloning a flow. When cloning a flow the complete configuration is taken over.
+We start with the flow created in the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start). Assimbly will let you reuse this flow by cloning the configuration.
 
 * On the flows page click the 'clone' icon to clone the 'TestFlow'.
 
@@ -10,15 +10,15 @@ Assimbly will let you reuse the flow configuration by cloning a flow. When cloni
 
 ## Step 2: Configure the flow
 
-* The flow is completely configured but the name of the cloned flow is empty. We give it the name 'tutorial1'.
-* To print more logging we change the log level from "OFF" to "INFO". 
+* The cloned flow is completely configured, but the name of the flow is still empty. Give it the name: 'DebugFlow'.
+* To print more logging we change the log level from "OFF" to "INFO" on the Settings tab. 
 
 ![SetLogLevel](https://github.com/assimbly/documentation/blob/master/tutorial1/SetLogLevel.JPG)
 
 We also change the 'to' endpoint to force an error:
 
-* Set the directory to C:\messages\out2 (this directory must _not_ exist).
-* Set the options 'directoryMustExist to _true_ and 'autocreate' to _false_.
+* Set the directory to ```C:\messages\out2``` (_this directory must _not_ exist_).
+* Set the options 'Directory Must Exist to _true_ and 'Auto Create' to _false_.
 
 ![SetToEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial1/SetToEndpoint.JPG)
 
@@ -26,16 +26,17 @@ After the changes you can save the flow
 
 ## Step 3: Test the flow
 
-* On the flows page start the flow
-* Put a file (can be any file, for example sample.txt) in the "C:\messages\in" directory
+* Put a new file ```test.txt``` into the ```C:\messages\in``` directory.
+* On the flows page stop the _TestFlow_ if it's still running.
+* Now start the _DebugFlow_ flow.
 
-You'll notice that an alert appears:
+![image](https://user-images.githubusercontent.com/35961736/168248792-0a6bde9a-bb73-4d19-92c1-bb2eefe96e5e.png)
 
-* When hovering the alert you get more information on the alert. This box shows the total number of alerts of this day and show the last three alerts on mouse hover.
+You'll notice that an alert appears. When hovering the alert you get more information on the alert. This box shows the total number of alerts of this day and show the last three alerts on mouse hover.
 
 ![FlowAlert](https://github.com/assimbly/documentation/blob/master/tutorial1/FlowAlert.JPG)
 
-* Now you can check your logs (either in the terminal or in the log file). There you find:
+* Now you can check your logs (either in the terminal or in the [log file](https://github.com/assimbly/gateway/wiki/Logging)). There you find:
 
 1. The logged incoming message including headers.
 2. The flow route
@@ -111,10 +112,10 @@ Note: The last lines of the log file can also be seen from _Administration --> L
 
 In the last step of this tutorial we will force an error on startup.
 
-* Stop the 'tutorial1' flow and start the 'TestFlow'
-* Now start the 'tutorial1' flow again.
+* Stop the 'DebugFlow' flow and start the 'TestFlow'
+* Now start the 'DebugFlow' flow again.
 
-You'll notice that the flow 'tutorial1' doesn't start. This is because the other flow already listens to the same directory and this is not allowed. Click on the flow name to see a detailed error message.
+You'll notice that the 'DebugFlow' flow doesn't start. This is because the other flow already listens to the same directory and this is not allowed. Click on the flow name to see a detailed error message.
 
 ![FlowStartError](https://github.com/assimbly/documentation/blob/master/tutorial1/FlowStartError.JPG)
 
