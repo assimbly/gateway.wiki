@@ -45,3 +45,8 @@ After the changes you can save the flow.
 ### Explanation on REST
 
 The REST Component can be used to host a REST endpoint (as a server) or call a REST Endpoint (as a client). More info you can find on the [REST Component](https://github.com/assimbly/gateway/wiki/component-rest) page.
+
+
+-------------
+
+[next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-simple-route) with an example of a simple route.
