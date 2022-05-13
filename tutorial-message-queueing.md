@@ -2,17 +2,13 @@ In this tutorial you learn how to create a flow with message queueing. We use th
 
 ## Introduction
 
-Assimbly can connect to several brokers for example ActiveMQ, RabbitMQ, AmazonMQ and Kafka.The components all acts as clients for the broker. Assimbly also has the option to run ActiveMQ embedded in the gateway. In this way Assimbly hosts the broker.
+Assimbly can connect to several brokers for example to ActiveMQ, RabbitMQ or Kafka.These components all acts as clients. Assimbly also has the option to run [ActiveMQ](https://activemq.apache.org/) embedded in the gateway. In this way Assimbly hosts the broker.
 
-Currently ActiveMQ has two variants, namely _Classic_ and _Artemis_. When Artemis reaches same functionality as classic it will replace it. Both variants are supported by Assimbly. Artemis is the default option in Assimbly.
-
-Mostly the embedded broker is used for testing purposing, while using separatly production setup of the broker. Both brokers also have commercial variants like AmazonMQ (Managed ActiveMQ Classic) and AMQ (Red Hat version of ActiveMQ Artemis).
+ActiveMQ  has two variants, namely _Classic_ and _Artemis_. When Artemis reaches same functionality as classic it will replace it. Both variants are supported by Assimbly. Artemis is the default option in Assimbly and the one we use in this tutorial.
 
 ## Step 1: Create a broker
 
-In this tutorial we use Artemis.
-
-* Go to Settings --> Broker
+* Go to Broker --> Manage
 * Click on "+ Create Broker"
 
 Note: Click on the ActiveMQ or Assimbly logo's to go to online documentation.
@@ -53,50 +49,40 @@ Note: Click on the ActiveMQ or Assimbly logo's to go to online documentation.
 
 ## Step 3: Configure the flow
 
-* Give the flow the name 'tutorial3'.
-* Change the URI scheme of the _From endpoint_ to SJMS and the URI context to "TestQ1"
+* Give the flow the name 'Queues'.
+* Change the component of the _From endpoint_ to "sjms".
+* Change the path to "TestQ1".
 
 ![ConfigureFromEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial3/ConfigureFromEndpoint.JPG)
 
-Notice that the from endpoint stays red. This because a service is required.
+Notice that the from endpoint stays red. This because a connection is required.
 
-Now create a new service:
+Now create a new connection:
 
-* Click on the '+' button of Service
-* Give the service the name 'EmbeddedBroker'
+* Click on the '+' button of Connection.
+* Give the connection the name 'EmbeddedBroker'.
 	* URL=tcp://localhost:61616 
 	* Username=admin
 	* Password=admin
-* Save the service
+* Choose as JMS Provider: "ActiveMQ Artemis".
+* Save the connection
 
 The username/password are the default one. You can change them when editing the broker file.
 
 ![CreateService](https://github.com/assimbly/documentation/blob/master/tutorial3/CreateService.JPG)
 
-* Change the URI scheme of the _To endpoint_ to SJMS and the URI context to "TestQ2"
-* Select the same service: "EmbeddedBroker"
+* Change the component of the _To endpoint_ to "sjms"
+* Change the path to "TestQ2"
+* Select the same connection: "EmbeddedBroker"
 
 After the changes you can save the flow
 
-## Step 4: JMSToolbox
+## Step 4: Test the broker and flow
 
-JMSToolbox is a universal JMS client. It can be used to view queues and send messages to it.
-
-* Download: https://github.com/jmstoolbox/jmstoolbox/releases
-* Unzip the file and start JMSToolbox
-* Go to File --> New Session
-	* Create a new connection with same parameters as used in Asssimbly
-
-![CreateJMSToolboxConnection](https://github.com/assimbly/documentation/blob/master/tutorial3/CreateJMSToolboxConnection.JPG)
-
-Save the connection 
-
-By double-clicking on the name it will connect to the broker.
-
-## Step 5: Test the flow
-
-* Go to JMSToolbox and right-click on queue "TestQ1"
-	* Choose "Send message". Put the following in the Payload (=body) of the message:
+* Start the flow "Queues".
+* Go to Broker --> Queues
+* Choose the action "Send" on queue "TestQ1"
+* Paste the following XML into the body:
 
 ```xml
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tem="http://tempuri.org/">
@@ -110,10 +96,12 @@ By double-clicking on the name it will connect to the broker.
 </soapenv:Envelope>
 ```
 
-* Start the flow 'tutorial3'
+* Choose Actions "Send and Return"
+
+![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorial3/SendMessageToQueue.JPG)
 
 As a result the messages will be moved from "TestQ1" to "TestQ2". This will not be a normal use. Most use cases will have a queue or topic as endpoint while the other endpoint has another protocol, like JBDC, FILE and so on. The broker will then act as a buffer and transport layer.
 
 -------------
 
-Now you completed all tutorials. Have fun with Assimbly! ...And in case you find a bug please fill an [issue](https://github.com/assimbly/gateway/issues)
+Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-scheduled-rest-call) with an example of calling a REST API.
