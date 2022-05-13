@@ -1,4 +1,4 @@
-In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-simple-route) we create a simple route. In this tutorial you learn how to multiple routes with queues and a split.
+In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-simple-route) we create a simple route. In this tutorial you learn how to create multiple routes with queues and a split.
 
 ## Step 1: Create the routes
 
@@ -7,11 +7,13 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 * On the Routes tab "Add route" (Green button). This will add another route.
 * Now again "Add route". We now have three (unconfigured routes).
 
+![AddRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/AddRoutes.jpg)
+
 
 ## Step 2: Configure the inbound route
 
-* On the Routes tab create "New route" (Blue button). This will open an XML Editor 
-* Name the route "InboundXML"
+* On the Routes tab create "New route" (Blue button).
+* Name the route "InboundXML".
 * Add the following XML in the XML Editor:
 
 ```xml
@@ -21,12 +23,12 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
     <to uri="direct:split"/>
 </route>
 ``` 
-* Save
+* Save the route.
 
 
 ## Step 3: Configure the split route
 
-* On the Routes tab create "New route" (Blue button). This will open an XML Editor 
+* On the Routes tab create "New route" (Blue button).
 * Name the route "SplitXML"
 * Add the following XML in the XML Editor:
 
@@ -39,11 +41,11 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
     </split>
 </route>
 ``` 
-* Save
+* Save the route.
 
 ## Step 4: Configure the outbound route
 
-* On the Routes tab create "New route" (Blue button). This will open an XML Editor 
+* On the Routes tab create "New route" (Blue button). 
 * Name the route "OutboundXML"
 * Add the following XML in the XML Editor:
 
@@ -54,16 +56,19 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
     <to uri="direct:outbound"/>
 </route>
 ``` 
-* Save
+* Save the route.
 
 * Save the flow
 
+![AddRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/AddRoutes.jpg)
+
+
 ## Step 5: Start flow and broker
 
-* Start the flow on the flows page
-* Go to broker --> Manage (make sure the broker is running)
-* Go to the Broker --> Queues page
-* Create queues "TestQ1,TestQ2"
+* Start the flow "FlowWithSplit" on the flows page.
+* Go to broker --> Manage (make sure the broker is running).
+* If queues "TestQ1" and "TestQ2" do not exist, go to 'Broker --> Queues' page and create the queues.
+
 
 ## Step 6: Test the flow
 
