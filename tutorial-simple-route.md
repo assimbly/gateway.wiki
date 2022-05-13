@@ -19,12 +19,13 @@ In this tutorial you learn how to create a route flow.
     <to uri="file:C:\messages\out"/>
 </route>
 ``` 
-* Save
+* Save the route
+* Save the flow
 
 ## Step 3: Test the route
 
 * Start the flow on the flows page
-* Put the XML below in C:\messages\in
+* Save the XML below in C:\messages\in
 
 ```xml
 <names>
