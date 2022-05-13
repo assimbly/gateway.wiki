@@ -36,6 +36,23 @@ To view messages on the broker you can use [JMSToolbox](https://github.com/jmsto
 
 By default Assimbly starts with a simple broker configuration that is reachable on "tcp://localhost:61616". There is no security enabled, you can immediately send or receive messages. When sending messages queues or topics are automatically created. 
 
+## Broker clients
+
+You can create an Assimbly flow to act as a client and send/receive messages from queues. Example is done in the following [tutorial](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing).
+
+It's also possible to use an external client. A common client is JMSToolbox, a universal JMS client. It can be used to view queues and send messages to it. To use it:
+
+* Download: https://github.com/jmstoolbox/jmstoolbox/releases
+* Unzip the file and start JMSToolbox
+* Go to File --> New Session
+	* Create a new connection with same parameters as used in Asssimbly
+
+![CreateJMSToolboxConnection](https://github.com/assimbly/documentation/blob/master/tutorial3/CreateJMSToolboxConnection.JPG)
+
+Save the connection 
+
+By double-clicking on the name it will connect to the broker.
+
 ## Brokers on production
 
 To create a configuration for production use, you need to add a configuration file to the application directory (where the jar starts).
