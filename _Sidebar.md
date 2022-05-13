@@ -14,4 +14,5 @@
 * [Components](https://github.com/assimbly/gateway/wiki/components)
 * [Headers](https://github.com/assimbly/gateway/wiki/headers)
 * [Services](https://github.com/assimbly/gateway/wiki/services)
+* [Brokers](https://github.com/assimbly/gateway/wiki/Broker)
 
