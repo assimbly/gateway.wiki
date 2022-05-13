@@ -13,6 +13,9 @@
 
 `java -jar gateway-[version].jar`
 
+Assimbly can also be started by double-clicking the jar file. To use double-clicking the JAVA_HOME environment variable must be set. If you cannot double-click the jar file, you may try [jarfix](https://johann.loefflmann.net/de/software/jarfix/index.html#Download). 
+When starting Assimbly by double-click the logs can only be viewed from the  file system (i.e. tail -f) or the GUI.
+
 ### Windows Powershell
  
 Install Assimbly including Java using a Powershell script:
