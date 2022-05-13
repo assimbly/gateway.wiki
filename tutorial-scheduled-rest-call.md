@@ -14,21 +14,21 @@ In this tutorial you learn how to create a request/reply flow calling a REST API
 
 This means the connector will run every 60 seconds. Triggering the _To endpoint_.
 
-![SetSchedulerEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial5/SetSchedulerEndpoint.JPG)
+![SetSchedulerEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial4/SetSchedulerEndpoint.JPG)
 
 * Set the URI scheme of the _To endpoint_ to REST and the URI context to "get:api/v1/employees"
 
       Tip: Use the Enter key after filling a context value. Alternative use the context editor (blue pencil button) to change context values.
 * Set the URI option "Host" to "http://dummy.restapiexample.com"
 
-![SetRestEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial5/SetRESTEndpoint.JPG)
+![SetRestEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial4/SetRESTEndpoint.JPG)
 
 As a last step we add a Response endpoint:
 
 * Click in the To endpoint "Add Reponse Endpoint"
 * Set the URI scheme of the _Response endpoint_ to FILE and the URI context to "C:\test1"
 
-![SetFileEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial5/SetFileEndpoint.JPG)
+![SetFileEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial4/SetFileEndpoint.JPG)
 
 After the changes you can save the flow.
 
