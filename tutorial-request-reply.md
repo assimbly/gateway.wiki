@@ -8,8 +8,8 @@ In this tutorial you learn how to create a request/reply flow. We start with the
 
 ## Step 2: Configure the flow
 
-* Give the flow the name 'Calculator'.
-* Change the component of the _To endpoint_ to HTTP
+* Give the flow the name "Calculator".
+* Change the component of the _To endpoint_ to "http"
 * Change the path to "www.dneonline.com/calculator.asmx"
 * Set the URI option _Http Method_ to "POST"
 
