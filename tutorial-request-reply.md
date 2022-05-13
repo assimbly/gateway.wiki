@@ -58,7 +58,7 @@ You should now see the reply message in "C:\messages\reply". In the file you get
 
 By default a flow is one way (InOnly) so nothing is done with any reply. By setting the "Response" endpoint you can send the reply to any endpoint. 
 
-It's also possible that another flow uses the reply. For example you can use the 'VM' component with the path 'myReply'. Then you can set the FROM endpoint in another to: VM:myReply.
+It's also possible that another flow uses the reply. For example you can use the 'VM' component with the path 'myReply'. Then you can set the FROM endpoint in another flow to: VM:myReply.
 
 -------------
 
