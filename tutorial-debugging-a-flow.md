@@ -2,7 +2,7 @@ In this tutorial you learn how to debug a flow.
 
 ## Step 1: Clone another flow
 
-We start with the flow created in the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start). Assimbly will let you reuse this flow by cloning the configuration.
+We start with the flow we created with the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start). Assimbly will let you reuse this flow by cloning the configuration.
 
 * On the flows page click the 'clone' icon to clone the 'TestFlow'.
 
