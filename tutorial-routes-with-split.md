@@ -1,10 +1,10 @@
-In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-simple-route) we create a simple route. In this tutorial you learn how to create multiple routes with queues and a split.
+In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-simple-route) we created a simple route. In this tutorial you learn how to create multiple routes with queues and a split.
 
 ## Step 1: Create the routes
 
-* On the flows page click on "Actions" button and then "Create Routes"
-* Give the flow the name: "FlowWithSplit"
-* On the Routes tab "Add route" (Green button). This will add another route.
+* On the flows page click on the "Actions" button and then "Create Routes".
+* Give the flow the name: "FlowWithSplit".
+* On the Routes tab "Add" (Green button). This will add another route.
 * Now again "Add route". We now have three (unconfigured routes).
 
 ![AddRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/AddRoutes.jpg)
@@ -24,7 +24,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 </route>
 ``` 
 * Save the route.
-
+* Select connection "EmbeddedBroker" (see tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing)).
 
 ## Step 3: Configure the split route
 
@@ -42,6 +42,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 </route>
 ``` 
 * Save the route.
+* No connection needs to be selected
 
 ## Step 4: Configure the outbound route
 
@@ -53,27 +54,29 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 <route>
     <from uri="direct:outbound"/>
     <log message="Outbound XML"/>
-    <to uri="direct:outbound"/>
+    <to uri="sjms:TestQ1"/>
 </route>
 ``` 
+* Select connection "EmbeddedBroker"
 * Save the route.
 
-* Save the flow
+![ConfiguredRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/ConfiguredRoutes.jpg)
 
-![AddRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/AddRoutes.jpg)
+* Save the flow
 
 
 ## Step 5: Start flow and broker
 
+* Make sure the broker is running (Go to broker --> Manage to check the broker).
 * Start the flow "FlowWithSplit" on the flows page.
-* Go to broker --> Manage (make sure the broker is running).
-* If queues "TestQ1" and "TestQ2" do not exist, go to 'Broker --> Queues' page and create the queues.
+
+Note: Queues are automatically generate. However you can also go to the 'Broker --> Queues' page and create the queues manually.
 
 
 ## Step 6: Test the flow
 
-* Go to broker --> Queues --> TestQ1 --> Send 
-* Send the xml:
+* Go to broker --> Queues --> TestQ1 --> Send
+* Paste the following XML: 
 
 ```xml
 <names>
@@ -92,9 +95,16 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 </names>
 ``` 
 
-Result are three files on TestQ2 (browse to see the individual messages).
+![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorial6/SendMessage.jpg)
+
+* Send the xml (Actions --> Send and Return
+
+Result are three files on TestQ2 (queue page is refreshed every 5 seconds). Browse the queue to see the individual messages.
+
+![BrowseMessages](https://github.com/assimbly/documentation/blob/master/tutorial6/BrowseMessages.jpg)
+
 
 -------------
 
-Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/route-with-split) with an example of a message queueing flow.
+Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-alternative-ways-running-flows) to find out alternative to run flows (outside using the user interface).
 
