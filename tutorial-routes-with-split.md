@@ -36,7 +36,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 <route>
     <from uri="direct:split"/>
     <split>
-        <xpath>//foo/bar</xpath>
+        <xpath>//names/name</xpath>
         <to uri="direct:outbound"/>
     </split>
 </route>
