@@ -7,7 +7,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 * On the Routes tab "Add" (Green button). This will add another route.
 * Now again "Add route". We now have three (unconfigured routes).
 
-![AddRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/AddRoutes.jpg)
+![AddRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/AddRoutes.JPG)
 
 
 ## Step 2: Configure the inbound route
@@ -60,7 +60,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 * Select connection "EmbeddedBroker"
 * Save the route.
 
-![ConfiguredRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/ConfiguredRoutes.jpg)
+![ConfiguredRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/ConfiguredRoutes.JPG)
 
 * Save the flow
 
@@ -95,13 +95,13 @@ Note: Queues are automatically generate. However you can also go to the 'Broker 
 </names>
 ``` 
 
-![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorial6/SendMessage.jpg)
+![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorial6/SendMessage.JPG)
 
 * Send the xml (Actions --> Send and Return
 
 Result are three files on TestQ2 (queue page is refreshed every 5 seconds). Browse the queue to see the individual messages.
 
-![BrowseMessages](https://github.com/assimbly/documentation/blob/master/tutorial6/BrowseMessages.jpg)
+![BrowseMessages](https://github.com/assimbly/documentation/blob/master/tutorial6/BrowseMessages.JPG)
 
 
 -------------
