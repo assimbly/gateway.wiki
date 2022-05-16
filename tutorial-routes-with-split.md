@@ -70,7 +70,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 * Make sure the broker is running (Go to broker --> Manage to check the broker).
 * Start the flow "FlowWithSplit" on the flows page.
 
-Note: Queues are automatically generate. However you can also go to the 'Broker --> Queues' page and create the queues manually.
+Note: Queues are automatically generated. However you can also go to the 'Broker --> Queues' page and create the queues manually.
 
 
 ## Step 6: Test the flow
