@@ -14,7 +14,7 @@ Each route contains multiple steps that look something like this:
 </route>
 ```
 
-The route above is defined with the help of Camel DSL. In each step of the route there is an action to process data. Such actions can be picking up of a file, filter, transform and so on. See [Camel Documentation](https://camel.apache.org/docs/) or [Camel in Action](https://camel.apache.org/community/books/) for all possibilities.
+The route above is defined with the help of Camel DSL. In each step of the route there is an action to process data. Such actions can be picking up of a file, filter, log the message and so on. See [Camel Documentation](https://camel.apache.org/docs/) or [Camel in Action](https://camel.apache.org/community/books/) for all possibilities.
 
 Typically the routes together form a service you can find on an Enterprise Service Bus.
 
