@@ -83,4 +83,4 @@ In the "C:\messages\in" create a file `test.txt`
 
 ## Next step
 
-Now you can discover Assimbly on your own, read the [user guide](https://github.com/assimbly/gateway/wiki/user-guide) or following one of the [tutorials](https://github.com/assimbly/gateway/wiki/tutorials).
+Now you can discover Assimbly on your own, read the [user guide](https://github.com/assimbly/gateway/wiki/user-guide) or follow one of the [tutorials](https://github.com/assimbly/gateway/wiki/tutorials).
