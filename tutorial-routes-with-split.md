@@ -29,7 +29,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 ## Step 3: Configure the split route
 
 * On the Routes tab create "New route" (Blue button).
-* Name the route "SplitXML"
+* Name the route "SplitXML".
 * Add the following XML in the XML Editor:
 
 ```xml
@@ -42,7 +42,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 </route>
 ``` 
 * Save the route.
-* No connection needs to be selected
+* No connection needs to be selected.
 
 ## Step 4: Configure the outbound route
 
@@ -62,7 +62,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 
 ![ConfiguredRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/ConfiguredRoutes.JPG)
 
-* Save the flow
+* Save the flow.
 
 
 ## Step 5: Start flow and broker
@@ -75,7 +75,7 @@ Note: Queues are automatically generated. However you can also go to the 'Broker
 
 ## Step 6: Test the flow
 
-* Go to broker --> Queues --> TestQ1 --> Send
+* Go to broker --> Queues --> TestQ1 --> Send.
 * Paste the following XML: 
 
 ```xml
@@ -97,7 +97,7 @@ Note: Queues are automatically generated. However you can also go to the 'Broker
 
 ![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorial6/SendMessage.JPG)
 
-* Send the xml (Actions --> Send and Return
+* Send the xml (Actions --> Send and Return).
 
 Result are three files on TestQ2 (queue page is refreshed every 5 seconds). Browse the queue to see the individual messages.
 
