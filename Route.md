@@ -1,19 +1,10 @@
-# Route
+# Routes
 
-## Creating a route
+## What is a route?
 
-There are multiple ways to create a new connector:
+Routes define the integration flow. A flow can contain one or multiple routes. 
 
-**1) GUI**
-
-The default way to create a new flow is to use the gui. 
-
-* On the main page (flows) click the Action button and choose "Create Routes"
-* Give the flow a name.
-* Select a predefined route or click on the plus button to add a new route.
-
-When the route is add or modified an XML editor is opened. There you can edit the route as XML. A route will
-looks something like this:
+Each route contains multiple steps that look something like this:
 
 ```
 <route>
@@ -23,8 +14,24 @@ looks something like this:
 </route>
 ```
 
-More info see [Camel Documentation](https://camel.apache.org/docs/)
+The route above is defined with the help of Camel DSL. In each step of the route there is an action to process data. Such actions can be picking up of a file, filter, transform and so on. See [Camel Documentation](https://camel.apache.org/docs/) or [Camel in Action](https://camel.apache.org/community/books/) for all possibilities.
 
+Typically the routes together form a service you can find on an Enterprise Service Bus.
+
+
+## Create a route
+
+There are multiple ways to create new routes:
+
+**1) GUI**
+
+The default way to create a new flow is to use the gui. 
+
+* On the flows page click the Action button and choose "Create Routes"
+* Give the flow a name.
+* Select a predefined route or click on the plus button to add a new route.
+
+When the route is add or modified an XML editor is opened. There you can edit the route as XML.
 
 ## Running a flow
 
