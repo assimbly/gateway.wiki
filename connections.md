@@ -1,6 +1,7 @@
 ## What are connections?
 
-Connections are components to connect to an external system. Assimbly autodetects if a connection is required for a component or not. For example the file component has no connection, because everything can be configured through options. For some other component a connection is needed, mainly for connecting to a broker or database.
+Connections are components to connect to an external system. On a connector flow autodetects if a connection is required for a component or not. For example the file component has no connection, because everything can be configured through options. Other components for example to connect to a broker or database, needs a configured connnection.
+
 
 ## What types of connections are there?
 
