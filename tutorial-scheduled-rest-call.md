@@ -26,7 +26,7 @@ This means the connector will run every 60 seconds. Triggering the _To endpoint_
 As a last step we add a Response endpoint:
 
 * Click in the To endpoint "Add Reponse Endpoint"
-* Set the URI scheme of the _Response endpoint_ to FILE and the URI context to "C:\test1"
+* Set the URI scheme of the _Response endpoint_ to FILE and the Path context to "C:\test1"
 
 ![SetFileEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial4/SetFileEndpoint.JPG)
 
