@@ -26,8 +26,8 @@ After the changes you can save the flow
 
 ## Step 3: Test the flow
 
-* Put a new file ```test.txt``` into the ```C:\messages\in``` directory.
 * On the flows page stop the _TestFlow_ if it's still running.
+* Put a new file ```test.txt``` into the ```C:\messages\in``` directory.
 * Now start the _DebugFlow_ flow.
 
 ![image](https://user-images.githubusercontent.com/35961736/168248792-0a6bde9a-bb73-4d19-92c1-bb2eefe96e5e.png)
