@@ -9,16 +9,16 @@ In this tutorial you learn how to create a request/reply flow. We start with the
 ## Step 2: Configure the flow
 
 * Give the flow the name "Calculator".
-* Change the component of the _To endpoint_ to "http"
-* Change the path to "www.dneonline.com/calculator.asmx"
-* Set the URI option _Http Method_ to "POST"
+* Change the component of the _To endpoint_ to "http".
+* Change the path to "www.dneonline.com/calculator.asmx".
+* Set the URI option _Http Method_ to "POST".
 
 ![SetHTTPEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial2/SetHTTPEndpoint.JPG)
 
 Now create a new header:
 
-* Click on the '+' button of Header
-* Give the header the name 'Reply'
+* Click on the '+' button of Header.
+* Give the header the name 'Reply'.
 * Add the following key/value pair:
 
   Key: 'Content-Type'
@@ -28,7 +28,7 @@ Now create a new header:
 ![CreateReplyHeader](https://github.com/assimbly/documentation/blob/master/tutorial2/CreateReplyHeader.JPG)
 
 * Click on "Add Response Endpoint" button.  
-* Add "C:/messages/reply" as path to Response Endpoint
+* Add "C:/messages/reply" as path to Response Endpoint.
 
 After the changes you can save the flow
 
@@ -48,9 +48,8 @@ After the changes you can save the flow
 </soapenv:Envelope>
 ```
 
-* Save the file "calculator.xml" in the directory: "C:\messages\in"
-
-* Start the flow 'Calculator'
+* Save the file "calculator.xml" in the directory: "C:\messages\in".
+* Start the flow 'Calculator'.
 
 You should now see the reply message in "C:\messages\reply". In the file you get the answer of the calculation (In case you didn't know already :))
 
