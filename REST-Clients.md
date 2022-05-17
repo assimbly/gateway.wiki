@@ -1,4 +1,4 @@
-Assimbly is an API-driven application. This means almost any action can be performed by calling a REST API endpoints. These actions are for example called when you click on the button in the user interface. Most actions in the GUI can also be performed by a REST client. 
+Assimbly is an API-driven application. This means almost any action can be performed by calling a REST API endpoint. These actions are for example called when you click on the button in the user interface. Most actions in the GUI can also be performed by a REST client. 
 
 ## Example REST Clients
 
@@ -26,12 +26,13 @@ In this section we are using the REST API to start a flow. For this we use the e
 
 # Using Clients (3.6.0 and above)
 
-## cURL example
+Here are two examples that set the XML configuration and start a flow. The used "urls", "integration id" and "flow id" can change per flow/gateway.
 
-Note: The use "integration id" or "flow id" can change per flow.
+## cURL example
 
 ## Step 1: Set configuration
 
+```
 curl -X 'POST' \
   'http://localhost:8088/api/integration/1/setflowconfiguration/1' \
   -H 'accept: application/xml' \
@@ -92,12 +93,15 @@ curl -X 'POST' \
       <environmentVariables/>
    </integration>
 </integrations>'
+```
 
 ## Step 2: Start flow
 
+```
 curl -X 'GET' \
   'http://localhost:8088/api/integration/1/flow/start/1' \
   -H 'accept: application/xml'
+```
 
 ## Using Postman
 
