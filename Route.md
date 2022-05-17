@@ -62,6 +62,6 @@ When clicking on the name of flow in the main page you get a view of the flow co
 
 # Alternative ways to run a flow
 
-There are various other ways of [running flows](https://github.com/assimbly/gateway/wiki/flow_lifeycle) like using the API or the deploy directory.
+There are various other ways of [running flows](https://github.com/assimbly/gateway/wiki/flow-lifecycle) like using the API or the deploy directory.
 
 
