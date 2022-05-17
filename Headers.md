@@ -1,6 +1,6 @@
 ## What are headers?
 
-Every message in Apache Camel consists of a body, headers and attachements:
+Every message consists of a body, headers and attachements:
 
 ![Headers](https://github.com/assimbly/documentation/blob/master/headers/camel_headers.png)
 
@@ -11,7 +11,7 @@ Message headers are properties on messages. Each header consist of a key/value p
 
 In this example 'myHeader1' and 'myHeader2' are the header keys and '23' and 'someText' the header values. A header key is just a name. Values can be set as a constant or by a scripting language (jsonpath, xpath, groovy and simple). 
 
-Every message has headers, but every component (protocol) use them differently. For example there are HTTP headers or JMS Headers, whereas file only contains the body. Camel will automatically convert headers between components. For example JMS Headers to HTTP Headers.
+Every message has headers, but every component (protocol) use them differently. For example there are HTTP headers or JMS Headers, whereas file only contains the body. Assimbly (Apache Camel) will automatically convert headers between components. For example JMS Headers to HTTP Headers.
 
 ## What types of headers are there?
 
@@ -26,7 +26,20 @@ The header value can be set as:
 
 ## Headers in Assimbly
 
-In Assimbly a header contains 1 or more key/value pairs. Headers can be set on a from, to or error endpoint. When set on the from endpoint all destinations will receive the header. When set on a to or error endpoint only this specific endpoint will receives the headers.
+On a connector flow a header contains 1 or more key/value pairs. Headers can be set on a from, to or error endpoint. When set on the from endpoint all destinations will receive the headers. When set on a to or error endpoint only this specific endpoint will receives the headers.
+
+On routes headers can be set on the XML:
+
+```
+<route>
+    <from uri="direct:a"/>
+    <setHeader name="myHeader">
+        <constant>test</constant>
+    </setHeader>
+    <to uri="direct:b"/>
+</route>
+```
+
 
 ## How to create a header?
 
@@ -88,15 +101,6 @@ The output of the body is by default a text message. By adding the header key "c
 | ConvertType   | Body2String     | Converts body to a text message    |
 | ConvertType   | Body2File       | Converts body to a File message	   |
 | ConvertType   | Body2InputStream| Converts body to a inputstream message  |
-
-### ReplyTo
-
-The 'ReplyTo' header, sets the reply destination from an URI. For example 'direct://someDestination' or 'file://C:\saveReply'. When a to endpoint returns a message the destination is used, otherwise ignored.
-
-| Header Key    | Header Value    | Remark                             |
-|---------------|-----------------|------------------------------------|
-| ReplyTo       | {Camel URI}     | The destination of the reply       |
-
 
 ### Enrich
 
