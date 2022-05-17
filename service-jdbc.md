@@ -1,8 +1,6 @@
-The JDBC service creates a (shared) connection to a JDBC database.
+The JDBC connection creates a (shared) connection to a JDBC database.
 
-More info on creating and managing [services](https://github.com/assimbly/gateway/wiki/Services)
-
-## JDBC Service: Required fields
+## Required fields
 
 * url (JDBC url to the broker)
 * driver (driver to choose, currently MySQL and PostgreSQL are supported)
