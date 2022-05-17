@@ -6,10 +6,10 @@ At this wiki you can find information on [using](https://github.com/assimbly/gat
 
 Assimbly is an open source initiative to create modular integration modules which users can 'Assemble' together. Examples of modules are:
 
-* Connector
+* Integration
 * Broker
 
-On the background Apache Camel and Apache ActiveMQ do the actual work. Assimbly just target at a specific integration module and creates a convenient webapplication for it:
+On the background Apache Camel and Apache ActiveMQ do the actual work. Assimbly just target at a specific integration functions and creates a convenient webapplication for it:
 
 ![Assimbly](https://github.com/assimbly/documentation/blob/master/Assimbly.png)
 
@@ -28,7 +28,7 @@ All code and resources are on Github. So to develop you have to clone the Git re
 
 # Who is behind Assimbly Gateway?
 
-Assimbly was created by [Raymond Meester](https://www.linkedin.com/in/raymond-meester-475b79147/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BZgnirpSkS0iocJqfwFQIiA%3D%3D). The idea came from that in practice that there are a lot integration modules that simply don't work. On the other hand there are great integration frameworks that needs too much (Java) knowledge. The project was initially sponsored by [Caesar](https://caesarexperts.nl/) in cooperation with [ElanWave](http://elanwave.com/). Now it's open source, so for anyone to use or to contribute. See also [contributors](https://github.com/assimbly/gateway/graphs/contributors)  and [contributions](https://github.com/assimbly/gateway/blob/master/CONTRIBUTING.md).
+Assimbly was created by [Raymond Meester](https://www.linkedin.com/in/raymond-meester-475b79147/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BZgnirpSkS0iocJqfwFQIiA%3D%3D). The idea came from that in practice that there are a lot integration modules that simply don't work. On the other hand there are great integration frameworks that needs too much (Java) knowledge. The project was initially sponsored by [Caesar](https://caesar.nl/) in cooperation with [ElanWave](http://elanwave.com/). Now it's open source, so for anyone to use or to contribute. See also [contributors](https://github.com/assimbly/gateway/graphs/contributors)  and [contributions](https://github.com/assimbly/gateway/blob/master/CONTRIBUTING.md).
 
 
 
