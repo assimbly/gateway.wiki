@@ -4,15 +4,17 @@ This page describes how to set up and build Assimbly for developers.
 
 Assimbly uses two Github repositories: 
 
-* https://github.com/assimbly/connector/ 
+* https://github.com/assimbly/modules/ 
 * https://github.com/assimbly/gateway 
 
-The **Connector** contains all integration logic (Apache Camel and Apache ActiveMQ) and the **Gateway** contains the web application to manage and configure Assimbly Connector from the browser. The main technologies of the Gateway are:
+The **Modules** contains all integration logic (Apache Camel and Apache ActiveMQ) and the **Gateway** contains the web application to manage and configure Assimbly integrations from the browser. 
+
+The main technologies of the Gateway are:
 
 * Backend: Spring Boot
-* Frontend: Angular 8+
+* Frontend: Angular
 
-You can develop it with any editor or IDE. We use [Spring Tools 4](https://spring.io/tools), but you can of course choose other IDE's like Intellij, Eclipse or Visual Studio Code. 
+You can use any editor or IDE. We use Intellij, but you can of course choose other IDE's like Eclipse or Visual Studio Code. 
 
 The project activity can be tracked here:
 
@@ -26,26 +28,20 @@ Before you can build the project, you must install and configure the following p
 2) [GIT](https://git-scm.com/downloads)
 3) [Maven](https://maven.apache.org/download.cgi)
 4) [NodeJS](https://nodejs.org/en/download/)
-5) [YARN](https://classic.yarnpkg.com/en/docs/install/#windows-stable)
+5) [Jhipster](https://www.jhipster.tech/installation/) (optional)
 
 If you are on Windows you can also [download and run](https://github.com/assimbly/documentation/releases/download/1.0.0/setup_assimbly_dev_environment.ps1) a PowerShell script (Powershell v5 or higher is needed). This script will download and install all prerequisites.
 
-### Optional install
-
-Jhipster 6.8: (https://www.jhipster.tech/installation/)
-
-
-
 # Building the project
 
-## Assimbly connector
+## Assimbly modules
 
-Here are the steps to setup [Assimbly Connector](https://github.com/assimbly/connector)
+Here are the steps to setup [Assimbly Modules](https://github.com/assimbly/modules)
 
 ### git
 
 ```
-git clone https://github.com/assimbly/connector.git
+git clone https://github.com/assimbly/modules.git
 git fetch
 git checkout -t origin/develop
 ```
@@ -54,9 +50,7 @@ git checkout -t origin/develop
 
 ```mvn clean install```
 
-_Note 1:_ Assimbly uses the Oracle driver that is downloaded from Oracle's own Maven Repository. If you don't have the Oracle Maven repository configured, you can also uncomment the Oracle dependencies/plugin in the pom.xml of the connectorModule.
-
-_Note 2:_ To compile with with a specifiek JDK we have a toolchains.xml in our .m2 directory. 
+_Note:_ To compile with with a specific JDK we have a toolchains.xml in our .m2 directory. (see also .bat and .sh as examples in the root directory of the Modules project). 
 
 
 **Toolchains.xml Example:**
@@ -89,7 +83,7 @@ _Note 2:_ To compile with with a specifiek JDK we have a toolchains.xml in our .
 ```
 
 
-## Assimbly gateway
+## Assimbly Gateway
 
 Here are the steps to setup: [Assimbly Gateway](https://github.com/assimbly/gateway). The setup of the connector needs to be finished.
 
@@ -111,6 +105,7 @@ git checkout -t origin/develop
 When running in a separate terminal you can run the backend/frontend separately:
 
 Backend: ```gradlew -x webpack```
+
 Frontend: ```npm start```
 
 
@@ -172,17 +167,16 @@ For more information refer to [Using Docker and Docker-Compose][], this page als
 
 Apache Camel has a lot more [components](https://github.com/apache/camel/tree/master/components) available than supported by Assimbly. To support an extra component there are two steps.
 
-First is adding the maven dependencies to the pom.xml of [Assimbly Connector](https://github.com/assimbly/connector). Then rebuild the project with: mvn install.
+First is adding the maven dependencies to the pom.xml of BaseComponentsModules in [Assimbly Modules](https://github.com/assimbly/modules). Then rebuild the project with: 
 
-The second step is to add the component to the gateway. This has to be added to the following files:
+`mvn clean install`
 
-* In the backend: src\main\java\org\assimbly\gateway\domain\enumeration\EndpointType.java
-* In the frontend (src\main\webapp\app\shared\camel\component-type.ts
+If it's an official Camel component then you are done. If it's a custom component you need to perform a second step.
+
+* In the frontend of the Gateway add it to: src\main\webapp\app\shared\camel\component-type.ts
 
 Now rebuild the gateway as well and test the component. Some components work out-of-the-box other needs some extra requirements (which means some coding :) ).
 
 ## JHipster
 
-Assimbly gateway was generated using JHipster 6.8.0, you can find documentation and help at [http://www.jhipster.tech/documentation-archive/v6.8.0](http://www.jhipster.tech/documentation-archive/v6.8.0).
-
-[JHipster Homepage and latest documentation]: http://www.jhipster.tech
+Assimbly gateway was generated using JHipster, you can find documentation and help at http://www.jhipster.tech.
