@@ -6,13 +6,13 @@ Connections are components to connect to an external system. Assimbly autodetect
 
 Assimbly supports the following connections:
 
-* [ACTIVEMQ](https://github.com/assimbly/gateway/wiki/service-activemq)
-* [AMAZONMQ](https://github.com/assimbly/gateway/wiki/service-amazonmq)
-* [AMQP](https://github.com/assimbly/gateway/wiki/service-amqp)
-* [IBMMQ](https://github.com/assimbly/gateway/wiki/service-ibmmq)
-* [JDBC](https://github.com/assimbly/gateway/wiki/service-jdbc)
-* [SONICMQ](https://github.com/assimbly/gateway/wiki/service-sonicmq)
-* [MQ](https://github.com/assimbly/gateway/wiki/service-mq)
+* [ACTIVEMQ](https://github.com/assimbly/gateway/wiki/connection-activemq)
+* [AMAZONMQ](https://github.com/assimbly/gateway/wiki/connection-amazonmq)
+* [AMQP](https://github.com/assimbly/gateway/wiki/connection-amqp)
+* [IBMMQ](https://github.com/assimbly/gateway/wiki/connection-ibmmq)
+* [JDBC](https://github.com/assimbly/gateway/wiki/connection-jdbc)
+* [SONICMQ](https://github.com/assimbly/gateway/wiki/connection-sonicmq)
+* [MQ](https://github.com/assimbly/gateway/wiki/connectiong-mq)
 
 
 ## How to create a connection?
