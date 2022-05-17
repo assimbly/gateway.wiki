@@ -13,6 +13,6 @@
 -----------------
 * [Components](https://github.com/assimbly/gateway/wiki/components)
 * [Headers](https://github.com/assimbly/gateway/wiki/headers)
-* [Services](https://github.com/assimbly/gateway/wiki/services)
+* [Connections](https://github.com/assimbly/gateway/wiki/connections)
 * [Brokers](https://github.com/assimbly/gateway/wiki/Broker)
 
