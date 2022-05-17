@@ -1,6 +1,6 @@
 # User guide
 
-This user guide explains Assimbly in detail. First part is about installation and logging. Further the guide follows the GUI of Assimbly. The last part explains how to use REST clients. If you just want to start creating integrations follow the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start).
+This user guide explains Assimbly in detail. First part is about installation and logging. Further the guide follows the user interface of Assimbly. The last part explains how to use REST clients. If you just want to start creating integrations follow the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start).
 
 ## Installation
 
@@ -17,14 +17,14 @@ Assimbly support several [command line parameters](https://github.com/assimbly/g
 
 There are three ways to view the logging of Assimbly
 
-1. **Command Line**: When started from command line (with java -jar) you see the log in System.out.
+1. **Command Line**: When started from command line (with java -jar) you see the log in the terminal.
 2. **File System**: The log file of Assimbly is by default created in the user.home directory:
 
 `${user.home}/.assimbly/logs/%d{yyyy-MM-dd}.assimbly.log`
 
-On Windows for example: C:\Users\username\.assimbly\logs\2019-01-01.assimbly.log. 
+On Windows for example: C:\Users\username\\.assimbly\logs\2019-01-01.assimbly.log. 
 
-3. **GUI**. It's also possible to view the log within the browser:
+3. **GUI**. It's also possible to view the log within the web interface:
 
           Administration --> Log viewer
 
@@ -37,17 +37,18 @@ Assimbly is a tool to create and run integrations.
 
 But what is an integration? In Assimbly it's the end-to-end way to integrate software. Software can be anything like an application, a database, a directory or an API. Assimbly ensures that data flows from a source, throught various processing steps, to one or multiple destinations. 
 
-An example is the order flow of a supermarket:
+An example is the order flow of a supermarket.
 
+**Order flows steps:**
 ```
- 1. Source (ERP database)
- 2. Connect Source with a queue
+ 1. ERP database (The source)
+ 2. Connect the source to a queue
  3. Inbox queue
- 4. log message
- 5. transform
+ 4. Log message
+ 5. Transform message
  6. Outbox queue
- 7. Connect queue to destination
- 8. Destination (API of supplier)
+ 7. Connect queue to the destination
+ 8. Destination (API of a supplier)
 ```
 
 All these steps together form the integration.
@@ -68,6 +69,8 @@ In our example:
 * Outbox queue --> Broker
 * Send data to a REST API --> Connector
 
+In Assimbly "Connectors", "Routes" and "Broker" can be configured (and run) independently.
+
 # User interface
 
 The UI consists of:
@@ -80,7 +83,7 @@ The UI consists of:
 
 # Flows
 
-A flow processes messages through various steps. On the flows page all flows are listed. There the flow can be run. 
+A flow processes messages through various steps. On the flows manage page all flows are listed. 
 
 There are two types of flows:
 
@@ -91,7 +94,7 @@ A flow is in the background executed as a [Camel route](https://camel.apache.org
 
 1. A flow consist of one or more routes. It's a collection of routes.
 2. A flow is on a higher level, making it easier to configure.
-3. A flow API is build on top of the Camel routes. So if needed one can implement another Integration frameworks like Spring Integration or create an own implementation.
+3. A flow API is build on top of the Camel routes. Thus a REST API can be used to configure and manage flows.
 
 
 ## Connector
@@ -126,9 +129,7 @@ Settings are configuration that can be used generally.
 
 ## Gateway
 
-In Assimbly a gateway is a connector or broker gateway. 
-
-The connector flows are moving messages between endpoints. Basicly Assimbly is a message gateway with the following characteristics:
+In Assimbly a gateway is a collection of flows or queues (broker). Basicly Assimbly is a message gateway with the following characteristics:
 
 1. Link: it's a link between endpoints, allow them to share information and bypass certain protocols.
 2. Portal: it's a point of access.
@@ -149,13 +150,14 @@ Environment variables make is possible to set values specific for an environment
 
 Assimbly has SLL/TLS support build-in. This can be used by several components like:
 
-* HTTPS
-* SFTP/FTPS
-* IMAPS
-* SMTPS 
-* KAFKA
-* NETTY / NETTY-HTTP
-* VERTX-HTTP
+* [HTTPS](https://github.com/assimbly/gateway/wiki/component-http)
+* [SFTP](https://github.com/assimbly/gateway/wiki/component-sftp)
+* [FTPS](https://github.com/assimbly/gateway/wiki/component-ftps)
+* [IMAPS](https://github.com/assimbly/gateway/wiki/component-imap)
+* [SMTPS](https://github.com/assimbly/gateway/wiki/component-smtps)
+* [KAFKA](https://github.com/assimbly/gateway/wiki/component-kafka)
+* [NETTY / NETTY-HTTP](https://github.com/assimbly/gateway/wiki/component-netty4)
+* [VERTX-HTTP](https://github.com/assimbly/gateway/wiki/component-vertx-http)
 
 You can add certifcates through:
 
@@ -173,6 +175,7 @@ Administration contains pages to administer Assimbly
 1.  **User Management** Add, Edit or Delete users. User have either admin rights (manage and configure flows) or user rights (only manage flows).
 2.  **Metrics** Application metrics like CPU, Memory and number of threads.
 3.  **Health** Health endpoint like DiskSpace. Also available as REST Endpoint.
+4.  **Deployment** Import/Export of gateway or flows.
 4.  **Configuration** The application configuration (application.yml). This can be overwritten on startup.
 5.  **Maintenance** At the maintenance page you set a flow into maintenance mode. Choose the time the flows are paused. When the timer is finished the flows are automatically started again.
 6.  **Audits** Audit log of login of users.
