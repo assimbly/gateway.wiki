@@ -1,18 +1,21 @@
-Logic get you from A to B, imagination get you everywhere (Einstein)
+
+_Logic get you from A to B, imagination get you everywhere_
+
+Einstein
 
 # Background
 
 When you want to integrate two systems, you soon find out that integration was an afterthought. This is because applications are designed with one main function in mind. 
 
-For example an application created for customer relation management is designed around managing customers. The designer creates a datamodel that matches exactly the needed business functionality. All technological components like the database and code are derived from this main function. Mostly the focus is hereby on one interface: The user interface. 
+For example an application created for customer relation management (CRM) is designed around managing customers. The designer creates a datamodel that matches exactly the needed business functionality. All technological components like the database and code are derived from this main function. Mostly the focus is hereby on one interface: The user interface. 
 
-This is all logical, but what if another application needs some customer related data as well?
+This is all logical, but what if another application needs some customer related data as well? A webshop for example.
 
 ## When it's still easy...
 
-A webshop has another function with other business needs. That's why its data model is completely different from the CRM system. Now both have no well-defined data interface, so how do we exchange data?
+A webshop has another function with other business needs. That's why its data model is completely different from the CRM system. 
 
-What mostly is done that in one of the applications some custom module is created. This module acts as a bridge between the two data models. 
+Now both systems have no well-defined data interface, so how do we exchange data? What mostly is done that in one of the applications some custom module is created. This module acts as a bridge between the two data models. 
 
 Another aspect is that the data needs to be transported from one application to another. In this case the CRM system could have a daily export to a fileshare on the webshop server. The custom module of the webshop can now import the exported data into its database.
 
