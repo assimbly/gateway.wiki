@@ -11,8 +11,11 @@
 * [Development](https://github.com/assimbly/gateway/wiki/development)
 * [Deployment](https://github.com/assimbly/gateway/wiki/deployment)
 -----------------
+* [Brokers](https://github.com/assimbly/gateway/wiki/Broker)
+* [Connectors](https://github.com/assimbly/gateway/wiki/Connector)
+* [Routes](https://github.com/assimbly/gateway/wiki/Route)
+-----------------
 * [Components](https://github.com/assimbly/gateway/wiki/components)
 * [Headers](https://github.com/assimbly/gateway/wiki/headers)
 * [Connections](https://github.com/assimbly/gateway/wiki/connections)
-* [Brokers](https://github.com/assimbly/gateway/wiki/Broker)
 
