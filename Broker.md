@@ -4,7 +4,7 @@ A broker means that distributed systems can send or receive messages to queues o
 
 ![Queue](https://github.com/assimbly/documentation/blob/master/Queue.png)
 
-A broker gateway means that the broker acts as gateway for a specific application. Several applications can send or receive messages to the broker while the application uses the broker as a data hub.
+A broker gateway means that the broker acts as gateway for a specific application. Several applications can send or receive messages to the broker while the application uses the broker as a gateway.
 
 Assimbly can run brokers embedded. This means applications can send or receive messages directly to the broker on Assimbly or use an Assimbly flow to get or put messages on the broker.
 
@@ -22,7 +22,7 @@ See also: [message-queues-12-reasons](https://stackify.com/message-queues-12-rea
 
 # ActiveMQ Classic or ActiveMQ Artemis
 
-Assimbly supports two brokers: [ActiveMQ](http://activemq.apache.org/) Classic and ActiveMQ Artemis. Both are supported well by Camel. Use ActiveMQ if you need a stable and well documented broker. Use Artemis if performance and cloud are more important. Artemis is expected to become the new version of ActiveMQ.
+Assimbly supports two brokers: [ActiveMQ](http://activemq.apache.org/) Classic and ActiveMQ Artemis. Both are supported well in Assimbly flows. Use ActiveMQ if you need a stable and well documented broker. Use Artemis if performance and cloud are more important. Artemis is expected to become the new version of ActiveMQ and used by default in Assimbly.
 
 # How to use brokers
 
@@ -32,7 +32,7 @@ To enable the brokers
 2. Click on edit and choose "Broker" (ActiveMQ Classic) or "Artemis" (ActiveMQ Artemis). The broker now start automatically.
 3. To send messages to the broker create a new flow and use the ActiveMQ component. For Artemis use the SJMS component. 
 
-To view messages on the broker you can use [JMSToolbox](https://github.com/jmstoolbox/jmstoolbox/releases). This is a universal broker client.
+To view messages on the broker you can use "Queues" or "Topics" page. You can also use [JMSToolbox](https://github.com/jmstoolbox/jmstoolbox/releases). This is a universal broker client.
 
 By default Assimbly starts with a simple broker configuration that is reachable on "tcp://localhost:61616". There is no security enabled, you can immediately send or receive messages. When sending messages queues or topics are automatically created. 
 
