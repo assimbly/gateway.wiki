@@ -32,7 +32,7 @@ Not every Camel component has an entry on the Assimbly wiki. You can add a compo
 * [IMAP](https://github.com/assimbly/gateway/wiki/component-imap)
 * [IMAPS](https://github.com/assimbly/gateway/wiki/component-imap)
 * [JETTY](https://github.com/assimbly/gateway/wiki/component-jetty)
-* [NETTY4](https://github.com/assimbly/gateway/wiki/component-netty4)
+* [NETTY](https://github.com/assimbly/gateway/wiki/component-netty4)
 * [KAFKA](https://github.com/assimbly/gateway/wiki/component-kafka)
 * [RABBITMQ](https://github.com/assimbly/gateway/wiki/component-rabbitmq)
 * [REST](https://github.com/assimbly/gateway/wiki/component-rest)
