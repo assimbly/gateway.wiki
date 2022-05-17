@@ -29,4 +29,4 @@ This variable will be replaced by the value _testserver:8080_ during start of th
 
 In the production environment this production url will then be used.
 
-Note: Only the keys of environment variables are imported (not values) in another environment.
+Note: When you import a configuration as XML into another envinronment (stage), only the keys of environment variables keys are imported not the values.
