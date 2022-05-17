@@ -111,5 +111,5 @@ Result are three files on TestQ2 (The Queues page is refreshed every 5 seconds).
 
 -------------
 
-You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-alternative-ways-running-flows) to find out alternative to run flows (outside using the user interface).
+You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-alternative-ways-running-flows) to find out how to run flows in alternative ways (outside using the user interface which we done so far).
 
