@@ -65,7 +65,16 @@ After login you can immediately create a new flow. A basic example is to create 
                 C:\messages\error
 ```
 
-In the "C:\messages\in" create a file `test.txt`
+or on Linux/Mac:
+
+```
+                /messages/in
+                /messages/out
+                /messages/error
+```
+
+
+In the "in" create a file `test.txt`
 
 2. In Assimbly click on the Actions buttons and "Create connector" in the flows page. Give the flow the name "TestFlow".
 
@@ -77,9 +86,9 @@ In the "C:\messages\in" create a file `test.txt`
 
 ## Run and Test
 
-1. Click on the start button to start the flow. If the flow turns green the flow is started.
+1. Click on the start button to start the flow. If the flow turns green, the flow is started.
 
-2. Messages in the "C:\messages\in" are now picked up by the from endpoint and should appear in the out directory. In case anything goes wrong, messages are sent to the error endpoint (In this example the 'C:\messages\error' directory).
+2. Messages in the "in" directory are now picked up by the from endpoint and should appear in the "out" directory. In case anything goes wrong, messages are sent to the error endpoint (In this example the 'C:\messages\error' directory).
 
 ## Next step
 
