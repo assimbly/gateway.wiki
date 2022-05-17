@@ -5,15 +5,17 @@ In all the other tuturials we were creating and running flows through the web in
 1. Using the REST API.
 2. Using the Deploy Directory.
 
+Let's try both.
+
 ## Step 1: Export a flow
 
-It's possible to create a new flow as XML with a text editor. It's easier however to export of flow configured with the GUI:
+To run a flow outside the web interface we need the flow as an XML file. It's possible to create a new flow as XML with a text editor. It's easier however to export an existing flow.
 
-* On the flows page export a flow previous created (for example "TestFlow").
+* On the Flows page export a flow previous created (for example "TestFlow").
 
 ![ExportFlow](https://github.com/assimbly/documentation/blob/master/tutorial7/ExportFlow.JPG)
 
-Note: All flows (the Gateway) or single Flows can also be exported at the Administration --> Deployment page.
+Note: All flows (the Gateway) or single Flows can also be exported and imported at the Administration --> Deployment page.
 
 ## Step 2: Configure the flow using the API
 
@@ -24,7 +26,7 @@ This opens the API documentation (Swagger page).
 * Open the endpoint "/api/integration/{integrationId}/setflowconfiguration/{flowId}" on flow-configurer-resource.
 * Click on "Try it out".
 * In the body add the exported flow (XML).
-* Make sure you fill in the right gatewayid and flowid (The ID's are in the XML of the exported flow).
+* Make sure you fill in the right "integrationid" and "flowid" (The ID's are in the XML of the exported flow).
 * Execute.
 
 ![ConfigureFlow](https://github.com/assimbly/documentation/blob/master/tutorial7/ConfigureFlow.JPG)
@@ -34,22 +36,22 @@ This opens the API documentation (Swagger page).
 
 * Open the endpoint "/api/integration/{integrationId}/flow/start/{flowId}" on the flow-manager-resource.
 * Click on "Try it out".
-* Make sure you fill in the gatewayid and flowid again.
+* Make sure you fill in the right "integrationsid" and "flowid" again.
 * Execute.
 
-Result is a running flow. You can go to the Flows page to check if the flow is running. You can try other endpoints like "pause" or "uptime".  Read more on [how to call Assimbly from an external REST client](https://github.com/assimbly/gateway/wiki/REST-Clients).
+Result is a running flow. You can go to the Flows page to check if the flow is running. You can also try other endpoints like "pause" or "uptime".  You can read more on the wiki on [how to call Assimbly from an external REST client](https://github.com/assimbly/gateway/wiki/REST-Clients).
 
 
 ## Step 4: Run the route from the deploy directory
 
 * Now stop the flow (through the GUI or API).
-* Open a file explorer and go to directory
+* Open a file explorer and go to the following directory:
 
 /{userhome}/.assimbly/deploy (for example /Users/Jane/.assimbly/deploy)
 
-* Past the exported flow into this directory
+* Past the exported flow into this directory.
 
-Result is a running flow. You can check the log file in your terminal or from the gui (Administration --> Log viewer).
+Result is a running flow. You can check the log file in your terminal or from the GUI (Administration --> Log viewer).
 
 Note: Unlike the API, the Deploy directory is not attached to the User interface.
 
@@ -60,7 +62,7 @@ Note: Unlike the API, the Deploy directory is not attached to the User interface
 
 The flow gets automatically redeployed on change.
 
-## Step 5: Stop the flow
+## Step 6: Stop the flow
 
 * Stop the flow by deleting the file.
 
