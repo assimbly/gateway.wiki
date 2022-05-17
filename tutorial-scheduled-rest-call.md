@@ -8,7 +8,7 @@ In this tutorial you learn how to create a request/reply flow calling a REST API
 
 ## Step 2: Configure the flow
 
-* Give the flow the name 'tutorial5'.
+* Give the flow the name 'REST'.
 * Change the URI scheme of the _From endpoint_ to Scheduler and the URI context to "foo"
 * Set the URI option "Delay" to "60000"
 
@@ -34,7 +34,7 @@ After the changes you can save the flow.
 
 ## Step 3: Test the flow
 
-* Start the flow 'tutorial5'
+* Start the flow 'REST'
 * Check the folder "C:\test1" (after 60 seconds a file with content should appear on disk)
 
       Tip: Check the log file to see what's happing on the background. Administration --> Log viewer. 
