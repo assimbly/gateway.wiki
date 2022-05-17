@@ -9,14 +9,14 @@ In this tutorial you learn how to create a request/reply flow calling a REST API
 ## Step 2: Configure the flow
 
 * Give the flow the name 'REST'.
-* Change the URI scheme of the _From endpoint_ to Scheduler and the Path to "foo"
+* Change the URI scheme of the _From endpoint_ to Scheduler and the Path context to "foo"
 * Set the URI option "Delay" to "60000"
 
 This means the connector will run every 60 seconds. Triggering the _To endpoint_.
 
 ![SetSchedulerEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial4/SetSchedulerEndpoint.JPG)
 
-* Set the URI scheme of the _To endpoint_ to REST and the URI context to "get:api/v1/employees"
+* Set the URI scheme of the _To endpoint_ to REST and the Path context to "get:api/v1/employees"
 
       Tip: Use the Enter key after filling a context value. Alternative use the context editor (blue pencil button) to change context values.
 * Set the URI option "Host" to "http://dummy.restapiexample.com"
