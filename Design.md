@@ -1,27 +1,34 @@
 
-Assimbly gateway is a web application built with [Jhipster](https://www.jhipster.tech/) this means:
+Assimbly gateway is a web application built with [Jhipster](https://www.jhipster.tech/). It consists of:
 
-* The backend = Spring boot/Java
-* The frontend = Angular/Typescript
-
-There are three interfaces for Assimbly:
-
-1. User Interface: A user can browse to the hosted URL to configure and manage Assimbly
-2. REST API: An external program can call the REST endpoints
-3. Java API: All REST endpoints have a Java interface
+* A backend = Spring boot/Java
+* A frontend = Angular/Typescript
+* Modules = ActiveMQ/Camel
 
 ![Assimbly Design](https://github.com/assimbly/documentation/blob/master/Assimbly_Design.jpg)
 
-## Assimbly Connector
+## Interfaces
 
-The major dependency of the Gateway is [Assimbly Connector](https://github.com/assimbly/connector). It contains several integration modules like Apache ActiveMQ and Apache Camel. 
+There are three interfaces for Assimbly:
 
-The connector is the part which handles the messages configured in the web application. As input for the configuration of the endpoints it can take XML, JSON or YAML files. 
+1. User Interface: A user can browse to the hosted URL to configure and manage Assimbly.
+2. REST API: An external program can call the REST endpoints.
+3. Java API: All REST endpoints have a Java interface.
 
-![Assimbly Design Connector](https://github.com/assimbly/documentation/blob/master/Assimbly_Design_Connector.jpg)
+## Backend and Modules
 
-The connector is a separate module with its own Java API (interface). It can thus also be used by other Java programs. 
+1. Database: The database used by default is H2 which runs embedded. It is also possible to run MySQL as a separate instance.
+2. Broker: The broker module configure and runs ActiveMQ.
+3. Integration: The integration module configure and run Camel routes. 
+4. Spring backend: A Spring Boot application that runs servlets (Jetty), Security (Spring Security) and Spring MVC.
 
-## Assimbly database
+## Assimbly Modules
 
-The database used by default is H2 which runs embedded. It is also possible to run MySQL as a separate instance.
+Assimbly uses various [Assimbly modules](https://github.com/assimbly/modules). For example a broker module that contains [Apache ActiveMQ](https://activemq.apache.org/) and an integration module that contains [Apache Camel](https://camel.apache.org/). 
+
+The modules are like the engines that handle messages. To configure a module it can take configuration as an XML, JSON or YAML file. 
+
+![Assimbly Design Messages](https://github.com/assimbly/documentation/blob/master/Assimbly_Design_Messages.jpg)
+
+Each modules have its own Java API (interface). It can thus also be used by other Java programs. 
+
