@@ -3,7 +3,7 @@ Assimbly is an API-driven application. This means almost any action can be perfo
 ## Example REST Clients
 
 * Swagger (online)
-* [Curl](https://curl.se/) (command line)
+* [cURL](https://curl.se/) (command line)
 * [Postman](https://www.postman.com/) (app)
 * [Insomnia](https://insomnia.rest/) (app)
 * [Hoppscotch](https://hoppscotch.io/) (webapp)
@@ -23,6 +23,173 @@ https://www.jhipster.tech/security/
 ## Command line (CURL)
 
 In this section we are using the REST API to start a flow. For this we use the external REST client CURL to make the API calls. 
+
+# Using Clients (3.6.0 and above)
+
+## cURL example
+
+Note: The use "integration id" or "flow id" can change per flow.
+
+## Step 1: Set configuration
+
+curl -X 'POST' \
+  'http://localhost:8088/api/integration/1/setflowconfiguration/1' \
+  -H 'accept: application/xml' \
+  -H 'Content-Type: application/xml' \
+  -d '<?xml version="1.0" encoding="UTF-8"?>
+<integrations>
+   <version>3.6.0</version>
+   <integration>
+      <id>1</id>
+      <name>default</name>
+      <type>FULL</type>
+      <type>Dev1</type>
+      <stage>DEVELOPMENT</stage>
+      <defaultFromComponentType>file</defaultFromComponentType>
+      <defaultToComponentType>file</defaultToComponentType>
+      <defaultErrorComponentType>file</defaultErrorComponentType>
+      <flows>
+         <flow>
+            <id>1</id>
+            <name>TestFlow</name>
+            <type>connector</type>
+            <version>2</version>
+            <created>2022-05-13T07:26:39.435Z</created>
+            <lastModified>2022-05-13T08:52:58.949Z</lastModified>
+            <autostart>false</autostart>
+            <assimblyHeaders>true</assimblyHeaders>
+            <parallelProcessing>true</parallelProcessing>
+            <maximumRedeliveries>0</maximumRedeliveries>
+            <redeliveryDelay>3000</redeliveryDelay>
+            <logLevel>OFF</logLevel>
+            <notes/>
+            <components>
+               <component>file</component>
+            </components>
+            <endpoints>
+               <endpoint>
+                  <id>1</id>
+                  <type>from</type>
+                  <uri>file://C:\messages\in</uri>
+               </endpoint>
+               <endpoint>
+                  <id>2</id>
+                  <type>to</type>
+                  <uri>file://C:\messages\out2</uri>
+               </endpoint>
+               <endpoint>
+                  <id>3</id>
+                  <type>error</type>
+                  <uri>file://C:\messages\error</uri>
+               </endpoint>
+            </endpoints>
+         </flow>
+      </flows>
+      <services/>
+      <headers/>
+      <routes/>
+      <routeConfigurations/>
+      <environmentVariables/>
+   </integration>
+</integrations>'
+
+## Step 2: Start flow
+
+curl -X 'GET' \
+  'http://localhost:8088/api/integration/1/flow/start/1' \
+  -H 'accept: application/xml'
+
+## Using Postman
+
+
+## Step 1: Set configuration
+
+* Create a new endpoint.
+* Set the http method to "POST"
+* Set the url to: http://localhost:8080/api/integration/1/setflowconfiguration/1
+* Create two headers:
+
+  accept: application/xml'
+ 'Content-Type: application/xml'
+* Add the XML to the body:
+
+```xml
+<integrations>
+   <version>3.6.0</version>
+   <integration>
+      <id>1</id>
+      <name>default</name>
+      <type>FULL</type>
+      <type>Dev1</type>
+      <stage>DEVELOPMENT</stage>
+      <defaultFromComponentType>file</defaultFromComponentType>
+      <defaultToComponentType>file</defaultToComponentType>
+      <defaultErrorComponentType>file</defaultErrorComponentType>
+      <flows>
+         <flow>
+            <id>1</id>
+            <name>TestFlow</name>
+            <type>connector</type>
+            <version>2</version>
+            <created>2022-05-13T07:26:39.435Z</created>
+            <lastModified>2022-05-13T08:52:58.949Z</lastModified>
+            <autostart>false</autostart>
+            <assimblyHeaders>true</assimblyHeaders>
+            <parallelProcessing>true</parallelProcessing>
+            <maximumRedeliveries>0</maximumRedeliveries>
+            <redeliveryDelay>3000</redeliveryDelay>
+            <logLevel>OFF</logLevel>
+            <notes/>
+            <components>
+               <component>file</component>
+            </components>
+            <endpoints>
+               <endpoint>
+                  <id>1</id>
+                  <type>from</type>
+                  <uri>file://C:\messages\in</uri>
+               </endpoint>
+               <endpoint>
+                  <id>2</id>
+                  <type>to</type>
+                  <uri>file://C:\messages\out2</uri>
+               </endpoint>
+               <endpoint>
+                  <id>3</id>
+                  <type>error</type>
+                  <uri>file://C:\messages\error</uri>
+               </endpoint>
+            </endpoints>
+         </flow>
+      </flows>
+      <services/>
+      <headers/>
+      <routes/>
+      <routeConfigurations/>
+      <environmentVariables/>
+   </integration>
+</integrations>
+```
+* Send
+
+![postman_setconfiguration](https://github.com/assimbly/documentation/blob/master/rest/postman_setconfiguration.jpg)
+
+## Step 2: Start flow
+
+* Create a new endpoint.
+* Set the http method to "GET"
+* Set the url to: http://localhost:8080/api/integration/1/flow/start/1
+* Create two headers:
+
+  accept: application/xml'
+ 'Content-Type: application/xml'
+
+* Send
+
+![postman_startflow](https://github.com/assimbly/documentation/blob/master/rest/postman_startflow.jpg)
+
+
+# Using Clients with older version (before 3.6.0)
 
 ## Step 1: Get Cookie
 
@@ -198,16 +365,4 @@ Besides the response we can check the status with:
 
 /connector/{connectorId}/flow/status/{id}
 
-or just log in the GUI and see if the flow is active.
-
-
-
-
-
-
-
-
-
-
-
- 
+or just log in the GUI and see if the flow is active. 
