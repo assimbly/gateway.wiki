@@ -44,6 +44,7 @@ Not every Camel component has an entry on the Assimbly wiki. You can add a compo
 * [SONICMQ](https://github.com/assimbly/gateway/wiki/component-sonicmq)
 * [SQL](https://github.com/assimbly/gateway/wiki/component-sql)
 * [STREAM](https://github.com/assimbly/gateway/wiki/component-stream)
+* [VERTX-HTTP](https://github.com/assimbly/gateway/wiki/component-vertx-http)
 * [VM](https://github.com/assimbly/gateway/wiki/component-vm)
 * [WASTEBIN](https://github.com/assimbly/gateway/wiki/component-wastebin)
 * [WEBSOCKET](https://github.com/assimbly/gateway/wiki/component-websocket)
