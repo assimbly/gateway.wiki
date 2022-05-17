@@ -2,9 +2,8 @@ Assimbly can be set up for different types of deployment. There are many ways to
 
 ## Java
 
-* Asismbly gateway until version 3.0.0 needs Java 8 (1.8)
-* Assimbly gateway from version 3.1.0 needs Java 11
-
+* Asismbly Gateway needs Java 8 (1.8) until version 3.0.0
+* Assimbly Gateway needs Java 11 from version 3.1.0
 
 # Standalone gateway
 
