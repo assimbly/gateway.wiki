@@ -1,8 +1,10 @@
-## Command Line Parameters
+# Command Line Parameters
 
 Assimbly Gateway can be started with several command line parameters:
 
 `java -jar gataway.jar --parameter1=value1 --parameter2=value2`
+
+## List Command Line Parameters
 
 ### Port
 
