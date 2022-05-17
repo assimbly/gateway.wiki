@@ -11,7 +11,7 @@ Let's try both.
 
 To run a flow outside the web interface we need the flow as an XML file. It's possible to create a new flow as XML with a text editor. It's easier however to export an existing flow.
 
-* On the Flows page export a flow previous created (for example "TestFlow").
+* On the Flows page export a flow that you previously created (for example "TestFlow").
 
 ![ExportFlow](https://github.com/assimbly/documentation/blob/master/tutorial7/ExportFlow.JPG)
 
