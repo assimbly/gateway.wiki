@@ -1,4 +1,4 @@
-The NETTY4 component can be used communication over TCP or UDP. For this a TCP/UDP server it set up.
+The NETTY component can be used communication over TCP or UDP. For this a TCP/UDP server it set up.
 
 ## URI
 
@@ -17,4 +17,4 @@ udp://hostname:port
 
 
 For all options, see
-[Camel documentation](https://github.com/apache/camel/blob/master/camel-core/src/main/docs/direct-component.adoc)
+[Camel documentation](https://github.com/apache/camel/blob/master/camel-core/src/main/docs/netty-component.adoc)
