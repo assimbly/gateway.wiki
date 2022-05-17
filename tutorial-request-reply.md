@@ -61,5 +61,5 @@ It's also possible that another flow uses the reply. For example you can use the
 
 -------------
 
-Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) with an example of a message queueing flow.
+Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) with an example of a message queueing.
 
