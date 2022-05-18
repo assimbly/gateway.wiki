@@ -2,7 +2,7 @@ The **AMQP component** send messages to or receives messages from an AMQP broker
 
 ## URI
 
-Name of queue or topic
+Name of a queue or topic
 
 ## URI Examples
 
@@ -10,7 +10,7 @@ for a queue named 'order' just add
 
 `order`
 
-for a queue named 'order' you must include the topic: prefix
+for a topic named 'order' you must include the topic: prefix
 
 `topic:order`
 
@@ -18,9 +18,9 @@ for a queue named 'order' you must include the topic: prefix
 
 ![TO_ENDPOINT_AMQP](https://github.com/assimbly/documentation/blob/master/components/amqp/TO_ENDPOINT_AMQP.JPG)
 
-## Service
+## Connection
 
-To connect to a remote AMQP Broker you first need to create a service of type "[AMQP connection](https://github.com/assimbly/gateway/wiki/service-amqp)". This service is required.
+To connect to a remote AMQP Broker you first need to create an [AMQP connection](https://github.com/assimbly/gateway/wiki/connection-amqp). This service is required.
 
 ## Common options
 
