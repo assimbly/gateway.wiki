@@ -22,9 +22,9 @@ for a topic named 'order' you must include the topic: prefix
 
 AMQPS makes use of the build-in Certificate store of Assimbly. More info you find [here](https://github.com/assimbly/gateway/wiki/TLS-Certificates)
 
-## Connetion
+## Connection
 
-To connect to a remote AMQP Broker you first need to create an [AMQP connection](https://github.com/assimbly/gateway/wiki/connection-amqp)". This service is required.
+To connect to a remote AMQP Broker you first need to create an [AMQP connection](https://github.com/assimbly/gateway/wiki/connection-amqp). This connection is required.
 
 ## Common options
 
