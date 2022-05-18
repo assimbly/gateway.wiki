@@ -18,9 +18,9 @@ for a queue named 'order' you must include the topic: prefix
 
 ![From_Endpoint_ActiveMQ](https://github.com/assimbly/documentation/blob/master/components/activemq/From_Endpoint_ActiveMQ.JPG)
 
-## Service
+## Connection
 
-In order to make a connection to an ActiveMQ Broker you first need to create a service of type "[ActiveMQ connection](https://github.com/assimbly/gateway/wiki/service-activemq)". This service is required.
+In order to make a connection to the Broker you first need to create an [ActiveMQ connection](https://github.com/assimbly/gateway/wiki/connection-activemq). This connection is required.
 
 ## Common options
 
