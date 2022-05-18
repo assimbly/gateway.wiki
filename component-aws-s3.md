@@ -2,7 +2,7 @@ The **AWS S3 component** passes a storage object to or extracts a storage object
 
 ## URI
 
-**Name of S3 Bucket**
+**Name of a S3 Bucket**
 
 Note: There are besides the bucketname some common options.
 
