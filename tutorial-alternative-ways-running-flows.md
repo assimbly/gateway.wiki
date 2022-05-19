@@ -1,6 +1,6 @@
 # Alternative ways to run a flow
 
-In all the other tuturials we were creating and running flows through the web interface. There are several other ways to run flows for example:
+In all the other tutorials we were creating and running flows through the web interface. There are several other ways to run flows for example:
 
 1. Using the REST API.
 2. Using the Deploy Directory.
