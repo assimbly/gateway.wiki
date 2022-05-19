@@ -58,7 +58,7 @@ Note: The connection was created in an earlier tutorial. Check this tutorial on 
 <route>
     <from uri="direct:outbound"/>
     <log message="Outbound XML"/>
-    <to uri="sjms:TestQ1"/>
+    <to uri="sjms:TestQ2"/>
 </route>
 ``` 
 * Save the route.
