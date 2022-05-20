@@ -1,4 +1,4 @@
-The **wastebin** component deletes messages. It can only be used on a to endpoint. Mostly it is used for test purposes, to purge a queue or when a consumer is temporarily unavailable.
+The **Wastebin** component deletes messages. It can only be used on a to endpoint. Mostly it is used for test purposes, to purge a queue or when a consumer is temporarily unavailable.
 
 Note: On the background the mock component of Camel is used.
 
