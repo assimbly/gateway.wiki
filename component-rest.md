@@ -1,16 +1,20 @@
-The REST component can be used for host or calling REST Webservices
+The **REST component** can be used for host or calling REST API's.
 
-## URI
+## Path
 
 method:path[:uriTemplate]
 
 Mostly the method is "get" or "post" and path some URL
 
-## URI Examples
+### Path Examples
 
 `post:test`
 
 `post:test:{id}`
+
+## Example
+
+![From_Endpoint_REST](https://github.com/assimbly/documentation/blob/master/components/rest/REST_Endpoint.PNG)
 
 ## Common options
 
@@ -19,9 +23,4 @@ Mostly the method is "get" or "post" and path some URL
 * consumes (Specifies the media type such as: text/xml or application/json)
 * produces (Specifies the media type such as: text/xml or application/json)
 
-## Example
-
-![From_Endpoint_REST](https://github.com/assimbly/documentation/blob/master/components/rest/REST_Endpoint.PNG)
-
-For all options, see
-[Camel documentation](https://github.com/apache/camel/blob/master/camel-core/src/main/docs/rest-component.adoc)
+For all options, see [Camel documentation](https://camel.apache.org/components/latest/rest-component.html).
