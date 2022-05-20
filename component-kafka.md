@@ -1,12 +1,12 @@
-The Kafka component sends messages to or receives messages from a Kafka broker.
+The **Kafka component** sends messages to or receives messages from a Kafka broker.
 
-## URI
+## Path
 
 server:port
 
-## URI Examples
+### Path Examples
 
-localhost:9092
+`localhost:9092`
 
 ## Common options
 
@@ -17,5 +17,4 @@ Most common options are
 
 Not to make consuming work the second option is required on a to endpoint.
 
-For all options, see
-[Camel documentation](https://github.com/apache/camel/blob/master/components/camel-kafka/src/main/docs/kafka-component.adoc)
+For all options, see [Camel documentation](https://camel.apache.org/components/latest/kafka-component.html).
