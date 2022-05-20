@@ -1,13 +1,15 @@
-The smtp(s) component transport email with SMTP (Simple Mail Transfer Protocol)
+The **SMTP(s) component** transport email through SMTP (Simple Mail Transfer Protocol).
 
-## URI
+## Path
 
 host[:port]
 
-## URI Examples
+### Path Examples
 
-admin@localhost
+`admin@localhost`
 
 ## Common options
 
 password
+
+For all options, see [Camel documentation](https://camel.apache.org/components/latest/mail-component.html).
