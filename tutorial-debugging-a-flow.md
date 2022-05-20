@@ -22,7 +22,7 @@ We also change the 'to' endpoint to force an error:
 
 ![SetToEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial1/SetToEndpoint.JPG)
 
-After the changes you can save the flow
+After the changes you can save the flow.
 
 ## Step 3: Test the flow
 
@@ -106,7 +106,7 @@ Caused by: java.nio.file.NoSuchFileException: C:\messages\in\sample.txt -> C:\me
 	... 15 common frames omitted
 ```
 
-Note: The last lines of the log file can also be seen from _Administration --> Log viewer_
+_Tip: The last lines of the log file can also be seen from _Administration --> Log viewer__
 
 ## Step 4: Forcing error on startup
 
