@@ -1,15 +1,14 @@
 In this tutorial you learn how to create a route flow.
 
-## Step 1: Create a route
+## Step 1: Create a routes flow
 
-* On the flows page click on "Actions" button and then "Create Routes"
-* Give the flow the name: "SimpleRoute"
-* On the Routes tab create "New route" (Blue button). This will open an XML Editor 
+* On the flows page click on "Actions" button and then "Create Routes".
+* Give the flow the name: "SimpleRoute".
 
+## Step 2: Configure a route
 
-## Step 2: Configure the route
-
-* Name the route "MoveFiles"
+* On the Routes tab create "New route" (Blue button). This will open an XML Editor.
+* Name the route "MoveFiles".
 * Add the following XML in the XML Editor:
 
 ```xml
@@ -44,7 +43,7 @@ In this tutorial you learn how to create a route flow.
 </names>
 ``` 
 
-Result is the file is moving from the in to the out directory
+Result is the file is moving from the in to the out directory.
 
 -------------
 
