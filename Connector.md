@@ -1,16 +1,18 @@
 # Connector
 
+A connector connects two different endpoints. For example a SFTP endpoint with a REST endpoint. As these two use different protocols the connector acts as a protocol bridge.
+
 ## Creating a connector
 
 The default way to create a new flow is to use the gui. 
 
-* On the main page (flows) click the Actions button and choose "Create connector"
+* On the Flows page click the Actions button and choose "Create connector".
 * Give the flow a name.
-* There are various generic settings, that are explained in the 'i' (info)
-* **From endpoint**: For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoints, for example to create a connection. Headers are always available. (maximum is 3)
+* **From endpoint**: For the source you need to choose component and URI. Use the question mark to get help and suggestions. The service is only available for some endpoints, for example to create a connection. Headers are always available. Maximum number of from endpoint is 3.
 * **To endpoint**: Configuration works the same as for the from endpoint.
 * **Response endpoint**: Configuration works the same as for the from endpoint. Resonse Endpoint is attached to a specific To endpoint.
 * **Error endpoint**: This works the same as for the from and to endpoint. The error endpoint is the destination if something goes wrong.
+
 * Save the flow.
 
 ## Endpoints
@@ -26,21 +28,21 @@ An endpoint is a source or destination of a flow. An Assimbly endpoint consists 
 
 With a URI (Uniform Resource Identifier) an endpoint can be configured. The URI is set up the same way as in Camel:
 
-scheme://context?options
+scheme://path?options
 
 * scheme: To identify the component
-* context: To set the source or destination
+* path: To set the source or destination
 * options: Options for the component
 
 For example in Camel you can have to following URI:
 
 file:/pathToDirectory?directoryMustExist=true
 
-In Assimbly you select the scheme "file" then set the context "/pathToDirectory". Below the context you choose options if needed.
+In Assimbly you select the scheme "file" then set the path "/pathToDirectory". Below the path you choose options if needed.
 
 ![FromEndpoint](https://github.com/assimbly/documentation/blob/master/File_From_Endpoint.JPG)
 
-Mostly the context is fixed, but you can also set it dynamically with a header ${header.MyHeader}.
+Mostly the path is fixed, but you can also set it dynamically with a header ${header.MyHeader}.
 
 ### Components
     
@@ -54,11 +56,11 @@ a scripting language (jsonpath, xpath, groovy and simple).
 [More info on Headers](https://github.com/assimbly/gateway/wiki/Headers)
 
 
-## Services
+## Connections
 
-Services can be used by endpoints for example to set up connection to a remote database or broker. For these endoints the service is required, otherwise the service field is diabled
+Connections can be used by specific componet for example to set up connection to a remote database or broker. For these endoints the connection is required, otherwise this field is disabled.
 
-[More info on Services](https://github.com/assimbly/gateway/wiki/Services)
+[More info on Connections](https://github.com/assimbly/gateway/wiki/Connections)
 
 ## Running a flow
 
