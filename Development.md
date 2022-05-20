@@ -2,35 +2,40 @@ This page describes how to set up and build Assimbly for developers.
 
 ## The project
 
+The Assimbly tries to make Integration solutions. The project activity can be tracked here:
+
+* [https://gitmemory.com/assimbly](https://gitmemory.com/assimbly)
+
 Assimbly uses two Github repositories: 
 
 * https://github.com/assimbly/modules/ 
 * https://github.com/assimbly/gateway 
 
-The **Modules** contains all integration logic (Apache Camel and Apache ActiveMQ) and the **Gateway** contains the web application to manage and configure Assimbly integrations from the browser. 
+The **Modules** contains all integration logic. The main technologies of the modules are:
+
+* Broker: Apache ActiveMQ
+* Itegration Framewokr: Apache Camel
+
+The **Gateway** contains the web application to manage and configure Assimbly integrations from the browser. 
 
 The main technologies of the Gateway are:
 
 * Backend: Spring Boot
 * Frontend: Angular
 
-You can use any editor or IDE. We use Intellij, but you can of course choose other IDE's like Eclipse or Visual Studio Code. 
-
-The project activity can be tracked here:
-
-* [https://gitmemory.com/assimbly](https://gitmemory.com/assimbly)
+You can use any editor or IDE like Intellij, Eclipse or Visual Studio Code. 
 
 ## Prerequisites
 
 Before you can build the project, you must install and configure the following prerequisites on your machine:
 
-1) [JDK 11](https://adoptopenjdk.net)
+1) [JDK 11](https://adoptium.net/)
 2) [GIT](https://git-scm.com/downloads)
 3) [Maven](https://maven.apache.org/download.cgi)
 4) [NodeJS](https://nodejs.org/en/download/)
 5) [Jhipster](https://www.jhipster.tech/installation/) (optional)
 
-If you are on Windows you can also [download and run](https://github.com/assimbly/documentation/releases/download/1.0.0/setup_assimbly_dev_environment.ps1) a PowerShell script (Powershell v5 or higher is needed). This script will download and install all prerequisites.
+If you are on Windows you can also [download a Powershell script](https://github.com/assimbly/documentation/releases/download/1.0.0/setup_assimbly_dev_environment.ps1) (Powershell v5 or higher is needed). This script will download and install all prerequisites.
 
 # Building the project
 
