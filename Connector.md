@@ -1,4 +1,6 @@
-# Connector
+# Connectors
+
+## What is a connector?
 
 A connector connects two different endpoints. For example a SFTP endpoint with a REST endpoint. As these two use different protocols the connector acts as a protocol bridge.
 
@@ -48,19 +50,26 @@ Mostly the path is fixed, but you can also set it dynamically with a header ${he
     
 When you need more information about the components and its options you can click on the Camel button. This links to the latest [Camel Component Reference](https://camel.apache.org/components/latest/). The Assimbly buttons links to the [components](https://github.com/assimbly/gateway/wiki/components) information on this wiki. The Assimbly wiki enhances the Camel documentation with explanation, examples and screenshots.
 
-## Headers
+## Header
 
 Message headers are properties messages. Each property consist of key/value. Values can be set as a constant or with 
 a scripting language (jsonpath, xpath, groovy and simple). 
 
-[More info on Headers](https://github.com/assimbly/gateway/wiki/Headers)
+[More info on Headers](https://github.com/assimbly/gateway/wiki/Headers).
 
 
-## Connections
+## Route
+
+A route controls the integration flow. In a connector you transform or filter messages. When a lot of steps (integration logic) is needed it's better to make a specific route flow for it.
+
+[More info on Routes](https://github.com/assimbly/gateway/wiki/Route).
+
+
+## Connection
 
 Connections can be used by specific componet for example to set up connection to a remote database or broker. For these endoints the connection is required, otherwise this field is disabled.
 
-[More info on Connections](https://github.com/assimbly/gateway/wiki/Connections)
+[More info on Connections](https://github.com/assimbly/gateway/wiki/Connections).
 
 ## Running a flow
 
@@ -87,7 +96,6 @@ Under settings --> gateway there is an import button where a XML configuration c
 **2) Clone**
 
 When clicking on the name of flow in the main page you get a view of the flow configuration. When clicking on the "Clone" button the wizard opens with this configuration. There you can change every part of the configuration (for example giving the flow a new name) and save the configuration. 
-
 
 
 # Alternative ways to run a flow
