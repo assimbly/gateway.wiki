@@ -1,4 +1,4 @@
-The **Slack component** enables to send messages to Slack channels or users.
+The **Slack component** enables a flow to send messages to Slack channels or users.
 
 ## Path
 
