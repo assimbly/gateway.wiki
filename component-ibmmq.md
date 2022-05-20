@@ -1,22 +1,20 @@
 The **IBMMQ component** sends messages to or receives messages from a IBMMQ broker (formerly WebsphereMQ). It is an extension on the SJMS component, so it inherits all options.
 
-## URI
+## Path
 
 Name of queue or topic
 
-## URI Examples
+### Path Examples
 
-for a queue named 'order' just add
+For a queue named 'order' just add:
 
 `order`
 
-for a topic named 'order' you must include the topic: prefix
+For a topic named 'order' you must include the topic: prefix
 
 `topic:order`
 
 ![To-Endpoint-IBMMQ](https://github.com/assimbly/documentation/blob/master/IBMMQ_Endpoint.JPG)
-
-
 
 ## Services
 
@@ -30,5 +28,4 @@ exchangePattern=InOut
 
 You may need to add this to both From and To endpoint when working with multiple queues.
 
-For all options, see
-[Camel documentation](https://github.com/apache/camel/blob/master/components/camel-jms/src/main/docs/jms-component.adoc)
+For all options, see [Camel documentation](https://camel.apache.org/components/latest/jms-component.html).
