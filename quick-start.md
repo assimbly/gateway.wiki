@@ -82,6 +82,8 @@ In the "in" create a file `test.txt`
 
 ![File Component](https://github.com/assimbly/documentation/blob/master/File_Endpoint.JPG)
 
+_Tip: Use the Enter key after filling a path value. Alternative use the context editor (blue pencil button) to change context values._
+
 4. As last step 'Save' the flow. This brings you back to the main page. The new flow should be listed. 
 
 ## Run and Test
