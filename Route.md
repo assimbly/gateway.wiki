@@ -53,7 +53,7 @@ There are various other ways to create a flow
 
 Use a text editor to a text editor (like Notepad++ or Visual Studio Code) and create an XML file. The XML file can be either in [Assimbly format](https://github.com/assimbly/modules/wiki/XML-Configuration-Example) or in [Camel XML format](https://camel.apache.org/manual/spring-xml-extensions.html).
 
-Under adminstration --> deployment there is an import button where a XML configuration can be imported.
+On the deployment page (administration --> deployment) there is an import button where a XML configuration can be imported.
 
 **2) Clone**
 
