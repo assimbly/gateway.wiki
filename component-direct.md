@@ -11,4 +11,4 @@ Name of a unique endpoint
 ## Common options
 
 
-For all options, see [Camel documentation](https://camel.apache.org/components/latest/direct-component.html)
+For all options, see [Camel documentation](https://camel.apache.org/components/latest/direct-component.html).
