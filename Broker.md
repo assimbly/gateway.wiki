@@ -1,6 +1,8 @@
 # What is a broker gateway?
 
-A broker means that distributed systems can send or receive messages to queues or topics. A queue is sequence of messages. Those messages can be received by only one consumer. In a topic every consumer (subscriber) receives a copy of the message. The broker manages those queues and topics. 
+A message broker is software that enables applications, systems, and services to communicate with each other and exchange information. These applications, systems or services send or receive messages to queues or topics. 
+
+A queue is sequence of messages. Those messages can be received by only one consumer. In a topic every consumer (subscriber) receives a copy of the message. The broker manages those queues and topics. 
 
 ![Queue](https://github.com/assimbly/documentation/blob/master/Queue.png)
 
