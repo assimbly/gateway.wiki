@@ -2,11 +2,11 @@ The **Wastebin** component deletes messages. It can only be used on a to endpoin
 
 Note: On the background the mock component of Camel is used.
 
-## URI
+## Path
 
 none (just select 'wastebin')
 
-## URI Examples
+### Path Examples
 
 n/a
 
