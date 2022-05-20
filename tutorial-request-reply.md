@@ -27,7 +27,7 @@ Now create a new header:
 
 ![CreateReplyHeader](https://github.com/assimbly/documentation/blob/master/tutorial2/CreateReplyHeader.JPG)
 
-* Click on "Add Response Endpoint" button.  
+* On the To endpoint, click on "Add Response Endpoint" button.  
 * Add "C:/messages/reply" as path to Response Endpoint.
 
 After the changes you can save the flow
@@ -61,5 +61,5 @@ It's also possible that another flow uses the reply. For example you can use the
 
 -------------
 
-Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) with an example of a message queueing.
+Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) with an example of message queueing.
 
