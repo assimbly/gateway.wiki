@@ -4,7 +4,7 @@ The **AmazonMQ component** send messages to or receives messages from an AmazonM
 
 Name of queue or topic
 
-## Path Examples
+### Path Examples
 
 For a queue named 'order' just add
 
@@ -20,5 +20,4 @@ To connect to the broker yo need to create an [AmazonMQ connection](https://gith
 
 ## Common options
 
-For all options, see
-[Camel documentation](https://camel.apache.org/components/latest/jms-component.html)
+For all options, see [Camel documentation](https://camel.apache.org/components/latest/jms-component.html).
