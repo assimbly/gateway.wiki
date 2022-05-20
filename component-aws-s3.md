@@ -1,12 +1,12 @@
 The **AWS S3 component** passes a storage object to or extracts a storage object from a **S3 Bucket** in AWS cloud.
 
-## URI
+## Path
 
 **Name of a S3 Bucket**
 
 Note: There are besides the bucketname some common options.
 
-## URI Example
+## Path Example
 
 For an S3 bucket named 'csvshare', just enter 'csvshare'. However to give a bucket an unique name its often prefixed by the customer organisation and environment e.g., `nl-company-prod-csvshare`.
 
@@ -38,5 +38,4 @@ Typically, you will need this S3 endpoint config for a S3 to File integration fl
 S3 Endpoint file header details for To File component downstream:
 ![From endpoint sample header config](https://github.com/assimbly/documentation/blob/master/s3ToFile.header.1.13dec2019.DHardjo.PNG)
 
-For all elaborate Camel options, see
-[Camel documentation](https://camel.apache.org/components/latest/aws-s3-component.html)
+For all elaborate Camel options, see [Camel documentation](https://camel.apache.org/components/latest/aws-s3-component.html)
