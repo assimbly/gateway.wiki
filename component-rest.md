@@ -1,4 +1,4 @@
-The **REST component** can be used for host or calling REST API's.
+The **REST component** can be used for host or client for REST API's.
 
 ## Path
 
