@@ -14,7 +14,7 @@ or
 
 `username@host/directoryName`
 
-## URI Examples
+## Path Examples
 
 `server/order`
 
@@ -46,5 +46,4 @@ scheduler.cron=0/2+*+*+*+*+?
 
 This wil read a file every two seconds. For more on cron expression, see [https://www.freeformatter.com/cron-expression-generator-quartz.html](https://www.freeformatter.com/cron-expression-generator-quartz.html)
 
-For all options, see
-[Camel documentation](https://camel.apache.org/components/latest/ftp-component.html)
+For all options, see [Camel documentation](https://camel.apache.org/components/latest/ftp-component.html).
