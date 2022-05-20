@@ -4,15 +4,15 @@ The **FTPS component** send messages to or receives messages from an FTPS Server
 
 The endpoint path can have several formats:
 
-host/directoryName
+`host/directoryName`
 
 or 
 
-host:port/directoryName
+`host:port/directoryName`
 
 or 
 
-username@host/directoryName
+`username@host/directoryName`
 
 ## Path Examples
 
@@ -23,7 +23,7 @@ username@host/directoryName
 For local testing you can install freeFTPd as a local FTP/SFTP server:
 
 [freeFTPd Download](http://www.freesshd.com/?ctt=download)
-[Installing and configuring freeTPS](https://support.vyopta.com/hc/en-us/articles/360035160993-Vyopta-Monitoring-Installing-and-Configuring-freeFTPd)
+[Installing and configuring freeFTPd](https://support.vyopta.com/hc/en-us/articles/360035160993-Vyopta-Monitoring-Installing-and-Configuring-freeFTPd)
 
 Alternatively has FileZilla Server also support for FTPS.
 
@@ -54,7 +54,5 @@ This wil read a file every two seconds. For more on cron expression, see [https:
 
 Check [Filezilla](https://filezilla-project.org/) for a FTP server with FTPS support.
 
-for all options:
-
-[Camel documentation](https://camel.apache.org/components/latest/ftps-component.html)
+For all options: [Camel documentation](https://camel.apache.org/components/latest/ftps-component.html).
 
