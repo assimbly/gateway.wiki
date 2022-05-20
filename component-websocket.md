@@ -1,12 +1,12 @@
-WebSocket is a computer communications protocol, providing full-duplex communication channels over a single TCP connection. The WebSocket protocol was standardized by the IETF as RFC 6455 in 2011, and the WebSocket API in Web IDL is being standardized by the W3C. 
+The **WebSocket component** allows communicating with clients using websocket. WebSocket is a computer communications protocol, providing full-duplex communication channels over a single TCP connection. 
 
-## URI
+## Path
 
 http(s)://hostname
 
 The hostname. The default value is 0.0.0.0. Setting this option on the component will use the component configured value as default.
 
-## URI Examples
+### Path Examples
 
 http(s)://example
     
@@ -18,6 +18,4 @@ The port number. The default value is 9292. Setting this option on the component
 resourceUri:
 Name of the websocket channel to use.
 
-
-For all options, see
-[Camel documentation](https://github.com/apache/camel/tree/master/components/camel-websocket/src/main/docs/websocket-component.adoc)
+For all options, see [Camel documentation](https://camel.apache.org/components/latest/websocket-component.html).
