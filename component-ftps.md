@@ -1,6 +1,8 @@
 The FTPS component send messages to or receives messages from an FTPS Server.
 
-## URI
+## Path
+
+The endpoint path can have several formats:
 
 host/directoryName
 
@@ -12,11 +14,9 @@ or
 
 username@host/directoryName
 
-## URI Examples
+## Path Examples
 
 `server/order`
-
-
 
 # Testing
 
@@ -25,7 +25,7 @@ For local testing you can install freeFTPd as a local FTP/SFTP server:
 [freeFTPd Download](http://www.freesshd.com/?ctt=download)
 [Installing and configuring freeTPS](https://support.vyopta.com/hc/en-us/articles/360035160993-Vyopta-Monitoring-Installing-and-Configuring-freeFTPd)
 
-Alternatively has FileZilla Server also support for FTPS
+Alternatively has FileZilla Server also support for FTPS.
 
 ## Common options
 
@@ -56,5 +56,5 @@ Check [Filezilla](https://filezilla-project.org/) for a FTP server with FTPS sup
 
 for all options:
 
-[Camel documentation](https://github.com/apache/camel/blob/master/components/camel-ftp/src/main/docs/ftps-component.adoc)
+[Camel documentation](https://camel.apache.org/components/latest/ftps-component.html)
 
