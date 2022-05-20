@@ -1,4 +1,4 @@
-The FTPS component send messages to or receives messages from an FTPS Server.
+The **FTPS component** send messages to or receives messages from an FTPS Server.
 
 ## Path
 
