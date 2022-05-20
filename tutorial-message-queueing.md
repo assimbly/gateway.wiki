@@ -35,7 +35,7 @@ ActiveMQ  has two variants, namely _Classic_ and _Artemis_. When Artemis reaches
 * Save the broker.
 * Start the broker. Like a flow the broker is started when it turns green.
 
-_Note: Click on the ActiveMQ or Assimbly logo to go to the online documentation._
+_Tip: Click on the ActiveMQ or Assimbly logo to go to the online documentation._
 
 ## Step 2: Clone flow
 
@@ -77,7 +77,7 @@ After the changes you can save the flow
 ## Step 4: Test the broker and flow
 
 * Start the flow "Queues".
-* Go to Broker --> Queues
+* Go to Broker --> Queues.
 * Choose the action "Send" on queue "TestQ1".
 * Paste the following XML into the body:
 
