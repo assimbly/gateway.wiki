@@ -1,10 +1,10 @@
 The **AmazonMQ component** send messages to or receives messages from an AmazonMQ broker. The component is based on the ActiveMQ component so it inherits all options.
 
-## URI
+## Path
 
 Name of queue or topic
 
-## URI Examples
+## Path Examples
 
 For a queue named 'order' just add
 
