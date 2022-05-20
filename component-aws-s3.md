@@ -6,7 +6,7 @@ The **AWS S3 component** passes a storage object to or extracts a storage object
 
 Note: There are besides the bucketname some common options.
 
-## Path Example
+### Path Examples
 
 For an S3 bucket named 'csvshare', just enter 'csvshare'. However to give a bucket an unique name its often prefixed by the customer organisation and environment e.g., `nl-company-prod-csvshare`.
 
