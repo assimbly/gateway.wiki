@@ -1,26 +1,26 @@
 The **SQL component** lets you query a database.
 
-## URI
+## Path
 
-**query**
+`query`
 
 Note: The query is just a normal SQL query like a select, insert or call. However you don't need the `;` to close the statement. Recommended is to first test the query with a SQL Client like [DBeaver](https://dbeaver.io/) and then copy the SQL to Assimbly.
 
-## URI Examples
+### Path Examples
 
-### Select Example 
+#### Select Example 
 
 For a table named 'order' just add the following SQL
 
 `SELECT orderid,amount FROM order`
 
-### Insert Example
+#### Insert Example
 
 Insert the value orderid=1 and amount=1000
 
 `INSERT INTO order(orderid,amount) VALUES (1,1000)`
 
-### Call Example
+#### Call Example
 
 For calling a stored procedure with parameter=20
 
@@ -38,9 +38,9 @@ You can also put the whole body into a header. Then calling the stored procedure
 
 `CALL PROCEDURENAME(:#body)`
 
-## Service
+## Connection
 
-In order to make a connection to the database you first need to create a service of type "[JDBC connection](https://github.com/assimbly/gateway/wiki/service-jdbc)". This service is required.".
+In order to make a connection to the database you first need to create a [JDBC connection](https://github.com/assimbly/gateway/wiki/connection-jdbc). This connection is required.
 
 ## Screenshots
 
@@ -50,4 +50,4 @@ In order to make a connection to the database you first need to create a service
 
 The option delay `delay` is often set on the FROM endpoint. This sets the polling interval the query is executed.
 
-For all options, see [Camel documentation](https://github.com/apache/camel/blob/master/components/camel-sql/src/main/docs/sql-component.adoc)
+For all options, see [Camel documentation](https://camel.apache.org/components/latest/sql-component.html).
