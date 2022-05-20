@@ -1,16 +1,16 @@
 The **AMQPS component** send messages to or receives messages from an AMQP broker over a SSL/TLS connection.
 
-## URI
+## Path
 
 Name of queue or topic
 
-## URI Examples
+## Path Examples
 
-for a queue named 'order' just add
+For a queue named 'order' just add:
 
 `order`
 
-for a topic named 'order' you must include the topic: prefix
+For a topic named 'order' you must include the 'topic:' prefix"
 
 `topic:order`
 
@@ -30,5 +30,4 @@ To connect to a remote AMQP Broker you first need to create an [AMQP connection]
 
 clientId 
 
-For all options, see
-[Camel documentation](https://camel.apache.org/components/latest/amqp-component.html)
+For all options, see [Camel documentation](https://camel.apache.org/components/latest/amqp-component.html).
