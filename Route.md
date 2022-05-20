@@ -14,7 +14,7 @@ Each route contains multiple steps that look something like this:
 </route>
 ```
 
-The route above is defined with the help of Camel DSL. In each step of the route there is an action to process data. Such actions can be picking up of a file, filter, log the message and so on. See [Camel Documentation](https://camel.apache.org/docs/) or [Camel in Action](https://camel.apache.org/community/books/) for all possibilities.
+The route above is defined with the help of Camel XML DSL. In each step of the route there is an action to process data. Such actions can be picking up of a file, filter, log the message and so on. See [Camel Documentation](https://camel.apache.org/docs/) or [Camel in Action](https://camel.apache.org/community/books/) for all possibilities.
 
 Typically the routes together form a service you can find on an Enterprise Service Bus.
 
@@ -27,11 +27,11 @@ There are multiple ways to create new routes:
 
 The default way to create a new flow is to use the gui. 
 
-* On the flows page click the Action button and choose "Create Routes"
+* On the flows page click the Action button and choose "Create Routes".
 * Give the flow a name.
-* Select a predefined route or click on the plus button to add a new route.
+* Select an existing route or click on the plus button to add a new route.
 
-When the route is add or modified an XML editor is opened. There you can edit the route as XML.
+When the route is added or modified an XML editor is opened. There you can edit the route as XML.
 
 ## Running a flow
 
@@ -51,9 +51,9 @@ There are various other ways to create a flow
 
 **1) Editor**
 
-Use a text editor to a text editor (like Notepad++ or Visual Studio Code) and create an XML file. The XML file can be either in [Assimbly format](https://github.com/assimbly/modules/wiki/XML-Configuration-Example) or in [Camel XML format](https://camel.apache.org/manual/spring-xml-extensions.html)
+Use a text editor to a text editor (like Notepad++ or Visual Studio Code) and create an XML file. The XML file can be either in [Assimbly format](https://github.com/assimbly/modules/wiki/XML-Configuration-Example) or in [Camel XML format](https://camel.apache.org/manual/spring-xml-extensions.html).
 
-Under settings --> gateway there is an import button where a XML configuration can be imported.
+Under adminstration --> deployment there is an import button where a XML configuration can be imported.
 
 **2) Clone**
 
