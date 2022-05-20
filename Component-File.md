@@ -1,10 +1,10 @@
 The **File component** picks up files from a directory or saves files to a directory. This helps to provide an assynchronous mechanism between two parties.
 
-## URI
+## Path
 
 Name of the directory
 
-## URI Examples
+### Path Examples
 
 `/Users/user/test` or `C:\someDir\test`
     
@@ -17,4 +17,4 @@ scheduler.cron=0/2+*+*+*+*+?
 
 This wil read a file every two seconds. For more on cron expression, see [https://www.freeformatter.com/cron-expression-generator-quartz.html](https://www.freeformatter.com/cron-expression-generator-quartz.html)
 
-For all options, see [Camel documentation](https://camel.apache.org/components/latest/file-component.html)
+For all options, see [Camel documentation](https://camel.apache.org/components/latest/file-component.html).
