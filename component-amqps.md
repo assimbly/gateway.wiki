@@ -4,7 +4,7 @@ The **AMQPS component** send messages to or receives messages from an AMQP broke
 
 Name of queue or topic
 
-## Path Examples
+### Path Examples
 
 For a queue named 'order' just add:
 
