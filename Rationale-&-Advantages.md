@@ -25,9 +25,9 @@ So one custom module and a fileshare needed to be created, so what the problem?
 
 In our example we have two systems and one type of message. What when there is another system that manage data like articles and prices. This data should also go to the webshop. But there is also a warehouse management system that needs this data. And the webshop orders should go to warehouse management system and update customer data should go back to the CRM system. All of these data should be sent to an analytics platform. 
 
-With every messagetype, every system, more possibilities arise. In the first example we have only one flow, but in second example we already have 11 flows.
+With every messagetype, every system, more possibilities arise. In the first example we have only one flow, but in second example we already have 11 possible flows.
 
-More systems, more message types mean more possible flows. It's impossible (and just too much work) to create custom modules every time. Besides using file shares aren't safe and don't scale.
+More systems, more message types mean more data interfaces. It's impossible (and just too much work) to create custom modules every time. Besides using file shares aren't safe and don't scale.
 
 ## Middleware platform
 
@@ -44,6 +44,9 @@ and
 In practice  a lot of applications have no or only one way to connect to the outside world. This can be SFTP, a database table, a webservice, a broker and so on. With numerous applications, there are also numerous ways to connect to the middleware platform. 
 
 It's almost impossible to support all kind of protocols and technologies (that may not even exist). There are fortunately several projects which focus on connecting these technologies. In the Java world, most common are [Spring Integration](https://spring.io/projects/spring-integration) and [Apache Camel](http://http://camel.apache.org/). They solve data integration problems on a data and on an infrastructural level. 
+
+Assimbly uses the Camel Framework to create flexible and reliable integrations.
+
 
 # Assimbly gateway
 
