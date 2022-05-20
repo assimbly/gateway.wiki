@@ -20,7 +20,7 @@ There are a lot of protocols and technologies in the world. These not always fit
 
 # Where can I find Assimbly Gateway?
 
-Get the latest [release](https://github.com/assimbly/gateway/releases)
+Get the latest [release](https://github.com/assimbly/gateway/releases).
 
 Follow the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start) to get started.
 
