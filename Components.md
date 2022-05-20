@@ -40,7 +40,7 @@ Not every Camel component has an entry on the Assimbly wiki. You can add a compo
 * [SFTP](https://github.com/assimbly/gateway/wiki/component-sftp)
 * [SJMS](https://github.com/assimbly/gateway/wiki/component-sjms)
 * [SMTP](https://github.com/assimbly/gateway/wiki/component-smtp)
-* [SMTPS](https://github.com/assimbly/gateway/wiki/component-smtps)
+* [SMTPS](https://github.com/assimbly/gateway/wiki/component-smtp)
 * [SONICMQ](https://github.com/assimbly/gateway/wiki/component-sonicmq)
 * [SQL](https://github.com/assimbly/gateway/wiki/component-sql)
 * [STREAM](https://github.com/assimbly/gateway/wiki/component-stream)
