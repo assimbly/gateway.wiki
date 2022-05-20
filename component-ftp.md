@@ -1,16 +1,18 @@
-The FTP component send messages to or receives messages from an FTP Server.
+The **FTP component** send messages to or receives messages from an FTP Server.
 
-## URI
+## Path
 
-host/directoryName
+The endpoint path can have several formats:
 
-or 
-
-host:port/directoryName
+`host/directoryName`
 
 or 
 
-username@host/directoryName
+`host:port/directoryName`
+
+or 
+
+`username@host/directoryName`
 
 ## URI Examples
 
@@ -45,4 +47,4 @@ scheduler.cron=0/2+*+*+*+*+?
 This wil read a file every two seconds. For more on cron expression, see [https://www.freeformatter.com/cron-expression-generator-quartz.html](https://www.freeformatter.com/cron-expression-generator-quartz.html)
 
 For all options, see
-[Camel documentation](https://github.com/apache/camel/blob/master/components/camel-http4/src/main/docs/ftp-component.adoc)
+[Camel documentation](https://camel.apache.org/components/latest/ftp-component.html)
