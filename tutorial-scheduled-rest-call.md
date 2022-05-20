@@ -9,24 +9,22 @@ In this tutorial you learn how to create a request/reply flow calling a REST API
 ## Step 2: Configure the flow
 
 * Give the flow the name 'REST'.
-* Change the URI scheme of the _From endpoint_ to Scheduler and the Path context to "foo"
-* Set the URI option "Delay" to "60000"
+* Change the URI scheme of the _From endpoint_ to Scheduler and the Path context to "foo".
+* Set the URI option "Delay" to "60000".
 
 This means the connector will run every 60 seconds. Triggering the _To endpoint_.
 
 ![SetSchedulerEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial4/SetSchedulerEndpoint.JPG)
 
-* Set the URI scheme of the _To endpoint_ to REST and the Path context to "get:api/v1/employees"
-
-      Tip: Use the Enter key after filling a context value. Alternative use the context editor (blue pencil button) to change context values.
-* Set the URI option "Host" to "http://dummy.restapiexample.com"
+* Set the URI scheme of the _To endpoint_ to REST and the Path context to _get:api/v1/employees_.
+* Set the URI option "Host" to _http://dummy.restapiexample.com_.
 
 ![SetRestEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial4/SetRESTEndpoint.JPG)
 
 As a last step we add a Response endpoint:
 
-* Click in the To endpoint "Add Reponse Endpoint"
-* Set the URI scheme of the _Response endpoint_ to FILE and the Path context to "C:\test1"
+* Click in the To endpoint "Add Reponse Endpoint".
+* Set the component of the _Response endpoint_ to _file_ and the path to "C:/messages/reply".
 
 ![SetFileEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial4/SetFileEndpoint.JPG)
 
@@ -35,7 +33,7 @@ After the changes you can save the flow.
 ## Step 3: Test the flow
 
 * Start the flow 'REST'
-* Check the folder "C:\test1" (after 60 seconds a file with content should appear on disk)
+* Check the folder "C:/messages/reply" (after 60 seconds a file with content should appear on disk)
 
       Tip: Check the log file to see what's happing on the background. Administration --> Log viewer. 
 
