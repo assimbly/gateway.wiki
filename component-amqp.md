@@ -1,16 +1,16 @@
 The **AMQP component** send messages to or receives messages from an AMQP broker.
 
-## URI
+## Path
 
 Name of a queue or topic
 
-## URI Examples
+## PAthExamples
 
-for a queue named 'order' just add
+For a queue named 'order' just add:
 
 `order`
 
-for a topic named 'order' you must include the topic: prefix
+For a topic named 'order' you must include the topic: prefix:
 
 `topic:order`
 
