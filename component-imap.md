@@ -1,13 +1,15 @@
-The imap(s) component synchronizes email with IMAP (Internet Message Access Protocol).
+The **IMAP(s) component** synchronizes email with IMAP (Internet Message Access Protocol).
 
-## URI
+## Path
 
 host[:port]
 
-## URI Examples
+### Path Examples
 
 admin@mymailserver.com
 
 ## Common options
 
 password
+
+For all options, see [Camel documentation](https://camel.apache.org/components/latest/mail-component.html).
