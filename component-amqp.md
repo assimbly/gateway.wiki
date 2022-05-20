@@ -4,7 +4,7 @@ The **AMQP component** send messages to or receives messages from an AMQP broker
 
 Name of a queue or topic
 
-## PAthExamples
+### Path Examples
 
 For a queue named 'order' just add:
 
@@ -26,5 +26,4 @@ To connect to a remote AMQP Broker you first need to create an [AMQP connection]
 
 clientId 
 
-For all options, see
-[Camel documentation](https://camel.apache.org/components/latest/amqp-component.html)
+For all options, see [Camel documentation](https://camel.apache.org/components/latest/amqp-component.html).
