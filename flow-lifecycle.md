@@ -67,7 +67,7 @@ You can also run a flow through the API in two steps:
 
 ## 3. Directory
 
-The XML flow can be installed through the deploy directory. This directory is located at:
+The XML flow can be installed through the [deploy directory](https://github.com/assimbly/gateway/wiki/deploy_directory). This directory is located at:
 
 `{user.home}/.assimbly/deploy`
 
