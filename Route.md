@@ -45,9 +45,18 @@ A flow have 5 basic actions:
 
 From the main page the actions which are available have active buttons. When you start a flow you can see the status of flow change from inactive to active. In case of an error the status button gets red. You can hover the status button to get more info. 
 
+## Run to the deploy directory
+
+Routes can also run be saving the route in the [deploy directory](https://github.com/assimbly/gateway/wiki/deploy_directory).
+
+# Alternative ways to run a flow
+
+There are various other ways of [running flows](https://github.com/assimbly/gateway/wiki/flow-lifecycle) like using the API or the deploy directory.
+
+
 # Alternative ways to create a flow
 
-There are various other ways to create a flow
+Outside the user interface there are various other ways to create a route flow:
 
 **1) Editor**
 
@@ -60,8 +69,5 @@ On the deployment page (administration --> deployment) there is an import button
 When clicking on the name of flow in the main page you get a view of the flow configuration. When clicking on the "Clone" button the wizard opens with this configuration. There you can change every part of the configuration (for example giving the flow a new name) and save the configuration. 
 
 
-# Alternative ways to run a flow
-
-There are various other ways of [running flows](https://github.com/assimbly/gateway/wiki/flow-lifecycle) like using the API or the deploy directory.
 
 
