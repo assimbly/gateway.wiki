@@ -49,12 +49,12 @@ From the main page the actions which are available have active buttons. When you
 
 Routes can also run be saving the route in the [deploy directory](https://github.com/assimbly/gateway/wiki/deploy_directory).
 
-# Alternative ways to run a flow
+## Alternative ways to run a flow
 
 There are various other ways of [running flows](https://github.com/assimbly/gateway/wiki/flow-lifecycle) like using the API or the deploy directory.
 
 
-# Alternative ways to create a flow
+## Alternative ways to create a flow
 
 Outside the user interface there are various other ways to create a route flow:
 
