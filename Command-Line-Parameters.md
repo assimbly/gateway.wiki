@@ -42,13 +42,6 @@ Assimbly Gateway can be started with several command line parameters:
 * **Example:**   --clean=true
 * **Explanation:** Deletes the base-directory of .assimbly (removes all logs, alerts and data)
 
-### Clean Database
-
-* **Parameter:** cleandb
-* **Example:**   --cleandb=true
-* **Explanation:** Deletes the database .assimbly (removes all data)
-
-
 ### Backup
 
 * **Parameter:** backup
@@ -60,6 +53,26 @@ Assimbly Gateway can be started with several command line parameters:
 * **Parameter:** restore
 * **Example:**   --restore=/pathto/directory
 * **Explanation:** Restores a previous made backup to the base-directory (overwrites existing base-directory)
+
+### Use deploy directory on Startup
+
+* **Parameter:** application.gateway.deploy-directory.deploy-on-start
+* **Example:**   --application.gateway.deploy-directory.deploy-on-start=false
+* **Explanation:** When parameter is set to false, Assimbly ignores the files in the deploy directory.
+
+### Use deploy directory on Change
+
+* **Parameter:** deploy-on-change
+* **Example:**   --application.gateway.deploy-directory.deploy-on-change=false
+* **Explanation:** When parameter is set to false, Assimbly ignores the files changed (create/update/delete) in the deploy directory.
+
+## Database
+
+### Clean Database
+
+* **Parameter:** cleandb
+* **Example:**   --cleandb=true
+* **Explanation:** Deletes the database .assimbly (removes all data)
 
 ### Database url
 
