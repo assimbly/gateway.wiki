@@ -4,6 +4,8 @@ The deploy directory is a directory where files can be deployed to run on Assimb
 
 ## Where is the deploy directory?
 
+The deploy directory is located at:
+
 `{user.home}/.assimbly/deploy`
 
 For example
@@ -17,10 +19,10 @@ Note that the Assimbly base directory is printed in the log after startup:
 
 ## What type of files can be deployed?
 
-Currently only XML files can be deployed. Others are ignored. These XML files must 
-contain a flow or route. The following types are allowed:
+Currently only XML files can be deployed. Others file types are ignored. These XML files must 
+contain a flow or a route. The following types are allowed:
 
-1. Assimbly format
+**1. Assimbly format**
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -76,7 +78,7 @@ contain a flow or route. The following types are allowed:
 
 _Tip: This file can also be exported from the web application from the deployment page (Administration --> Deployment)._
 
-2. CamelContext
+**2. CamelContext**
 
 A CamelContext.xml contains the error route (onException) and routes:
 
@@ -117,12 +119,16 @@ A CamelContext.xml contains the error route (onException) and routes:
 </camelContext>
 ```
 
-3. Route
+**3. Route**
 
 ```xml
 <routes>
   <route>
     <from uri="file:C:/messages/in"/>
+    <to uri="direct:a"/>
+  </route>
+  <route>
+    <from uri="direct:a"/>
     <to uri="log:result"/>
   </route>
 </routes>
@@ -130,7 +136,7 @@ A CamelContext.xml contains the error route (onException) and routes:
 
 ## How can files be deployed?
 
-* Copy or save the XML file to the deploy directory. To undeploy just delete the file. 
+* Copy or save the XML file to the deploy directory. To uninstall just delete the file. 
 
 or 
 
@@ -143,12 +149,26 @@ See the Swagger page (Administration --> API) to try these endpoints.
 
 ## Monitor deployments
 
-File deployments are synced with the user interface. This means you need to check to log file if a flow is successfully
-installed or not. 
-
+You need to check to log file if files are sucessfully installed, running or uninstalled. File deployments are not synced with the user interface.
 
 ## Configure the deploy directory
 
-On startup it
+By default Asismbly picks the files in the deploy directory on startup and on file change (create/update/delete). This can be turned off by applying
+commond line parameters on startup.
+
+### Use deploy directory on Startup
+
+* **Parameter:** application.gateway.deploy-directory.deploy-on-start
+* **Example:**   --application.gateway.deploy-directory.deploy-on-start=false
+* **Explanation:** When parameter is set to false, Assimbly ignores the files in the deploy directory.
+
+### Use deploy directory on Change
+
+* **Parameter:** deploy-on-change
+* **Example:**   --application.gateway.deploy-directory.deploy-on-change=false
+* **Explanation:** When parameter is set to false, Assimbly ignores the files changed (create/update/delete) in the deploy directory.
+
+More on [command line parameters](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters).
+
 
 
