@@ -34,7 +34,7 @@ After the changes you can save the flow
 
 ## Step 3: Test the flow
 
-* Create a file "calculator.xml". The file should have to following content:
+* Create a file "calculator.xml". The file should have the following content:
 
 ```xml
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tem="http://tempuri.org/">
