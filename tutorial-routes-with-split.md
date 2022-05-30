@@ -28,7 +28,7 @@ We now have three (unconfigured routes):
 * Save the route.
 * Select connection "EmbeddedBroker". 
 
-Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) if the route isn't available.
+_Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) if the route isn't available._
 
 ## Step 3: Configure the split route
 
