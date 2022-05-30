@@ -99,7 +99,7 @@ After the changes you can save the flow
 
 As a result the messages will be moved from "TestQ1" to "TestQ2". You can browse the "TestQ2" to see the content.
 
-Sending messages from one queue to another queue is not a common use. Most use cases will have a queue or topic as endpoint while the other endpoint has another protocol, like JBDC, FILE and so on. The broker will then act as a buffer and transport layer.
+Sending messages from one queue to another queue is not a common use case. Most use cases will have a queue or topic as endpoint while the other endpoint has another protocol, like JBDC, FILE and so on. The broker will then act as a buffer and transport layer.
 
 -------------
 
