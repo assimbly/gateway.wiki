@@ -75,7 +75,7 @@ _Note: The connection was created in an earlier tutorial. Check this tutorial on
 * Make sure the broker is running (Go to Broker --> Manage to check if the broker is started).
 * Start the flow "FlowWithSplit" on the Flows manage page.
 
-Note: Queues are automatically generated. However you can also go to the 'Broker --> Queues' page and create the queues manually.
+_Note: Queues are automatically generated. However you can also go to the 'Broker --> Queues' page and create the queues manually._
 
 
 ## Step 6: Test the flow
