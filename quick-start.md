@@ -1,6 +1,8 @@
 # Quick start
 
-Welcome to the quick start guide. The goal of this guide is to run Assimbly and create your first flow!
+Welcome to the quick start guide. 
+
+The goal of this guide is to run Assimbly gateway and create your first flow!
 
 ## Prerequisites
 
