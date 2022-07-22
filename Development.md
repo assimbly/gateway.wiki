@@ -6,17 +6,32 @@ The Assimbly tries to make Integration solutions. The project activity can be tr
 
 * [https://gitmemory.com/assimbly](https://gitmemory.com/assimbly)
 
-Assimbly uses two Github repositories: 
+Assimbly uses three Github repositories: 
 
-* https://github.com/assimbly/modules/ 
-* https://github.com/assimbly/gateway 
+**1. Base**
 
-The **Modules** contains all integration logic. The main technologies of the modules are:
+The **base** contains all util and common dependencies.
+
+https://github.com/assimbly/base
+
+**2. Runtime**
+
+The **Runtime** contains all integration logic. The main technologies of the modules are:
 
 * Broker: Apache ActiveMQ
-* Itegration Framewokr: Apache Camel
+* Integration Framework: Apache Camel
+ 
+https://github.com/assimbly/runtime 
+
+**3. Gateway**
 
 The **Gateway** contains the web application to manage and configure Assimbly integrations from the browser. 
+
+
+https://github.com/assimbly/gateway 
+
+
+
 
 The main technologies of the Gateway are:
 
@@ -37,26 +52,11 @@ Before you can build the project, you must install and configure the following p
 
 If you are on Windows you can also [download a Powershell script](https://github.com/assimbly/documentation/releases/download/1.0.0/setup_assimbly_dev_environment.ps1) (Powershell v5 or higher is needed). This script will download and install all prerequisites.
 
-# Building the project
+# Java version
 
-## Assimbly modules
-
-Here are the steps to setup [Assimbly Modules](https://github.com/assimbly/modules)
-
-### git
-
-```
-git clone https://github.com/assimbly/modules.git
-git fetch
-git checkout -t origin/develop
-```
-
-### maven
-
-```mvn clean install```
+Assimbly needs Java 11 as minimum
 
 _Note:_ To compile with with a specific JDK we have a toolchains.xml in our .m2 directory. (see also .bat and .sh as examples in the root directory of the Modules project). 
-
 
 **Toolchains.xml Example:**
 
@@ -88,6 +88,44 @@ _Note:_ To compile with with a specific JDK we have a toolchains.xml in our .m2 
 ```
 
 
+
+# Building the project
+
+## Assimbly base
+
+Here are the steps to setup [Assimbly Base](https://github.com/assimbly/base)
+
+### git
+
+```
+git clone https://github.com/assimbly/base.git
+git fetch
+git checkout -t origin/develop
+```
+
+### maven
+
+```mvn clean install```
+
+
+## Assimbly runtime
+
+Here are the steps to setup [Assimbly Runtime](https://github.com/assimbly/runtime)
+
+### git
+
+```
+git clone https://github.com/assimbly/runtime.git
+git fetch
+git checkout -t origin/develop
+```
+
+### maven
+
+```mvn clean install```
+
+
+
 ## Assimbly Gateway
 
 Here are the steps to setup: [Assimbly Gateway](https://github.com/assimbly/gateway). The setup of the connector needs to be finished.
@@ -102,12 +140,14 @@ git checkout -t origin/develop
 
 ### Gradle
 
+Assimbly uses Gradlew (instead of Maven) so the building is a bit different:
+
 ```./gradlew```
 
 
-### Running backend and frontend seperately
+### Running backend and frontend separately
 
-When running in a separate terminal you can run the backend/frontend separately:
+When running in a separate terminal, you can run the backend/frontend separately:
 
 Backend: ```gradlew -x webpack```
 
@@ -120,7 +160,7 @@ To optimize the gateway application for production, run:
 
     ./gradlew -Pprod clean bootJar
 
-For Windows use "gradlew.bat".
+For Windows, use "gradlew.bat".
 
 To only release the **connector** application for production, run:
 
