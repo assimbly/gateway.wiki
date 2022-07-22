@@ -10,7 +10,7 @@ Assimbly uses three Github repositories:
 
 **1. Base**
 
-The **base** contains all util and common dependencies.
+The **base** contains all utils and common dependencies.
 
 https://github.com/assimbly/base
 
