@@ -162,13 +162,13 @@ To optimize the gateway application for production, run:
 
 For Windows, use "gradlew.bat".
 
-To only release the **connector** application for production, run:
+To only release the **integration** application for production, run:
 
-    ./gradlew -Pconnector=true -Pprod clean bootJar
+    ./gradlew -Pintegration -Pprod clean bootJar
 
 To only release the **broker** application for production, run:
 
-    ./gradlew -Pbroker=true -Pprod clean bootJar
+    ./gradlew -Pbroker -Pprod clean bootJar
 
 The jar file is place in /gateway/build/libs. The -Pprod flag will concatenate and minify the client CSS and JavaScript files. It will also modify `index.html` so it references these new files.
 
