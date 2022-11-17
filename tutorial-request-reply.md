@@ -1,4 +1,6 @@
-In this tutorial you learn how to create a request/reply flow. We start with the flow created in the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start).
+In this tutorial you learn how to create a request/reply flow. 
+
+We start with the flow created in the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start).
 
 ## Step 1: Clone flow
 
@@ -27,10 +29,10 @@ Now create a new header:
 
 ![CreateReplyHeader](https://github.com/assimbly/documentation/blob/master/tutorial2/CreateReplyHeader.JPG)
 
-* On the To endpoint, click on "Add Response Endpoint" button.  
-* Add "C:/messages/reply" as path to Response Endpoint.
+* On the To endpoint, click on "Add Response Step" button.  
+* Add "C:/messages/reply" as path to Response Step.
 
-After the changes you can save the flow
+After the changes you can save the flow.
 
 ## Step 3: Test the flow
 
