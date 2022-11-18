@@ -75,7 +75,7 @@ _Note: The connection was created in an earlier tutorial. Check this tutorial on
 * Save the flow.
 
 
-## Step 6: Start flow and broker
+## Step 7: Start flow and broker
 
 * Make sure the broker is running (Go to Broker --> Manage to check if the broker is started).
 * Start the flow "FlowWithSplit" on the Flows manage page.
