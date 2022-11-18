@@ -2,9 +2,9 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 
 ## Step 1: Create the routes
 
-* On the flows page click on the "Actions" button and choose"Create Routes".
+* On the flows page click on the "Actions" button and choose "Create Service".
 * Give the flow the name: "FlowWithSplit".
-* On the Routes tab there is one route available by default. Add another by clicking on "Add" (Green button). 
+* On the Steps tab there is one step available by default. Add another by clicking on "Add" (Green button). 
 * Again click on "Add". 
 
 We now have three (unconfigured routes):
@@ -14,7 +14,7 @@ We now have three (unconfigured routes):
 
 ## Step 2: Configure the inbound route
 
-* On the Routes tab create a "New route" (Blue button).
+* On the first step, choose route is type and create a "New route" (Blue button).
 * Name the route "InboundXML".
 * Add the following XML in the XML Editor:
 
@@ -26,9 +26,6 @@ We now have three (unconfigured routes):
 </route>
 ``` 
 * Save the route.
-* Select connection "EmbeddedBroker". 
-
-_Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) if the route isn't available._
 
 ## Step 3: Configure the split route
 
@@ -46,7 +43,6 @@ _Note: The connection was created in an earlier tutorial. Check this tutorial on
 </route>
 ``` 
 * Save the route.
-* No connection needs to be selected.
 
 ## Step 4: Configure the outbound route
 
@@ -62,15 +58,24 @@ _Note: The connection was created in an earlier tutorial. Check this tutorial on
 </route>
 ``` 
 * Save the route.
+
+
 * Select connection "EmbeddedBroker"
 
 ![ConfiguredRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/ConfiguredRoutes.JPG)
+
+## Step 6: Connection
+
+* Add another step and choose 'connection' as type.
+* Select connection "EmbeddedBroker". 
+
+_Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) if the route isn't available._
 
 
 * Save the flow.
 
 
-## Step 5: Start flow and broker
+## Step 6: Start flow and broker
 
 * Make sure the broker is running (Go to Broker --> Manage to check if the broker is started).
 * Start the flow "FlowWithSplit" on the Flows manage page.
