@@ -1,13 +1,13 @@
-In this tutorial you learn how to create a route flow.
+In this tutorial you learn how to create a service.
 
-## Step 1: Create a routes flow
+## Step 1: Create a service
 
-* On the flows page click on "Actions" button and then "Create Routes".
+* On the flows page click on "Actions" button and then "Create Service".
 * Give the flow the name: "SimpleRoute".
 
 ## Step 2: Configure a route
 
-* On the Routes tab create "New route" (Blue button). This will open an XML Editor.
+* On the Steps tab choose "route" as a step type. Then with the blue button create a new route, this will open an XML Editor.
 * Name the route "MoveFiles".
 * Add the following XML in the XML Editor:
 
