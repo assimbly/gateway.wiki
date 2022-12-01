@@ -72,6 +72,6 @@ When started, the gateway can be reached at the following URL:
 
 [http://localhost:8080](http://localhost:8080)
 
-[More info](https://github.com/assimbly/gateway/wiki/Docker)
+[More info on using Docker](https://github.com/assimbly/gateway/wiki/Docker)
 
 
