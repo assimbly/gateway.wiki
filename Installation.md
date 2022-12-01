@@ -62,11 +62,11 @@ Note: Alternatively you can use [nssm](https://nssm.cc/) to install Assimbly as 
 
 ### Docker
 
-Note: The docker will start an older 1.x version of Assimbly (will be updated)
-
 Assimbly can also be started from Docker:
 
-docker run --name assimbly -p 8080:8080 skin27/assimbly:latest
+```
+docker run --rm -p 8080:8080 --name assimbly assimbly/gateway-full
+```
 
 When started, the gateway can be reached at the following URL:
 
