@@ -21,6 +21,19 @@ See the diagram below to have a overview of the workflow:
 
 Here are an example of the steps to add a new feature:
 
-**1. Create an issue called “Adding a new feature” with the “feature” label;**
+**1. Create an issue called “Adding a new feature” with the “feature” label**
 
 ![Step 1](https://github.com/assimbly/documentation/blob/master/development-tutorial/Step1.png)
+
+**2. The workflow will then create a branch called “feature/issue-x/adding-a-new-feature” based on the develop branch, as well as a matching PR from that branch to develop.**
+
+![Step 2](https://github.com/assimbly/documentation/blob/master/development-tutorial/Step2.png)
+![Step 2.1](https://github.com/assimbly/documentation/blob/master/development-tutorial/Step2.1.png)
+
+**3. Locally pull and checkout to that newly created branch and add your new feature there**
+
+![Step 3](https://github.com/assimbly/documentation/blob/master/development-tutorial/Step3.png)
+
+**4. Commit and push the changes, which will show up in the PR created by the workflow**
+
+![Step 4](https://github.com/assimbly/documentation/blob/master/development-tutorial/Step4.png)
