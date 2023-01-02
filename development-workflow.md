@@ -17,7 +17,7 @@ In this guide you will have all the information on how to properly make changes 
 
 See the diagram below to have a overview of the workflow:
 
-![Step 1](https://github.com/assimbly/documentation/blob/master/development-tutorial/development-diagram.png)
+![Workflow Diagram](https://github.com/assimbly/documentation/blob/master/development-tutorial/development-diagram.png)
 
 Here are an example of the steps to add a new feature:
 
