@@ -18,4 +18,5 @@ In this guide you will have all the information on how to properly make changes 
 Here are an example of the steps to add a new feature:
 
 **1. Create an issue called “Adding a new feature” with the “feature” label;**
+
 ![Step 1](https://github.com/assimbly/documentation/blob/master/development-tutorial/Step1.png)
