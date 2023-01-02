@@ -19,7 +19,7 @@ See the diagram below to have a overview of the workflow:
 
 ![Workflow Diagram](https://github.com/assimbly/documentation/blob/master/development-tutorial/development-diagram.png)
 
-Here are an example of the steps to add a new feature:
+Here is a step-by-step example of how to add a new feature:
 
 **1. Create an issue called “Adding a new feature” with the “feature” label**
 
@@ -37,3 +37,12 @@ Here are an example of the steps to add a new feature:
 **4. Commit and push the changes, which will show up in the PR created by the workflow**
 
 ![Step 4](https://github.com/assimbly/documentation/blob/master/development-tutorial/Step4.png)
+![Step 4.1](https://github.com/assimbly/documentation/blob/master/development-tutorial/Step4.1.png)
+
+**5. After all changes are done and pushed, you can merge it and delete that branch**
+
+![Step 5](https://github.com/assimbly/documentation/blob/master/development-tutorial/Step5.png)
+
+**6. After merging and deleting the branch, you can now close the issue**
+
+![Step 6](https://github.com/assimbly/documentation/blob/master/development-tutorial/Step6.png)
