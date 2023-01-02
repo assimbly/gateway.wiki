@@ -87,8 +87,6 @@ _Note:_ To compile with with a specific JDK we have a toolchains.xml in our .m2 
 </toolchains>
 ```
 
-
-
 # Building the project
 
 ## Assimbly base
@@ -183,6 +181,12 @@ Then navigate to [http://localhost:8080](http://localhost:8080) in your browser.
 To launch your application's tests, run:
 
     ./gradlew test
+
+## Releasing
+
+There are various scripts to build and release Assimbly:
+
+[Release guide](https://github.com/assimbly/gateway/wiki/release-guide).
 
 ## Using Docker to simplify development (optional)
 
