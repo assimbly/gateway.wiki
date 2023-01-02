@@ -10,6 +10,7 @@
 * [Design](https://github.com/assimbly/gateway/wiki/design)
 * [Development](https://github.com/assimbly/gateway/wiki/development)
 * [Deployment](https://github.com/assimbly/gateway/wiki/deployment)
+* [Development Workflow](https://github.com/assimbly/gateway/wiki/development-workflow)
 -----------------
 * [Brokers](https://github.com/assimbly/gateway/wiki/Broker)
 * [Connectors](https://github.com/assimbly/gateway/wiki/Connector)
