@@ -19,9 +19,22 @@ See the diagram below to have a overview of the workflow:
 
 ![Workflow Diagram](https://github.com/assimbly/documentation/blob/master/development-tutorial/development-diagram.png)
 
-**Note:**This workflow should be used for any changes that should be referred in the release notes.
+**Note:** This workflow should be used for any changes that should be referred in the release notes.
 
-**Here is a step-by-step example of how to add a new feature:**
+## Development steps
+
+1. Create an issue for the changes you want to make and add the corresponding labels:
+ > This will automatically create a branch for the issue as well as a matching PR based on the labels set.
+
+2. After creating the issue with the right labels, checkout to the newly created branch locally:
+ > Make the changes you want on that same branch and when you’re happy with the results, commit and push it.
+ > The commits will be pushed to the PR created by the automation.
+ > When all changes are done, committed and pushed to the PR, merge the PR.
+
+3. Use this same procedure to any changes you need to do.
+
+
+### **Here is a step-by-step example of how to add a new feature:**
 
 1. Create an issue called “Adding a new feature” with the “feature” label
 
