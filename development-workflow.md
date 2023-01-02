@@ -19,7 +19,7 @@ See the diagram below to have a overview of the workflow:
 
 ![Workflow Diagram](https://github.com/assimbly/documentation/blob/master/development-tutorial/development-diagram.png)
 
-_Note:_This workflow should be used for any changes that should be referred in the release notes.
+**Note:**This workflow should be used for any changes that should be referred in the release notes.
 
 **Here is a step-by-step example of how to add a new feature:**
 
@@ -48,3 +48,11 @@ _Note:_This workflow should be used for any changes that should be referred in t
 6. After merging and deleting the branch, you can now close the issue
 
 ![Step 6](https://github.com/assimbly/documentation/blob/master/development-tutorial/Step6.png)
+
+## Available Issue Labels
+
+When creating new issues for changes you should use one of the following labels:
+
+* feature / enhancement
+* fix / bugfix / bug
+* chore / wip
