@@ -24,20 +24,20 @@ See the diagram below to have an overview of the development workflow:
    1. Go to the repository you need change and on the Issues tab choose "New issue".
    2. Add the Assignee and one of the following labels:
 
-           * feature / enhancement
-           * fix / bugfix / bug
-           * chore / wip
+      * feature / enhancement
+      * fix / bugfix / bug
+      * chore / wip
 
     3. This will automatically create a branch for the issue as well as a matching draft PR based on the labels set.
 
-2. Make changes
+2. Make changes:
 
    1. Checkout to the newly created branch locally:
    2. Make the changes you want on that issue branch, and when you’re happy with the results, commit and push it.
    3. Every commit will be pushed to the draft PR created by the automation.
    4. When all changes are done mark the PR as OK and request a review
 
-3. Review
+3. Review:
    
     1. When approved the reviewer will merge the PR.
 
