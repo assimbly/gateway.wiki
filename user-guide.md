@@ -185,6 +185,13 @@ Administration contains pages to administer Assimbly
 10. **Database** Database client (not in production mode).
 
 
+# Data Offloading
+
+Data offloading let you collect events and store the events.
+
+[More info on data offloading](https://github.com/assimbly/gateway/wiki/offloading)
+
+
 # Clients
 
 ## REST Client
