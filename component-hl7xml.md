@@ -1,0 +1,1 @@
+Receives or sends hl7 XML messages.
