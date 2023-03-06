@@ -1,1 +1,1 @@
-Converts an Excel to XML
+Converts an Excel to XML.
