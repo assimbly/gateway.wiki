@@ -1,0 +1,1 @@
+Converts EDI to XML (Result offers an XML representation of the content of EDI files, when configured with the appropriate delimiters used by the EDI file).
