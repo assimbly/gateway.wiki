@@ -1,0 +1,1 @@
+Filters message by pattern.
