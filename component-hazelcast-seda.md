@@ -1,0 +1,3 @@
+The [Hazelcast](http://www.hazelcast.com/) SEDA component is one of Camel Hazelcast Components which allows you to access Hazelcast BlockingQueue. SEDA component differs from the rest components provided. It implements a work-queue in order to support asynchronous SEDA architectures, similar to the core "SEDA" component.
+
+[Camel Documentation](https://camel.apache.org/components/latest/hazelcast-seda-component.html)
