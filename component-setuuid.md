@@ -1,0 +1,1 @@
+Sets a UUID on the message.
