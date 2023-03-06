@@ -1,0 +1,4 @@
+The [Google Guava EventBus](https://google.github.io/guava/releases/19.0/api/docs/com/google/common/eventbus/EventBus.html) allows publish-subscribe-style communication between components without requiring the components to explicitly register with one another (and thus be aware of each other). The guava-eventbus: component provides integration bridge between Camel and [Google Guava EventBus](https://google.github.io/guava/releases/19.0/api/docs/com/google/common/eventbus/EventBus.html) infrastructure. With the latter component, messages exchanged with the Guava EventBus can be transparently forwarded to the Camel routes. EventBus component allows also to route body of Camel exchanges to the Guava EventBus.
+
+
+[Camel Documentation](https://camel.apache.org/components/latest/guava-eventbus.html)
