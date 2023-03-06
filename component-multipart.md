@@ -1,0 +1,1 @@
+Translates a binary body to a multipart form data body.
