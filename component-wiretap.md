@@ -1,0 +1,1 @@
+Sends the message to a wiretap endpoint.
