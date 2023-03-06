@@ -1,4 +1,4 @@
-The **NETTY component** can be used communication over TCP or UDP. For this an embedded TCP/UDP server it set up.
+The **NETTY component** can be used for communication over TCP or UDP. For this an embedded TCP/UDP server it set up.
 
 ## Path
 
