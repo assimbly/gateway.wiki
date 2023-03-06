@@ -69,6 +69,8 @@ Header value: {pattern} (for example: JMS*)
 
 ## Special headers
 
+**!This only counts for Assimbly 3.x. For 4.x or higher use the action step!**
+
 Within Assimbly there are some special headers. These headers apply an action, like conversion of the message body.
 
 ### ConvertFormat
