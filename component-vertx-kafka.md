@@ -1,0 +1,3 @@
+The Vert.x Kafka component is used for communicating with [Apache Kafka](http://kafka.apache.org/) message broker using [Vert.x Kafka Client](https://vertx.io/docs/vertx-kafka-client/java/). This allows the component to work in a full asynchronous manner that results on efficiency and better performance on both sides, Camel Producer and Camel Consumer.
+
+[Camel Documentation](https://camel.apache.org/components/latest/vertx-kafka-component.html)
