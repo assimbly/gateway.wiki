@@ -1,0 +1,3 @@
+The Disruptor component provides asynchronous [SEDA](https://en.wikipedia.org/wiki/Staged_event-driven_architecture) behavior much as the standard SEDA Component, but utilizes a [Disruptor](https://github.com/LMAX-Exchange/disruptor) instead of a [BlockingQueue](http://docs.oracle.com/javase/1.5.0/docs/api/java/util/concurrent/BlockingQueue.html) utilized by the standard [SEDA](https://camel.apache.org/components/3.20.x/seda-component.html). Alternatively, a disruptor-vm: endpoint is supported by this component, providing an alternative to the standard [VM](https://camel.apache.org/components/3.20.x/vm-component.html).
+
+[Camel Documentation](https://camel.apache.org/components/latest/disruptor.html)
