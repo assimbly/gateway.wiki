@@ -1,0 +1,3 @@
+The Box component provides access to all of the Box.com APIs accessible using https://github.com/box/box-java-sdk/. It allows producing messages to upload and download files, create, edit, and manage folders, etc. It also supports APIs that allow polling for updates to user accounts and even changes to enterprise accounts, etc.
+
+[Camel Documentation](https://camel.apache.org/components/latest/box.html)
