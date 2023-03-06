@@ -1,0 +1,3 @@
+The [Debezium](https://debezium.io/) SQL Server component is wrapper around Debezium using [Debezium Engine](https://debezium.io/documentation/reference/0.10/operations/embedded.html), which enables Change Data Capture from SQL Server database using Debezium without the need for Kafka or Kafka Connect.
+
+[Camel Documentation](https://camel.apache.org/components/latest/debezium-sqlserver-component.html)
