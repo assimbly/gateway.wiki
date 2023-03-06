@@ -1,0 +1,5 @@
+Testing of distributed and asynchronous processing is notoriously difficult. The [Mock](https://camel.apache.org/components/3.20.x/mock-component.html), [DataSet](https://camel.apache.org/components/3.20.x/dataset-component.html#), and [DataSet Test](https://camel.apache.org/components/3.20.x/dataset-test-component.html) endpoints work great with the Camel Testing Framework to simplify your unit and integration testing using [Enterprise Integration Patterns](https://camel.apache.org/components/3.20.x/eips/enterprise-integration-patterns.html) and Camel’s large range of Components together with the powerful Bean Integration.
+
+The DataSet component provides a mechanism to easily perform load & soak testing of your system. It works by allowing you to create [DataSet instances](https://www.javadoc.io/doc/org.apache.camel/camel-dataset/current/org/apache/camel/component/dataset/DataSet.html) both as a source of messages and as a way to assert that the data set is received.
+
+[Camel Documentation](https://camel.apache.org/components/latest/dataset.html)
