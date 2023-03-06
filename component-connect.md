@@ -1,0 +1,1 @@
+REST Endpoint for the connect method.
