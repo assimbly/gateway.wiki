@@ -1,0 +1,3 @@
+The Scheduler component is used to generate message exchanges when a scheduler fires. This component is similar to the [Timer](https://camel.apache.org/components/3.20.x/timer-component.html) component, but it offers more functionality in terms of scheduling. Also, this component uses JDK ScheduledExecutorService, whereas the timer uses a JDK Timer.
+
+[Camel Documentation](https://camel.apache.org/components/latest/scheduler-component.html)
