@@ -1,0 +1,1 @@
+Sets the exchange pattern.
