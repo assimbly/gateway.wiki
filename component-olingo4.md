@@ -1,0 +1,3 @@
+The Olingo4 component utilizes [Apache Olingo](http://olingo.apache.org/) version 4.0 APIs to interact with OData 4.0 compliant service. Since version 4.0 OData is OASIS standard and number of popular open source and commercial vendors and products support this protocol. A sample list of supporting products can be found on the OData [website](http://www.odata.org/ecosystem/).
+
+[Camel Documentation](https://camel.apache.org/components/latest/olingo4-component.html)
