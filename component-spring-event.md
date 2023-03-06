@@ -1,0 +1,3 @@
+The Spring Event component provides access to the Spring ApplicationEvent objects. This allows you to publish ApplicationEvent objects to a Spring ApplicationContext or to consume them. You can then use [Enterprise Integration Patterns](https://camel.apache.org/components/3.20.x/eips/enterprise-integration-patterns.html) to process them such as [Message Filter](https://camel.apache.org/components/3.20.x/eips/filter-eip.html).
+
+[Camel Documentation](https://camel.apache.org/components/latest/spring-event-component.html)
