@@ -1,0 +1,3 @@
+This component allows sending and receiving messages from [Redis](https://redis.io/). Redis is advanced key-value store where keys can contain strings, hashes, lists, sets and sorted sets. In addition it provides pub/sub functionality for inter-app communications. Camel provides a producer for executing commands, consumer for subscribing to pub/sub messages an idempotent repository for filtering out duplicate messages.
+
+[Camel Documentation](https://camel.apache.org/components/latest/spring-reddis-component.html)
