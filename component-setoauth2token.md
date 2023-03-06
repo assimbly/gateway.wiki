@@ -1,0 +1,1 @@
+Sets oAuth2 token from endpoint.
