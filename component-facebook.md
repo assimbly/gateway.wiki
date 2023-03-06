@@ -1,0 +1,3 @@
+The Facebook component provides access to all of the Facebook APIs accessible using [Facebook4J](https://facebook4j.github.io/en/index.html). It allows producing messages to retrieve, add, and delete posts, likes, comments, photos, albums, videos, photos, checkins, locations, links, etc. It also supports APIs that allow polling for posts, users, checkins, groups, locations, etc.
+
+[Camel Documentation](https://camel.apache.org/components/latest/facebook.html)
