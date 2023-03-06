@@ -1,0 +1,1 @@
+Converts Edifact to XML with strict ruling.
