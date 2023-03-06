@@ -1,0 +1,1 @@
+Throttles a message on an ActiveMQ queue.
