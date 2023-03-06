@@ -1,0 +1,1 @@
+Converts Edifact to XML with less strict/standard ruling (compared to the Edifact to XML component).
