@@ -1,0 +1,1 @@
+Removes one or more headers.
