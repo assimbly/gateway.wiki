@@ -1,0 +1,1 @@
+Converts an XML to EDI.
