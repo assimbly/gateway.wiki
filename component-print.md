@@ -1,0 +1,1 @@
+Prints a message to the log file.
