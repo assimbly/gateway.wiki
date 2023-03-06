@@ -1,0 +1,3 @@
+The Ethereum blockchain component uses the [web3j](https://github.com/web3j/web3j) client API and allows you to interact with Ethereum compatible nodes such as [Geth](https://github.com/ethereum/go-ethereum/wiki/geth), [Parity](https://github.com/paritytech/parity), [Quorum](https://github.com/jpmorganchase/quorum/wiki), [Infura](https://infura.io/), etc.
+
+[Camel Documentation](https://camel.apache.org/components/latest/web3j-component.html)
