@@ -1,1 +1,1 @@
-REST Endpoint for the patch method
+REST Endpoint for the patch method.
