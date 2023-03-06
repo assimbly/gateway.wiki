@@ -1,1 +1,1 @@
-Extracts plain text from PDF documents
+Extracts plain text from PDF documents.
