@@ -1,0 +1,1 @@
+Converts an XML to Edifact Standards (less strict ruling than the XML to Edifact component).
