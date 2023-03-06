@@ -1,0 +1,3 @@
+Camel-CoAP is an [Apache Camel](http://camel.apache.org/) component that allows you to work with [CoAP](http://coap.technology/), a lightweight REST-type protocol for machine-to-machine operation. CoAP, Constrained Application Protocol is a specialized web transfer protocol for use with constrained nodes and constrained networks and it is based on RFC 7252.
+
+[Camel Documentation](https://camel.apache.org/components/latest/coap.html)
