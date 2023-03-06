@@ -1,0 +1,3 @@
+The Stub component provides a simple way to stub out any physical endpoints while in development or testing, allowing you for example to run a route without needing to actually connect to a specific [SMTP](https://camel.apache.org/components/3.20.x/mail-component.html) or [Http](https://camel.apache.org/components/3.20.x/http-component.html) endpoint. Just add stub: in front of any endpoint URI to stub out the endpoint.
+
+[Camel Documentation](https://camel.apache.org/components/latest/stub-component.html)
