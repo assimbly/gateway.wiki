@@ -1,0 +1,1 @@
+Translates a message body from text to Base64 encoding.
