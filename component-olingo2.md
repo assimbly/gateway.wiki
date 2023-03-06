@@ -1,0 +1,3 @@
+The Olingo2 component utilizes [Apache Olingo](http://olingo.apache.org/) version 2.0 APIs to interact with OData 2.0 compliant services. A number of popular commercial and enterprise vendors and products support the OData protocol. A sample list of supporting products can be found on the OData [website](http://www.odata.org/ecosystem/).
+
+[Camel Documentation](https://camel.apache.org/components/latest/olingo2-component.html)
