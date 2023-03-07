@@ -1,0 +1,3 @@
+The Mock component provides a powerful declarative testing mechanism, which is similar to [jMock](http://www.jmock.org/) in that it allows declarative expectations to be created on any Mock endpoint before a test begins. Then the test is run, which typically fires messages to one or more endpoints, and finally the expectations can be asserted in a test case to ensure the system worked as expected.
+
+[Camel Documentation](https://camel.apache.org/components/latest/mock-component.html)
