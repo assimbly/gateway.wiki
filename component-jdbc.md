@@ -1,0 +1,3 @@
+The JDBC component enables you to access databases through JDBC, where SQL queries (SELECT) and operations (INSERT, UPDATE, etc) are sent in the message body. This component uses the standard JDBC API, unlike the [SQL Component](https://camel.apache.org/components/3.20.x/sql-component.html) component, which uses spring-jdbc.
+
+[Camel Documentation](https://camel.apache.org/components/latest/jdbc-component.html)
