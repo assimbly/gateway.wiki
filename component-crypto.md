@@ -1,0 +1,3 @@
+With Camel cryptographic endpoints and Java’s Cryptographic extension it is easy to create Digital Signatures for Exchanges. Camel provides a pair of flexible endpoints which get used in concert to create a signature for an exchange in one part of the exchange’s workflow and then verify the signature in a later part of the workflow.
+
+[Camel Documentation](https://camel.apache.org/components/latest/crypto-component.html)
