@@ -2,9 +2,9 @@ Converts Edifact to XML using an EDI standard. This component uses less strict/s
 
 ## Path
 
-### Path Examples
+One of the supported Edifactstandards   
 
-One of the supported Edifactstandards    
+### Path Examples
 
 | Valid values      |
 |-------------------|
