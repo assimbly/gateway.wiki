@@ -1,0 +1,3 @@
+The DigitalOcean component allows you to manage Droplets and resources within the DigitalOcean cloud with Camel by encapsulating [digitalocean-api-java](https://www.digitalocean.com/community/projects/api-client-in-java). All of the functionality that you are familiar with in the DigitalOcean control panel is also available through this Camel component.
+
+[Camel Documentation](https://camel.apache.org/components/latest/digitalocean-component.html)
