@@ -1,0 +1,3 @@
+The Ignite Compute endpoint is one of camel-ignite endpoints which allows you to run [compute operations](https://apacheignite.readme.io/docs/compute-grid) on the cluster by passing in an IgniteCallable, an IgniteRunnable, an IgniteClosure, or collections of them, along with their parameters if necessary.
+
+[Camel Documentation](https://camel.apache.org/components/latest/ignite-compute-component.html)
