@@ -1,0 +1,3 @@
+The StAX component allows messages to be process through a SAX [ContentHandler](http://download.oracle.com/javase/6/docs/api/org/xml/sax/ContentHandler.html). Another feature of this component is to allow iterating over JAXB records using StAX, for example using the [Split EIP](https://camel.apache.org/components/3.20.x/eips/split-eip.html).
+
+[Camel Documentation](https://camel.apache.org/components/latest/stax-component.html)
