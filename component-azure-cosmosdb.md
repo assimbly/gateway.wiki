@@ -1,0 +1,3 @@
+[Azure Cosmos DB](https://azure.microsoft.com/en-us/services/cosmos-db/) is Microsoft’s globally distributed, multi-model database service for operational and analytics workloads. It offers multi-mastering feature by automatically scaling throughput, compute, and storage. This component interacts with Azure CosmosDB through Azure SQL API.
+
+[Camel Documentation](https://camel.apache.org/components/latest/azure-cosmosdb-component.html)
