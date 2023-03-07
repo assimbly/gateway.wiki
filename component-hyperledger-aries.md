@@ -1,0 +1,3 @@
+The Hyperledger Aries component uses [Nessus Aries](https://github.com/tdiesler/nessus-aries) and transitively the [Aries Cloud Agent Java Client](https://github.com/tdiesler/acapy-java-client) to provide access to an ecosystems of Verifiable Credentials (VC). This is part of a larger effort to provide a digital [Self Sovereign Identity (SSI)](https://github.com/tdiesler/nessus-aries/blob/main/docs/img/ssi-book.png), to people, institutions and things - in the end it is all about "Trust over IP".
+
+[Camel Documentation](https://camel.apache.org/components/latest/hyperledger-aries-component.html)
