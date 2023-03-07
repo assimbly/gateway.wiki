@@ -1,0 +1,3 @@
+The [Azure Storage Blob](https://azure.microsoft.com/services/storage/blobs/) component is used for storing and retrieving blobs from Azure Storage Blob Service using Azure APIs v12. However in case of versions above v12, we will see if this component can adopt these changes depending on how much breaking changes can result.
+
+[Camel Documentation](https://camel.apache.org/components/latest/azure-storage-blob-component.html)
