@@ -1,0 +1,3 @@
+The [Azure Event Hubs](https://azure.microsoft.com/en-us/services/event-hubs/) used to integrate Azure Event Hubs using [AMQP protocol](https://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol). Azure EventHubs is a highly scalable publish-subscribe service that can ingest millions of events per second and stream them to multiple consumers.
+
+[Camel Documentation](https://camel.apache.org/components/latest/azure-eventhubs-component.html)
