@@ -1,8 +1,10 @@
 Converts between data formats (xml, jso, yaml and csv).
 
-## Path Examples
+## Path
 
 sourcetotarget. For example: xmltojson
+
+## Path Examples
 
 | Valid values |
 |--------------|
