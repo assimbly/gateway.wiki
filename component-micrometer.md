@@ -1,0 +1,3 @@
+The Micrometer component allows to collect various metrics directly from Camel routes. Supported metric types are [counter](https://camel.apache.org/components/3.20.x/micrometer-component.html#MicrometerComponent-counter), [summary](https://camel.apache.org/components/3.20.x/micrometer-component.html#MicrometerComponent-summary), and [timer](https://camel.apache.org/components/3.20.x/micrometer-component.html#MicrometerComponent-timer). [Micrometer](http://micrometer.io/) provides simple way to measure the behaviour of an application. Configurable reporting backends (via Micrometer registries) enable different integration options for collecting and visualizing statistics.
+
+[Camel Documentation](https://camel.apache.org/components/latest/micrometer-component.html)
