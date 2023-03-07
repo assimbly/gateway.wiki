@@ -1,0 +1,1 @@
+Use endpoint to enrich message
