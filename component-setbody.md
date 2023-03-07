@@ -9,5 +9,5 @@ The body
 
 | Name     | Description                                                                                                                         | Default  | Type   |
 |----------|-------------------------------------------------------------------------------------------------------------------------------------|----------|--------|
-| language | Language to evaluate the  header value. Valid languages are:  'constant', 'groovy', 'jsonpath',  'csimple', 'simple', 'spel', 'xpath' | constant | Enum   |
+| language | Language to evaluate the body. Valid languages are:  'constant', 'groovy', 'jsonpath',  'csimple', 'simple', 'spel', 'xpath' | constant | Enum   |
 
