@@ -13,7 +13,7 @@ To run a flow outside the web interface we need the flow as an XML file. It's po
 
 * On the Flows page export a flow that you previously created (for example "TestFlow").
 
-![ExportFlow](https://github.com/assimbly/documentation/blob/master/tutorial7/ExportFlow.JPG)
+![ExportFlow](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial7/ExportFlow.JPG)
 
 Note: All flows (the Gateway) or single Flows can also be exported and imported at the Administration --> Deployment page.
 
@@ -29,7 +29,7 @@ This opens the API documentation (Swagger page).
 * Make sure you fill in the right "integrationid" and "flowid" (The ID's are in the XML of the exported flow).
 * Execute.
 
-![ConfigureFlow](https://github.com/assimbly/documentation/blob/master/tutorial7/ConfigureFlow.JPG)
+![ConfigureFlow](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial7/ConfigureFlow.JPG)
 
 
 ## Step 3: Run the route
