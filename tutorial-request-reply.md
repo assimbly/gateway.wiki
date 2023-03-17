@@ -11,19 +11,19 @@ We start with the flow created in the [Quick Start](https://github.com/assimbly/
 ## Step 2: Configure the flow
 
 * Give the flow the name "Calculator".
-* Choose "Add" --> "Action." from the _Source_
-* Change the component of the _Action_ to "setheader".
-* Change the path to "Content-Type".
+* Choose "Add" --> "Action." from the _Source_ step.
+* Set the component of the _Action_ to "setheader".
+* Set the path to "Content-Type".
 * Add the option: value : 'text/xml.
 
-![CreateReplyHeader](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial2/SetHeader.JPG)
+![SetHeaderEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial2/SetHeaderEndpoint.JPG)
 
-* Choose "Add" --> "Action." from the _Action_
-* Change the component of the _Action_ to "http".
-* Change the path to "www.dneonline.com/calculator.asmx".
+* Choose "Add" --> "Action." from the already configured _Action_.
+* Set the component of the _Action_ to "http".
+* Set the path to "www.dneonline.com/calculator.asmx".
 * Set the URI option _Http Method_ to "POST".
 
-![SetHTTPEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial2/HTTPEndpoint.JPG)
+![HTTPEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial2/HTTPEndpoint.JPG)
 
 After the changes you can save the flow.
 
