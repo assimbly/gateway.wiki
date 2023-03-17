@@ -9,7 +9,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-v3-
 
 We now have three (unconfigured routes):
 
-![AddRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/AddRoutes.JPG)
+![AddRoutes](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial6/AddRoutes.JPG)
 
 
 ## Step 2: Configure the inbound route
@@ -62,7 +62,7 @@ We now have three (unconfigured routes):
 
 * Select connection "EmbeddedBroker"
 
-![ConfiguredRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/ConfiguredRoutes.JPG)
+![ConfiguredRoutes](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial6/ConfiguredRoutes.JPG)
 
 ## Step 6: Connection
 
