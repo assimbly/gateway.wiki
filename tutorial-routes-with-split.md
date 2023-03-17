@@ -18,7 +18,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 * Choose "_Add_" --> "_Connection_" 
 * Select connection "EmbeddedBroker"
 
-_Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) if the connection isn't selectable._
+_Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorials/v4/tutorial-message-queueing) if the connection isn't selectable._
 
 
 ## Step 2: Configure the split route
@@ -94,13 +94,13 @@ _Note: Queues are automatically generated. However you can also go to the 'Broke
 </names>
 ``` 
 
-![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorial6/SendMessage.JPG)
+![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial6/SendMessage.JPG)
 
 * Send the XML (Actions --> Send and Return).
 
 Result are three files on TestQ2 (The Queues page is refreshed every 5 seconds). Browse the queue to see the individual messages.
 
-![BrowseMessages](https://github.com/assimbly/documentation/blob/master/tutorial6/BrowseMessages.JPG)
+![BrowseMessages](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial6/BrowseMessages.JPG)
 
 
 -------------
