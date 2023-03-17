@@ -31,7 +31,7 @@ After the changes you can save the flow.
 * Start the flow 'REST'
 * Check the folder "C:/messages/reply" (after 60 seconds a file with content should appear on disk)
 
-_Tip: Check the log file to see what's happening on the background. Administration --> Log viewer. _
+_Tip: Check the log file to see what's happening on the background. Administration --> Log viewer._
 
 [More on logs files](https://github.com/assimbly/gateway/wiki/Logging).
 
