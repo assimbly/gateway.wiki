@@ -6,7 +6,7 @@ We start with the flow created in the [Quick Start](https://github.com/assimbly/
 
 * Like in tutorial1 clone the 'TestFlow'.
 
-![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorial1/CloneFlow.jpg)
+![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial1/CloneFlow.jpg)
 
 ## Step 2: Configure the flow
 
@@ -15,7 +15,7 @@ We start with the flow created in the [Quick Start](https://github.com/assimbly/
 * Change the path to "www.dneonline.com/calculator.asmx".
 * Set the URI option _Http Method_ to "POST".
 
-![SetHTTPEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial2/SetHTTPEndpoint.JPG)
+![SetHTTPEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial2/SetHTTPEndpoint.JPG)
 
 Now create a new header:
 
@@ -27,7 +27,7 @@ Now create a new header:
   Value: 'text/xml'
 * Save the header
 
-![CreateReplyHeader](https://github.com/assimbly/documentation/blob/master/tutorial2/CreateReplyHeader.JPG)
+![CreateReplyHeader](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial2/CreateReplyHeader.JPG)
 
 * On the To endpoint, click on "Add Response Step" button.  
 * Add "C:/messages/reply" as path to Response Step.
@@ -63,4 +63,4 @@ It's also possible that another flow uses the reply. For example you can use the
 
 -------------
 
-Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-v3-message-queueing) with an example of message queueing.
+Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorials/v3/tutorial-v3-message-queueing) with an example of message queueing.
