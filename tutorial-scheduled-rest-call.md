@@ -9,24 +9,18 @@ In this tutorial you learn how to create a request/reply flow calling a REST API
 ## Step 2: Configure the flow
 
 * Give the flow the name 'REST'.
-* Change the URI scheme of the _From endpoint_ to Scheduler and the Path context to "foo".
+* Change the component the _SOURCE_ step to 'scheduler' and the Path context to "foo".
 * Set the URI option "Delay" to "60000".
 
-This means the connector will run every 60 seconds. Triggering the _To endpoint_.
+This means the connector will run every 60 seconds. Triggering the _Source_ endpoint_.
 
-![SetSchedulerEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial4/SetSchedulerEndpoint.JPG)
+![SchedulerEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial4/SchedulerEndpoint.JPG)
 
-* Set the URI scheme of the _To endpoint_ to REST and the Path context to _get:api/v1/employees_.
+* Choose "Add" --> "Action." from the _Source_ step.
+* Set the URI scheme of the _ACTION_ step to _get_ and the Path context to _api/v1/employees_.
 * Set the URI option "Host" to _http://dummy.restapiexample.com_.
 
-![SetRestEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial4/SetRESTEndpoint.JPG)
-
-As a last step we add a Response endpoint:
-
-* Click in the To endpoint "Add Reponse Endpoint".
-* Set the component of the _Response endpoint_ to _file_ and the path to "C:/messages/reply".
-
-![SetFileEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial4/SetFileEndpoint.JPG)
+![RestEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial4/RESTEndpoint.JPG)
 
 After the changes you can save the flow.
 
@@ -35,14 +29,14 @@ After the changes you can save the flow.
 * Start the flow 'REST'
 * Check the folder "C:/messages/reply" (after 60 seconds a file with content should appear on disk)
 
-      Tip: Check the log file to see what's happing on the background. Administration --> Log viewer. 
+_Tip: Check the log file to see what's happing on the background. Administration --> Log viewer. _
 
 [More on logs files](https://github.com/assimbly/gateway/wiki/Logging).
 
 
-### Explanation on REST
+### Explanation on GET Step
 
-The REST Component can be used to host a REST endpoint (as a server) or call a REST Endpoint (as a client). More info you can find on the [REST Component](https://github.com/assimbly/gateway/wiki/component-rest) page.
+REST Action, like GET, POST or PUT can be used to host a REST endpoint (as a server) or call a REST Endpoint (as a client). More info you can find on the [REST Component](https://github.com/assimbly/gateway/wiki/component-rest) page.
 
 
 -------------
