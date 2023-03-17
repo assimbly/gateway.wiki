@@ -6,21 +6,21 @@ We start with the flow we created with the [Quick Start](https://github.com/assi
 
 * On the flows page click the 'clone' icon to clone the 'TestFlow'.
 
-![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorial1/CloneFlow.jpg)
+![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial1/CloneFlow.jpg)
 
 ## Step 2: Configure the flow
 
 * The cloned flow is completely configured, but the name of the flow is still empty. Give it the name: 'DebugFlow'.
 * To print more logging we change the log level from "OFF" to "INFO" on the Settings tab. 
 
-![SetLogLevel](https://github.com/assimbly/documentation/blob/master/tutorial1/SetLogLevel.JPG)
+![SetLogLevel](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial1/SetLogLevel.JPG)
 
 We also change the 'to' endpoint to force an error:
 
 * Set the directory to ```C:\messages\out2``` (_this directory must _not_ exist_).
 * Set the options 'Directory Must Exist to _true_ and 'Auto Create' to _false_.
 
-![SetToEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial1/SetToEndpoint.JPG)
+![SetToEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial1/SetToEndpoint.JPG)
 
 After the changes you can save the flow.
 
@@ -34,7 +34,7 @@ After the changes you can save the flow.
 
 You'll notice that an alert appears. When hovering the alert you get more information on the alert. This box shows the total number of alerts of this day and show the last three alerts on mouse hover.
 
-![FlowAlert](https://github.com/assimbly/documentation/blob/master/tutorial1/FlowAlert.JPG)
+![FlowAlert](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial1/FlowAlert.JPG)
 
 * Now you can check your logs (either in the terminal or in the [log file](https://github.com/assimbly/gateway/wiki/Logging)). There you find:
 
