@@ -10,7 +10,7 @@ In this tutorial you learn how to debug a flow. We start with the flow we create
 
 * The cloned flow is completely configured, but the name of the flow is still empty. Give it the name: 'DebugFlow'.
 
-We also change the 'sink' step to force an error:
+We also change the 'SINK' step to force an error:
 
 * Set the directory to ```C:\messages\out2``` (_this directory must _not_ exist_).
 * Set the options 'Directory Must Exist to _true_ and 'Auto Create' to _false_.
