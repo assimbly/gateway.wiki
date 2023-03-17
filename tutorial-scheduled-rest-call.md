@@ -4,23 +4,25 @@ In this tutorial you learn how to create a request/reply flow calling a REST API
 
 * Like in tutorial1 clone the 'TestFlow'.
 
-![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorial1/CloneFlow.jpg)
+![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial1/CloneFlow.jpg)
 
 ## Step 2: Configure the flow
 
 * Give the flow the name 'REST'.
-* Change the component the _SOURCE_ step to 'scheduler' and the Path context to "foo".
+* Set the component of the _SOURCE_ step to "_scheduler_".
+* Set the path to "foo".
 * Set the URI option "Delay" to "60000".
 
-This means the connector will run every 60 seconds. Triggering the _Source_ endpoint_.
+This means the connector will run every 60 seconds. Triggering the _Source_ step.
 
 ![SchedulerEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial4/SchedulerEndpoint.JPG)
 
-* Choose "Add" --> "Action." from the _Source_ step.
-* Set the URI scheme of the _ACTION_ step to _get_ and the Path context to _api/v1/employees_.
-* Set the URI option "Host" to _http://dummy.restapiexample.com_.
+* Choose _Add_ --> _Action_ from the _Source_ step.
+* Set the component of the _ACTION_ step to "_get_".
+* Set the path to "_api/v1/employees_".
+* Set the option "_Host_" to "_http://dummy.restapiexample.com_".
 
-![RestEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial4/RESTEndpoint.JPG)
+![RestEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial4/RESTEndpoint.JPG)
 
 After the changes you can save the flow.
 
@@ -29,7 +31,7 @@ After the changes you can save the flow.
 * Start the flow 'REST'
 * Check the folder "C:/messages/reply" (after 60 seconds a file with content should appear on disk)
 
-_Tip: Check the log file to see what's happing on the background. Administration --> Log viewer. _
+_Tip: Check the log file to see what's happening on the background. Administration --> Log viewer. _
 
 [More on logs files](https://github.com/assimbly/gateway/wiki/Logging).
 
