@@ -2,9 +2,9 @@ In this tutorial you learn how to create a flow with message queueing. We use th
 
 ## Introduction
 
-Assimbly can connect to several brokers for example to ActiveMQ, RabbitMQ or Kafka.These components all acts as clients. Assimbly also has the option to run [ActiveMQ](https://activemq.apache.org/) embedded in the gateway. In this way Assimbly hosts the broker.
+Assimbly can connect to several brokers for example to ActiveMQ, RabbitMQ or Kafka. These components all acts as clients. Assimbly also has the option to run [ActiveMQ](https://activemq.apache.org/) embedded in the Gateway. In this way Assimbly hosts the broker.
 
-ActiveMQ  has two variants, namely _Classic_ and _Artemis_. When Artemis reaches same functionality as classic it will replace it. Both variants are supported by Assimbly. Artemis is the default option in Assimbly and the one we use in this tutorial.
+ActiveMQ  has two types of brokers, namely _Classic_ and _Artemis_. Both variants are supported by Assimbly. Artemis is the default option in Assimbly and the one we use in this tutorial.
 
 ## Step 1: Create a broker
 
@@ -47,15 +47,14 @@ _Tip: Click on the ActiveMQ or Assimbly logo to go to the online documentation._
 ## Step 3: Configure the flow
 
 * Give the flow the name 'Queues'.
-* Change the component of the _From endpoint_ to "sjms".
+* Change the component of the _Source_ step to "sjms".
 * Change the path to "TestQ1".
 
-![ConfigureFromEndpoint](https://github.com/assimbly/documentation/blob/master/tutorial3/ConfigureFromEndpoint.JPG)
-
-Notice that the from endpoint stays red. This because a connection is required.
+![SJMSEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/SJMSEndpoint.JPG)
 
 Now create a new connection:
 
+* Click on the 'Add' button and choose 'Connection'.
 * Click on the '+' button of Connection.
 * Give the connection the name 'EmbeddedBroker'.
 	* URL=tcp://localhost:61616 
@@ -66,11 +65,11 @@ Now create a new connection:
 
 The username/password are the default one. You can change them when editing the broker file.
 
-![CreateService](https://github.com/assimbly/documentation/blob/master/tutorial3/CreateService.JPG)
+![CreateService](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/CreateService.JPG)
 
-* Change the component of the _To endpoint_ to "sjms".
+* Change the component of the _SIN_ endpont to "sjms".
 * Change the path to "TestQ2".
-* Select the same connection: "EmbeddedBroker".
+* Add the same connection: "EmbeddedBroker" (This is selectable of add the connection).
 
 After the changes you can save the flow
 
@@ -95,7 +94,7 @@ After the changes you can save the flow
 
 * Choose Actions "Send and Return".
 
-![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorial3/SendMessageToQueue.JPG)
+![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/SendMessageToQueue.JPG)
 
 As a result the messages will be moved from "TestQ1" to "TestQ2". You can browse the "TestQ2" to see the content.
 
