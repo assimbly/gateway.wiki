@@ -1,13 +1,13 @@
-In this tutorial you learn how to create a service.
+In this tutorial, you learn how to create a [Camel route](https://camel.apache.org/manual/routes.html).
 
-## Step 1: Create a service
+## Step 1: Create a route
 
-* On the flows page click on "Actions" button and then "Create Service".
+* On the flows page click on "Actions" button and then "Create route".
 * Give the flow the name: "SimpleRoute".
 
 ## Step 2: Configure a route
 
-* On the Steps tab choose "ROUTE" as a step type. Then with the blue button create a new route, this will open an XML Editor.
+* On the "ROUTE" step click on the blue button to create a new route. This will open an XML Editor.
 * Name the route "MoveFiles".
 * Add the following XML in the XML Editor:
 
