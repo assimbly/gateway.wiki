@@ -1,20 +1,8 @@
 In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-simple-route) we created a simple route. In this tutorial you learn how to create multiple routes with queues and a split.
 
-## Step 1: Create the routes
+## Step 1: Configure the inbound route
 
-* On the flows page click on the "Actions" button and choose "Create Service".
-* Give the flow the name: "FlowWithSplit".
-* On the Steps tab there is one step available by default. Add another by clicking on "Add" (Green button). 
-* Again click on "Add". 
-
-We now have three (unconfigured routes):
-
-![AddRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/AddRoutes.JPG)
-
-
-## Step 2: Configure the inbound route
-
-* On the first step, choose route is type and create a "New route" (Blue button).
+* On the first route step, create a "New route" (Blue button).
 * Name the route "InboundXML".
 * Add the following XML in the XML Editor:
 
@@ -27,9 +15,16 @@ We now have three (unconfigured routes):
 ``` 
 * Save the route.
 
-## Step 3: Configure the split route
+* Choose "_Add_" --> "_Connection_" 
+* Select connection "EmbeddedBroker"
 
-* On the Routes tab create a "New route" (Blue button).
+_Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) if the connection isn't selectable._
+
+
+## Step 2: Configure the split route
+
+* Choose "_Add_" --> "_Route_" .
+* On the new steps choose "New route" (Blue button).
 * Name the route "SplitXML".
 * Add the following XML in the XML Editor:
 
@@ -44,9 +39,10 @@ We now have three (unconfigured routes):
 ``` 
 * Save the route.
 
-## Step 4: Configure the outbound route
+## Step 3: Configure the outbound route
 
-* On the Routes tab create a "New route" (Blue button). 
+* Choose "_Add_" --> "_Route_" 
+* On the new step create a "New route" (Blue button). 
 * Name the route "OutboundXML".
 * Add the following XML in the XML Editor:
 
@@ -59,23 +55,16 @@ We now have three (unconfigured routes):
 ``` 
 * Save the route.
 
-
+* Choose "_Add_" --> "_Connection_" 
 * Select connection "EmbeddedBroker"
 
-![ConfiguredRoutes](https://github.com/assimbly/documentation/blob/master/tutorial6/ConfiguredRoutes.JPG)
-
-## Step 6: Connection
-
-* Add another step and choose 'connection' as type.
-* Select connection "EmbeddedBroker". 
-
-_Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) if the route isn't available._
+_Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) if the connection isn't selectable._
 
 
 * Save the flow.
 
 
-## Step 7: Start flow and broker
+## Step 4: Start flow and broker
 
 * Make sure the broker is running (Go to Broker --> Manage to check if the broker is started).
 * Start the flow "FlowWithSplit" on the Flows manage page.
@@ -83,7 +72,7 @@ _Note: The connection was created in an earlier tutorial. Check this tutorial on
 _Note: Queues are automatically generated. However you can also go to the 'Broker --> Queues' page and create the queues manually._
 
 
-## Step 6: Test the flow
+## Step 5: Test the flow
 
 * Go to Broker --> Queues --> TestQ1 --> Send.
 * Paste the following XML: 
@@ -107,7 +96,7 @@ _Note: Queues are automatically generated. However you can also go to the 'Broke
 
 ![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorial6/SendMessage.JPG)
 
-* Send the xml (Actions --> Send and Return).
+* Send the XML (Actions --> Send and Return).
 
 Result are three files on TestQ2 (The Queues page is refreshed every 5 seconds). Browse the queue to see the individual messages.
 
