@@ -65,7 +65,7 @@ The username/password are the default one. You can change them when editing the 
 
 ![CreateService](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/CreateService.JPG)
 
-* Change the component of the _SINK_ endpoint to "sjms".
+* Change the component of the _SINK_ step to "sjms".
 * Change the path to "TestQ2".
 * Add the same connection: "EmbeddedBroker" (This is selectable of add the connection).
 
