@@ -13,7 +13,7 @@ ActiveMQ  has two variants, namely _Classic_ and _Artemis_. When Artemis reaches
 * Give the broker the name "TestBroker".
 * Leave all other options default
 
-![CreateBroker](https://github.com/assimbly/documentation/blob/master/tutorial3/CreateBroker.JPG)
+![CreateBroker](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial3/CreateBroker.JPG)
 
 * Add the following queues to the configuration file. Best to place it at the end of the XML, just above ```</core>```.
 
@@ -42,7 +42,7 @@ _Tip: Click on the ActiveMQ or Assimbly logo to go to the online documentation._
 * Go to the flows page.
 * Like in tutorial1 clone the 'TestFlow'.
 
-![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorial1/CloneFlow.jpg)
+![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial1/CloneFlow.jpg)
 
 ## Step 3: Configure the flow
 
@@ -66,7 +66,7 @@ Now create a new connection:
 
 The username/password are the default one. You can change them when editing the broker file.
 
-![CreateService](https://github.com/assimbly/documentation/blob/master/tutorial3/CreateService.JPG)
+![CreateService](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial3/CreateService.JPG)
 
 * Change the component of the _To endpoint_ to "sjms".
 * Change the path to "TestQ2".
@@ -95,7 +95,7 @@ After the changes you can save the flow
 
 * Choose Actions "Send and Return".
 
-![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorial3/SendMessageToQueue.JPG)
+![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial3/SendMessageToQueue.JPG)
 
 As a result the messages will be moved from "TestQ1" to "TestQ2". You can browse the "TestQ2" to see the content.
 
