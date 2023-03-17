@@ -10,7 +10,7 @@ In this tutorial you learn how to debug a flow. We start with the flow we create
 
 * The cloned flow is completely configured, but the name of the flow is still empty. Give it the name: 'DebugFlow'.
 
-We also change the 'to' endpoint to force an error:
+We also change the 'sink' step to force an error:
 
 * Set the directory to ```C:\messages\out2``` (_this directory must _not_ exist_).
 * Set the options 'Directory Must Exist to _true_ and 'Auto Create' to _false_.
@@ -31,13 +31,7 @@ You'll notice that an alert appears. When hovering the alert you get more inform
 
 ![FlowAlert](https://github.com/assimbly/documentation/blob/master/tutorial1/FlowAlert.JPG)
 
-* Now you can check your logs (either in the terminal or in the [log file](https://github.com/assimbly/gateway/wiki/Logging)). There you find:
-
-1. The logged incoming message including headers.
-2. The flow route
-3. The stack trace
-
-### Example log
+* Now you can check your logs (either in the terminal or in the [log file](https://github.com/assimbly/gateway/wiki/Logging)):
 
 ```
 2020-04-24 19:04:27.763 ERROR 5508 --- [ #7 - Multicast] o.a.connector.routes.DefaultRoute        : Failed delivery for (MessageId: ID-win81-1587738992721-0-5 on ExchangeId: ID-win81-1587738992721-0-5). Exhausted after delivery attempt: 1 caught: org.apache.camel.component.file.GenericFileOperationFailedException: Cannot store file: C:\messages\out2\sample.txt. Handled by DeadLetterChannel: [file://C:%5Cmessages%5Cerror]
