@@ -12,8 +12,8 @@ In this tutorial you learn how to debug a flow. We start with the flow we create
 
 We also change the 'SINK' step to force an error:
 
-* Set the directory to "_C:\messages\out2_" (_this directory must _not_ exist_).
-* Set the options "_Directory Must Exist_" to "true_" and "_Auto Create_" to "_false_".
+* Set the path to "_C:\messages\out2_". (this directory must _not_ exist).
+* Set the options "_Directory Must Exist_" to "_true_" and "_Auto Create_" to "_false_".
 
 ![SetToEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial1/SetToEndpoint.JPG)
 
