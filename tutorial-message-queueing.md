@@ -10,7 +10,7 @@ ActiveMQ  has two types of brokers, namely _Classic_ and _Artemis_. Both variant
 
 * Go to Broker --> Manage.
 * Click on "Create Broker".
-* Give the broker the name "TestBroker".
+* Give the broker the name "_TestBroker_".
 * Leave all other options default
 
 ![CreateBroker](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/CreateBroker.JPG)
@@ -44,9 +44,9 @@ _Tip: Click on the ActiveMQ or Assimbly logo to go to the online documentation._
 
 ## Step 3: Configure the flow
 
-* Give the flow the name 'Queues'.
-* Change the component of the _Source_ step to "sjms".
-* Change the path to "TestQ1".
+* Give the flow the name '_Queues_'.
+* Change the component of the _Source_ step to "_sjms_".
+* Change the path to "_TestQ1_".
 
 ![SJMSEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/SJMSEndpoint.jpg)
 
@@ -65,9 +65,9 @@ The username/password are the default one. You can change them when editing the 
 
 ![CreateService](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/CreateService.JPG)
 
-* Change the component of the _SINK_ step to "sjms".
-* Change the path to "TestQ2".
-* Add the same connection: "EmbeddedBroker" (This is selectable of add the connection).
+* Change the component of the _SINK_ step to "_sjms_".
+* Change the path to "_TestQ2_".
+* Add the same connection: "_EmbeddedBroker_" (This is selectable of add the connection).
 
 After the changes you can save the flow
 
