@@ -117,7 +117,7 @@ In the last step of this tutorial we will force an error on startup.
 
 You'll notice that the 'DebugFlow' flow doesn't start. This is because the other flow already listens to the same directory and this is not allowed. Click on the flow name to see a detailed error message.
 
-![FlowStartError](https://github.com/assimbly/documentation/blob/master/tutorial1/FlowStartError.JPG)
+![FlowStartError](https://github.com/assimbly/documentation/blob/master/tutorials/v3/tutorial1/FlowStartError.JPG)
 
 Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-v3-request-reply) with an example of a request/reply flow.
 
