@@ -13,12 +13,11 @@ ActiveMQ  has two types of brokers, namely _Classic_ and _Artemis_. Both variant
 * Give the broker the name "TestBroker".
 * Leave all other options default
 
-![CreateBroker](https://github.com/assimbly/documentation/blob/master/tutorial3/CreateBroker.JPG)
+![CreateBroker](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/CreateBroker.JPG)
 
-* Add the following queues to the configuration file. Best to place it at the end of the XML, just above ```</core>```.
+* Add the following queues to the configuration file. Best to place it at the end of the XML, just above ```</addresses>```.
 
 ```xml
-        <addresses>
            <address name="TestQ1">
               <anycast>
                  <queue name="TestQ1"/>
@@ -29,7 +28,6 @@ ActiveMQ  has two types of brokers, namely _Classic_ and _Artemis_. Both variant
                  <queue name="TestQ2"/>
               </anycast>
            </address>           
-        </addresses>
 ```
 
 * Save the broker.
@@ -42,7 +40,7 @@ _Tip: Click on the ActiveMQ or Assimbly logo to go to the online documentation._
 * Go to the flows page.
 * Like in tutorial1 clone the 'TestFlow'.
 
-![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorial1/CloneFlow.jpg)
+![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial1/CloneFlow.jpg)
 
 ## Step 3: Configure the flow
 
@@ -50,7 +48,7 @@ _Tip: Click on the ActiveMQ or Assimbly logo to go to the online documentation._
 * Change the component of the _Source_ step to "sjms".
 * Change the path to "TestQ1".
 
-![SJMSEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/SJMSEndpoint.JPG)
+![SJMSEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/SJMSEndpoint.jpg)
 
 Now create a new connection:
 
@@ -67,7 +65,7 @@ The username/password are the default one. You can change them when editing the 
 
 ![CreateService](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/CreateService.JPG)
 
-* Change the component of the _SIN_ endpont to "sjms".
+* Change the component of the _SINK_ endpoint to "sjms".
 * Change the path to "TestQ2".
 * Add the same connection: "EmbeddedBroker" (This is selectable of add the connection).
 
