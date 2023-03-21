@@ -8,8 +8,8 @@ Name of the cookie
 
 | Name               | Description                                                                              | Default         | Type           |
 |--------------------|------------------------------------------------------------------------------------------|-----------------|----------------|
-| maximumrequestcount| The maximum number of messages to throttle per request.                                  | org.assimbly    | int            |
-| timeperiod         | Sets the time period in milliseconds during which the maximum request count is valid for.|                 | int            |
+| maximumRequestCount| The maximum number of messages to throttle per request.                                  | org.assimbly    | int            |
+| timePeriod         | Sets the time period in milliseconds during which the maximum request count is valid for.|                 | int            |
 | asyncDelayed       | Enables asynchronous delay which means the thread will not block while delaying.         | true            | boolean        |
 | rejectExecution    | Whether or not throttler throws the ThrottlerRejectedExecutionException when the exchange exceeds the request limit Is by default | false           | boolean|
 
