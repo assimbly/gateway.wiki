@@ -17,7 +17,7 @@
 * [Connectors](https://github.com/assimbly/gateway/wiki/Connector)
 * [Routes](https://github.com/assimbly/gateway/wiki/Route)
 -----------------
-* [Components](https://github.com/assimbly/gateway/wiki/components)
+* [Steps](https://github.com/assimbly/gateway/wiki/components)
 * [Headers](https://github.com/assimbly/gateway/wiki/headers)
 * [Connections](https://github.com/assimbly/gateway/wiki/connections)
 
