@@ -1,4 +1,4 @@
-Removes a cookie.
+Removes a browser cookie.
 
 ## Path
 
