@@ -52,7 +52,6 @@ _Tip: Click on the ActiveMQ or Assimbly logo to go to the online documentation._
 
 Now create a new connection:
 
-* Click on the 'Add' button and choose 'Connection'.
 * Click on the '+' button of Connection.
 * Give the connection the name 'EmbeddedBroker'.
 	* URL=tcp://localhost:61616 
@@ -67,7 +66,7 @@ The username/password are the default one. You can change them when editing the 
 
 * Change the component of the _SINK_ step to "_sjms_".
 * Change the path to "_TestQ2_".
-* Add the same connection: "_EmbeddedBroker_" (This is selectable of add the connection).
+* Select the same connection: "_EmbeddedBroker_".
 
 After the changes you can save the flow
 
