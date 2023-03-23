@@ -43,4 +43,4 @@ GET, POST or PUT actions can be used to host a REST endpoint (as a server) or ca
 
 -------------
 
-[next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-simple-route) to create simple route.
+[next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-simple-route) to create a simple Camel route.
