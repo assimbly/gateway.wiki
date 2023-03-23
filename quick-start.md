@@ -41,6 +41,9 @@ After start you should see something like this:
 
 ![FirstStart](https://github.com/assimbly/documentation/blob/master/Terminal_Start.JPG)
 
+
+### Login
+
 The gateway can be reached at the following URL:
 
 [http://localhost:8080](http://localhost:8080)
@@ -78,13 +81,12 @@ or on Linux/Mac:
 
 In the "in" create a file `test.txt`
 
-2. In Assimbly click on the Actions buttons and "Create connector" in the flows page. Give the flow the name "TestFlow".
+2. In Assimbly click on the **Actions** buttons and choose "Create flow". Give the flow the name "_TestFlow_".
 
 3. Create from, to and error endpoints. All you need to do is choose the File component and add the directories in the path field like in the following picture:
 
 ![File Component](https://github.com/assimbly/documentation/blob/master/File_Endpoint.JPG)
 
-_Tip: Use the Enter key after filling a path value. Alternative use the context editor (blue pencil button) to change context values._
 
 4. As last step 'Save' the flow. This brings you back to the main page. The new flow should be listed. 
 
