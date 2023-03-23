@@ -21,7 +21,7 @@ We start with the flow created in the [Quick Start](https://github.com/assimbly/
 * Choose "Add" --> "Action." from the already configured _Action_.
 * Set the component of the _Action_ to "http".
 * Set the path to "www.dneonline.com/calculator.asmx".
-* Set the URI option _Http Method_ to "POST".
+* Set the option _Http Method_ to "POST".
 
 ![HTTPEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial2/HTTPEndpoint.JPG)
 
