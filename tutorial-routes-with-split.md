@@ -1,6 +1,11 @@
 In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-simple-route) we created a simple route. In this tutorial you learn how to create multiple routes with queues and a split.
 
-## Step 1: Configure the inbound route
+## Step 1: Create a route
+
+* On the flows page click on "Actions" button and then "Create route".
+* Give the flow the name: "ComplexRoute".
+
+## Step 2: Configure the inbound route
 
 * On the first route step, create a "New route" (Blue button).
 * Name the route "InboundXML".
@@ -21,7 +26,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 _Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorials/v4/tutorial-message-queueing) if the connection isn't selectable._
 
 
-## Step 2: Configure the split route
+## Step 3: Configure the split route
 
 * Choose "_Add_" --> "_Route_" .
 * On the new steps choose "New route" (Blue button).
@@ -39,7 +44,7 @@ _Note: The connection was created in an earlier tutorial. Check this tutorial on
 ``` 
 * Save the route.
 
-## Step 3: Configure the outbound route
+## Step 4: Configure the outbound route
 
 * Choose "_Add_" --> "_Route_" 
 * On the new step create a "New route" (Blue button). 
@@ -67,7 +72,7 @@ _Note: The connection was created in an earlier tutorial. Check this tutorial on
 ## Step 4: Start flow and broker
 
 * Make sure the broker is running (Go to Broker --> Manage to check if the broker is started).
-* Start the flow "FlowWithSplit" on the Flows manage page.
+* Start the flow "ComplexRoute" on the Flows manage page.
 
 _Note: Queues are automatically generated. However you can also go to the 'Broker --> Queues' page and create the queues manually._
 
