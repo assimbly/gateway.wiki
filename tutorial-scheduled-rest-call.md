@@ -29,16 +29,16 @@ After the changes you can save the flow.
 ## Step 3: Test the flow
 
 * Start the flow 'REST'
-* Check the folder "C:/messages/reply" (after 60 seconds a file with content should appear on disk)
+* Check the folder "C:/messages/out" (after 60 seconds a file with content should appear on disk)
 
 _Tip: Check the log file to see what's happening on the background. Administration --> Log viewer._
 
 [More on logs files](https://github.com/assimbly/gateway/wiki/Logging).
 
 
-### Explanation on GET Step
+### Explanation on the GET Step
 
-REST Action, like GET, POST or PUT can be used to host a REST endpoint (as a server) or call a REST Endpoint (as a client). More info you can find on the [REST Component](https://github.com/assimbly/gateway/wiki/component-rest) page.
+GET, POST or PUT actions can be used to host a REST endpoint (as a server) or call a REST Endpoint (as a client). More info you can find on the [REST Component](https://github.com/assimbly/gateway/wiki/component-rest) page.
 
 
 -------------
