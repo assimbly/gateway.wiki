@@ -119,7 +119,7 @@ There you can add the integrationId (1 by default), the collectorId and the conf
 	],
 	"stores": [
 		{
-			"type": "file"
+			"type": "file",
 			"uri": "C:\path\to\my.log"
 		}
 	],
@@ -148,8 +148,8 @@ There you can add the integrationId (1 by default), the collectorId and the conf
 		},
 		{
 			"type": "elastic",
-                        "uri": "http://localhost:9200/transactions/_doc"
-			"expiryInHours": "8",
+                        "uri": "http://localhost:9200/transactions/_doc",
+			"expiryInHours": "8"
 		}
 	],
 	"filters": [
