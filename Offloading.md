@@ -160,3 +160,86 @@ There you can add the integrationId (1 by default), the collectorId and the conf
 	]
 }
 ```
+
+### Multiple configuration add once
+
+It's also possible to set multiple configurations at once using the following endpoint:
+
+_/api/integration/{integrationId}/collectors/add_
+
+#### Example configuration for multiple collectors
+
+```json
+[{
+	"id": "1",
+	"type": "log",
+	"events": [
+		"org.assimbly",
+		"org.apache.camel"
+	],
+	"stores": [
+		{
+			"type": "file",
+			"uri": "C:/messages/events/logs-events.log"
+		}
+	],
+	"filters": [
+		{
+			"filter": "flowid=1"
+		}
+	]
+},
+{
+	"id": "2",
+	"type": "step",
+	"events": [
+		"RouteAdded",
+		"RouteStarting",
+		"RouteStopped",
+		"RouteStopping"
+	],
+	"stores": [
+		{
+			"type": "file",
+			"uri": "C:/messages/events/step-events.log"
+		}
+	],
+	"filters": [
+		{
+			"id": "1",
+			"filter": "1-1"
+		},
+		{
+			"id": "1",
+			"filter": "1-2"
+		}
+	]
+},
+{
+	"id": "3",
+	"type": "message",
+	"events": [
+		"ExchangeCompleted",
+		"ExchangeCreated",
+		"ExchangeFailed",
+		"ExchangeFailure",
+		"ExchangeFailureHandled",
+		"ExchangeFailureHandling",
+		"ExchangeRedelivery",
+		"ExchangeSending",
+		"ExchangeSent"
+	],
+	"stores": [
+		{
+			"type": "file",
+			"uri": "C:/messages/events/message-events.log"
+		}
+	],
+	"filters": [
+		{
+			"id": "1",
+			"filter": "1-1"
+		}
+	]	
+}]	
+```
