@@ -161,6 +161,13 @@ There you can add the integrationId (1 by default), the collectorId and the conf
 }
 ```
 
+### Remove collector configuration
+
+A collector can be removed (stop collecting) be calling the following endpoint
+
+DELETE `/api/integration/{integrationId}/collector/{collectorId}/remove`
+
+
 ### Multiple configuration add once
 
 It's also possible to set multiple configurations at once using the following endpoint:
