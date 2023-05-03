@@ -11,7 +11,7 @@
 * [Development](https://github.com/assimbly/gateway/wiki/development)
 * [Deployment](https://github.com/assimbly/gateway/wiki/deployment)
 * [Development Workflow](https://github.com/assimbly/gateway/wiki/development-workflow)
-* [New Release Workflow](https://github.com/assimbly/gateway/wiki/new-release-workflow)
+* [New Release Workflow](https://github.com/assimbly/gateway/wiki/release-workflow)
 -----------------
 * [Brokers](https://github.com/assimbly/gateway/wiki/Broker)
 * [Connectors](https://github.com/assimbly/gateway/wiki/Connector)
