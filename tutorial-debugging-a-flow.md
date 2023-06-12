@@ -94,7 +94,7 @@ In the last step of this tutorial we will force an error on startup.
 * Stop the 'DebugFlow' flow and start the 'TestFlow'
 * Now start the 'DebugFlow' flow again.
 
-You'll notice that the 'DebugFlow' flow doesn't start. This is because the other flow already listens to the same directory and this is not allowed. Click on the flow name to see a detailed error message.
+You'll notice that the 'DebugFlow' flow doesn't start (at least on Windows, some other operatings systems allow this). This is because the other flow already listens to the same directory and this is not allowed. Click on the flow name to see a detailed error message.
 
 ![FlowStartError](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial1/FlowStartError.JPG)
 
