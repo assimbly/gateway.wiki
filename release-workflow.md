@@ -1,50 +1,42 @@
 
 This guide shows how to release Assimbly.
 
-## Updating the release version number
+## 1. Creating a new release
 
-Before working on a new milestone, we need to update the version number. (In the future this step will be automated).
+When releasing a new version, we use GitHub Actions to automate the release tasks. For all the actions to work properly, you need to follow the following steps:
 
-### Manual update
+- Go to issues tab and create a "New Issue".
+  - Give the issue a title like "Release 4.0.3".
+  - Add the correct release label:
 
-The release number is the same for the base, runtime, and gateway repository.
+      * Major: For major releases like 1.0.0
+      * Minor: For minor releases like 1.1.0 
+      * Patch: For patch releases like 1.1.1
+  
+  - Add the milestone (in our case 4.0.3).
 
-1. Create an issue for each repository.
-2. Check out the issue branch locally.
-3. Run the the "updateRelease" script:
+This will automatically trigger the GitHub Action "Start release". You can check the progress under the "Actions". This action automatically updates all develop branches (Gateway, Runtime, Base, Custom-Components) to the new milestone. In our example, all develop branches gets the release number "4.0.3-SNAPSHOT".
 
-`updateRelease 1.2.0` 
+## 2. Development
 
-The script can be found in the bin directory of each project. After the update developers can use the normal [Development Workflow](https://github.com/assimbly/gateway/wiki/development-workflow).
+After the release is started, you can normally work on issues. Just create an issue (or use an already created one) and attach a pull request to it. When finished, the pull request is merged with develop.
 
-## Release Workflow
+Every night, a daily snapshot is created for the milestone in development. This means all snapshot packages are updated for every repository including Docker images.
 
-When releasing a new version, we use some GitHub Actions to automate some tasks. For all the actions to work properly, you need to follow the steps in the diagram below:
+## 3. Release a new version
 
-![Workflow Diagram](https://github.com/assimbly/documentation/blob/master/new-release-tutorial/new-release-diagram.png)
+When the development for a release is finished then you can release it officially. All you need to do is to close the release ticket.
 
-## Step-by-step example
+On closing of the ticket a GitHub Action (Finish release) is started that:
 
-1. Open a new Pull Request
+1. Creates a branch from the develop branch and removes SNAPSHOT from the version number. The new branch has the name of the milestone.
+2. Merge the new milestone branch into 'main'.
+3. Build from 'main' all packages (jar files and docker images) for all related repositories.
+4. Create the draft release notes.
 
-When everything is set up for a new release, open a PR from the development branch (develop) to the production branch (master). This can be done to either navigate to the pull requests page or by clicking on the “x commits ahead” from the develop branch.
-
-![Step 1](https://github.com/assimbly/documentation/blob/master/new-release-tutorial/Step1.png)
-
-2. Add the correct release label:
-
-      * Major: adds 1.0.0 to the latest release tag
-      * Minor: adds 0.1.0 to the latest release tag
-      * Patch: adds 0.0.1 to the latest release tag
-
-On the newly created PR add the corresponding release labels and also a reviewer. (In this specific example there was no one to add as a reviewer, since it’s a personal repo, so I merged it without a review).
-
-![Step 2](https://github.com/assimbly/documentation/blob/master/new-release-tutorial/Step2.png)
+You can check the progress under the tab "Actions" where the action "Finish release" will run. When this GitHub Action workflow is finished, you will see the new release at [releases](https://github.com/assimbly/gateway/releases) on the Gateway repository. There you can publish the release.
 
 
-3. Merge the PR
 
-When the PR is reviewed and ready, the reviewer should merge it. This will trigger the release draft action and draft new release notes. As you can see in the picture below, the changes added following the [Development Workflow](https://github.com/assimbly/gateway/wiki/development-workflow), appear on the release notes grouped. And you can also see that the release label added 0.1.0 to the latest release which was 1.0.0.
 
-![Step 3](https://github.com/assimbly/documentation/blob/master/new-release-tutorial/Step3.png)
-![Step 3.1](https://github.com/assimbly/documentation/blob/master/new-release-tutorial/Step3.1.png)
+
