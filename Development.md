@@ -186,7 +186,7 @@ To launch your application's tests, run:
 
 There are various scripts to build and release Assimbly:
 
-[Release guide](https://github.com/assimbly/gateway/wiki/release-guide).
+[Release guide](https://github.com/assimbly/gateway/wiki/release-workflow).
 
 ## Using Docker to simplify development (optional)
 
