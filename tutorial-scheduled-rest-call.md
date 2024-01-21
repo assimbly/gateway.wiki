@@ -15,7 +15,7 @@ In this tutorial you learn how to create a request/reply flow calling a REST API
 
 This means the connector will run every 60 seconds. Triggering the _Source_ step.
 
-![SchedulerEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial4/SchedulerEndpoint.JPG)
+![SchedulerEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial4/SchedulerEndpoint2.JPG)
 
 * Choose _Add_ --> _Action_ from the _Source_ step.
 * Set the component of the _ACTION_ step to "_get_".
