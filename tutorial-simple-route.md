@@ -2,7 +2,7 @@ In this tutorial, you learn how to create a [Camel route](https://camel.apache.o
 
 ## Step 1: Create a route
 
-* On the flows page click on "Actions" button and then "Create route".
+* On the flows page click on "Actions menu" button and then "New route".
 * Give the flow the name: "SimpleRoute".
 
 ## Step 2: Configure a route
@@ -43,9 +43,9 @@ In this tutorial, you learn how to create a [Camel route](https://camel.apache.o
 </names>
 ``` 
 
-Result is the file is moving from the in to the out directory.
+The result is that the file is moved from the in directory to the out directory.
 
 -------------
 
-Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-routes-with-split) with an example of more complex route.
+Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-routes-with-split) with an example of a more complex route.
 
