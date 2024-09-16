@@ -12,25 +12,26 @@ Get the latest [Assimbly release](https://github.com/assimbly/gateway/releases).
 
 ### Java
 
-The standalone version only needs [Java](https://adoptium.net/) (Version 11). The version of a Java can be checked with the command: 
+The standalone version only needs [Java](https://adoptium.net/) (Version 21). The version of a Java can be checked with the command: 
 
 `java -version`
 
 If you see something like:
 
 ```
-openjdk version "11.0.9.1" 2020-11-04
-OpenJDK Runtime Environment AdoptOpenJDK (build 11.0.9.1+1)
-OpenJDK 64-Bit Server VM AdoptOpenJDK (build 11.0.9.1+1, mixed mode)
+java version "21" 2023-09-19
+Java(TM) SE Runtime Environment (build 21+35-3456)
+Java HotSpot(TM) 64-Bit Server VM (build 21+35-3456, mixed mode, sharing)
 ```
 
-You are good to go. Otherwise, download Java (OpenJDK) at https://adoptium.net/.
+You are good to go. Otherwise, download Java at [https://adoptium.net](https://adoptium.net/).
 
+**Note:** Assimbly 4.x also support Java 11+
 
 ## Run Assimbly
 
 * Open a terminal.
-* CD to the directory which contains "gateway-[version].jar" (for example: cd C:\users\user\Download).
+* CD to the directory which contains “gateway-[version].jar” (for example: cd C:\users\user\Download).
 * Start the application:
 
 `java -jar gateway-[version].jar`
@@ -41,9 +42,6 @@ After start you should see something like this:
 
 ![FirstStart](https://github.com/assimbly/documentation/blob/master/Terminal_Start.JPG)
 
-
-### Login
-
 The gateway can be reached at the following URL:
 
 [http://localhost:8080](http://localhost:8080)
@@ -52,17 +50,15 @@ To use another port:
 
 ```java -Dserver.port=8888 -jar gateway-[version].jar```
 
-When Assimbly is started it prints the url where it's running. The terminal needs to stay open to keep the appliction running.
-
-
-At the first login you can use username/password: admin/admin
-
+The terminal needs to stay open to keep the application running.
 
 ## First flow
 
-After login you can immediately create a new flow. A basic example is to create a connector that picks up files from one directory and drops the files in another directory. 
+At first login, you can use username/password: admin/admin
 
-1. First create three directories on your local computer. For example on Windows:
+Now we will create a new flow. This flow picks up files from one directory and drops the files into another directory. 
+
+1. First create three directories on your local computer. For example, on Windows:
 
 ```
                 C:\messages\in
@@ -79,22 +75,23 @@ or on Linux/Mac:
 ```
 
 
-In the "in" create a file `test.txt`
+In the “in” folder create a file `test.txt`
 
-2. In Assimbly click on the **Actions** buttons and choose "Create flow". Give the flow the name "_TestFlow_".
+2. In Assimbly click on the **Menu** button and choose “New flow”. Name the flow “_TestFlow_”.
 
-3. Create from, to and error endpoints. All you need to do is choose the File component and add the directories in the path field like in the following picture:
+3. Create from, to, and error endpoints. All you need to do is select the **File** component and add the directories to the path field as shown in the following image:
 
 ![File Component](https://github.com/assimbly/documentation/blob/master/File_Endpoint.JPG)
 
-
-4. As last step 'Save' the flow. This brings you back to the main page. The new flow should be listed. 
+4. As the last step, 'Save' the flow. This will bring you back to the main page. Your new flow should be listed there. 
 
 ## Run and Test
 
-1. Click on the start button to start the flow. If the flow turns green, the flow is started.
+1. Click on the start button to run the flow. If the flow turns green, the flow is started.
 
-2. Messages in the "in" directory are now picked up by the from endpoint and should appear in the "out" directory. In case anything goes wrong, messages are sent to the error endpoint (In this example the 'C:\messages\error' directory).
+![QuickStart_FlowStarted](https://github.com/assimbly/documentation/blob/master/QuickStart_FlowStarted.JPG)
+
+2. Messages in the “in” directory are now picked up by the _from_ endpoint and should appear in the “out” directory. In case anything goes wrong, messages are sent to the error endpoint (In this example, the 'C:\messages\error' directory).
 
 ## Next step
 
