@@ -2,12 +2,12 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 
 ## Step 1: Create a route
 
-* On the flows page click on "Actions" button and then "Create route".
+* On the flows page click on "Actions Menu" button and then "New route".
 * Give the flow the name: "ComplexRoute".
 
 ## Step 2: Configure the inbound route
 
-* On the first route step, create a "New route" (Blue button).
+* On the first route step, create a "New route" (Plus button).
 * Name the route "InboundXML".
 * Add the following XML in the XML Editor:
 
@@ -29,7 +29,7 @@ _Note: The connection was created in an earlier tutorial. Check this tutorial on
 ## Step 3: Configure the split route
 
 * Choose "_Add_" --> "_Route_" .
-* On the new steps choose "New route" (Blue button).
+* On the new step select "New route" (Plus button).
 * Name the route "SplitXML".
 * Add the following XML in the XML Editor:
 
@@ -42,12 +42,11 @@ _Note: The connection was created in an earlier tutorial. Check this tutorial on
     </split>
 </route>
 ``` 
-* Save the route.
 
 ## Step 4: Configure the outbound route
 
 * Choose "_Add_" --> "_Route_" 
-* On the new step create a "New route" (Blue button). 
+* On the new step create a "New route" (Plus button). 
 * Name the route "OutboundXML".
 * Add the following XML in the XML Editor:
 
@@ -74,7 +73,7 @@ _Note: The connection was created in an earlier tutorial. Check this tutorial on
 * Make sure the broker is running (Go to Broker --> Manage to check if the broker is started).
 * Start the flow "ComplexRoute" on the Flows manage page.
 
-_Note: Queues are automatically generated. However you can also go to the 'Broker --> Queues' page and create the queues manually._
+_Note: Queues are automatically generated. However, you can also go to the 'Broker --> Queues' page and create the queues manually._
 
 
 ## Step 5: Test the flow
@@ -110,5 +109,5 @@ Result are three files on TestQ2 (The Queues page is refreshed every 5 seconds).
 
 -------------
 
-You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-alternative-ways-running-flows) to find out how to run flows in alternative ways (outside using the user interface which we done so far).
+You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-alternative-ways-running-flows) to find out how to run flows in alternative ways (outside using the user interface, which we have done so far).
 
