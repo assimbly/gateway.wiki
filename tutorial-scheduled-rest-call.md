@@ -10,7 +10,7 @@ In this tutorial you learn how to create a request/reply flow calling a REST API
 
 * Give the flow the name 'REST'.
 * Set the component of the _SOURCE_ step to "_scheduler_".
-* Set the path to "foo".
+* Set the path to "foo". (foo is the name of the scheduler, but it can be any name).
 * Set the URI option "Delay" to "60000".
 
 This means the connector will run every 60 seconds. Triggering the _Source_ step.
