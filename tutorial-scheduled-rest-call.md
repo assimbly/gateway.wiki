@@ -19,8 +19,8 @@ This means the connector will run every 60 seconds. Triggering the _Source_ step
 
 * Choose _Add_ --> _Action_ from the _Source_ step.
 * Set the component of the _ACTION_ step to "_get_".
-* Set the path to "_api/v1/employees_".
-* Set the option "_Host_" to "_http://dummy.restapiexample.com_".
+* Set the path to "_get_".
+* Set the option "_Host_" to "_http://httpbin.org_".
 
 ![RestEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial4/RESTEndpoint.JPG)
 
