@@ -41,4 +41,4 @@ On the Gateway repo, go to (GitHub) Actions and run:
 
 _Release for all repositories_
 
-This will create the jar files and docker images
+Use 'main' as the branch. This will create the jar files and docker images
