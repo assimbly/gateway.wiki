@@ -58,6 +58,7 @@ Now create a new connection:
 	* Username=admin
 	* Password=admin
 * Choose as JMS Provider: "ActiveMQ Artemis".
+* Choose as Pooled: "true".
 * Save the connection
 
 The username/password are the default one. You can change them when editing the broker file.
