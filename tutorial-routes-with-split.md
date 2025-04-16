@@ -1,8 +1,8 @@
-In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-simple-route) we created a simple route. In this tutorial you learn how to create multiple routes with queues and a split.
+In the [previous tutorial](https://github.com/assimbly/gateway/wiki/tutorial-simple-route) we created a simple route. In this tutorial, you learn how to create multiple routes with queues and a split.
 
 ## Step 1: Create a route
 
-* On the flows page click on "Actions Menu" button and then "New route".
+* On the flows page, click on "Actions Menu" button and then "New route".
 * Give the flow the name: "ComplexRoute".
 
 ## Step 2: Configure the inbound route
@@ -13,7 +13,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 
 ```xml
 <route>
-    <from uri="sjms:TestQ1"/>
+    <from uri="sjms:TestQ1?connectionFactory=#bean:1234"/>
     <log message="Message received"/>
     <to uri="direct:split"/>
 </route>
@@ -24,7 +24,7 @@ In the [previous tuturial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 * Select connection "EmbeddedBroker"
 
 _Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorials/v4/tutorial-message-queueing) if the connection isn't selectable._
-
+_Note 2: The connection has an id. In our example, it's 1234. **Update the id with the correct id!**
 
 ## Step 3: Configure the split route
 
@@ -54,7 +54,7 @@ _Note: The connection was created in an earlier tutorial. Check this tutorial on
 <route>
     <from uri="direct:outbound"/>
     <log message="Outbound XML"/>
-    <to uri="sjms:TestQ2"/>
+    <to uri="sjms:TestQ2?connectionFactory=#bean:1234"/>
 </route>
 ``` 
 * Save the route.
@@ -63,6 +63,7 @@ _Note: The connection was created in an earlier tutorial. Check this tutorial on
 * Select connection "EmbeddedBroker"
 
 _Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) if the connection isn't selectable._
+_Note 2: The connection has an id. In our example it's 1234. **Update the id with the correct id!**
 
 
 * Save the flow.
