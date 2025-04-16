@@ -90,7 +90,7 @@ After the changes, save the flow
 </soapenv:Envelope>
 ```
 
-* Choose Actions "Send and Return".
+* Choose "Send".
 
 ![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/SendMessageToQueue.JPG)
 
