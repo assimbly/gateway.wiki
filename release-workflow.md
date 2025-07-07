@@ -5,7 +5,7 @@ This guide shows how to release Assimbly.
 
 On the Gateway repo, go to (GitHub) Actions and run:
 
-_Update version for all versions_
+_Update version for all repositories_
 
 Set the milestone to new snapshot version, for example:
 
