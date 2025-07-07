@@ -23,7 +23,7 @@ Develop like normally
 
 On the Gateway repo, go to (GitHub) Actions and run:
 
-_Update version for all versions_
+_Update version for all repositories_
 
 Set the milestone for version, for example:
 
