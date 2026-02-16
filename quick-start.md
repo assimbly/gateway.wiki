@@ -44,7 +44,7 @@ After start you should see something like this:
 
 The gateway can be reached at the following URL:
 
-[http://localhost:8080](http://localhost:8080)
+[http://localhost:8088](http://localhost:8088)
 
 To use another port: 
 
