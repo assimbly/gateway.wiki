@@ -1,6 +1,11 @@
-In this tutorial you learn how to create a request/reply flow calling a REST API through a scheduler. We start with the flow created in the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start).
+In this tutorial you learn how to create a request/reply flow calling a REST API through a scheduler. We want to get the information
+of this URL:
+
+http://httpbin.org/get
 
 ## Step 1: Clone flow
+
+We start with the flow created in the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start).
 
 * Like in tutorial1 clone the 'TestFlow'.
 
@@ -19,7 +24,8 @@ This means the connector will run every 60 seconds. Triggering the _Source_ step
 
 * Choose _Add_ --> _Action_ from the _Source_ step.
 * Set the component of the _ACTION_ step to "_rest_".
-* Set the path to "_get_".
+* Set the path to "_/get_".
+* Set the option "_Method_" to "_get_".
 * Set the option "_Host_" to "_http://httpbin.org_".
 
 ![RestEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial4/RESTEndpoint.JPG)
