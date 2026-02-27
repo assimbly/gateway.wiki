@@ -26,7 +26,6 @@ Java HotSpot(TM) 64-Bit Server VM (build 21+35-3456, mixed mode, sharing)
 
 You are good to go. Otherwise, download Java at [https://adoptium.net](https://adoptium.net/).
 
-**Note:** Assimbly 4.x also support Java 11+
 
 ## Run Assimbly
 
