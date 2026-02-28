@@ -58,12 +58,13 @@ The connection was created in an earlier tutorial. Check this tutorial on [messa
     <to uri="sjms:TestQ2?connectionFactory=#bean:1234"/>
 </route>
 ``` 
+
+_Note: Update the connection ID again!*_
+
 * Save the route.
 
 * Choose "_Add_" --> "_Connection_" 
 * Select connection "EmbeddedBroker"
-
-_Note: Update the connection ID again!*_
 
 
 * Save the flow.
