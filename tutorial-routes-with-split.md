@@ -63,8 +63,7 @@ The connection was created in an earlier tutorial. Check this tutorial on [messa
 * Choose "_Add_" --> "_Connection_" 
 * Select connection "EmbeddedBroker"
 
-_Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorial-message-queueing) if the connection isn't selectable._
-_Note 2: The connection has an id. In our example it's 1234. **Update the id with the correct id!**_
+_Note: Update the connection ID again!*_
 
 
 * Save the flow.
