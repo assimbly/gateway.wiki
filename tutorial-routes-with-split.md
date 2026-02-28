@@ -23,8 +23,9 @@ In the [previous tutorial](https://github.com/assimbly/gateway/wiki/tutorial-sim
 * Choose "_Add_" --> "_Connection_" 
 * Select connection "EmbeddedBroker"
 
-_Note: The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorials/v4/tutorial-message-queueing) if the connection isn't selectable._
-_Note 2: The connection has an id. In our example, it's 1234. **Update the id with the correct id! (The id can be found to click to edit the connection: embeddedBroker)**_
+_Note: 
+
+The connection was created in an earlier tutorial. Check this tutorial on [message queueing](https://github.com/assimbly/gateway/wiki/tutorials/v4/tutorial-message-queueing) if the connection isn't selectable._The connection has an id. In our example, it's 1234. **Update the id with the correct id!** The id can be found to click to edit the connection: embeddedBroker._
 
 ## Step 3: Configure the split route
 
