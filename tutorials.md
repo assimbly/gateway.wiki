@@ -34,4 +34,4 @@
 
 ### OpenAPI
 
-* [Tutorial 10: Alternative ways to run a flow](https://github.com/assimbly/gateway/wiki/tutorial6-using-the-api)
+* [Tutorial 10: Using the API](https://github.com/assimbly/gateway/wiki/tutorial6-using-the-api)
