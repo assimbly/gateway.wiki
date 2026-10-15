@@ -23,7 +23,7 @@
 
 ### Broker
 
-* [Tutorial 5: Message Queueing](https://github.com/assimbly/gateway/wiki/tutorial5-create-a-new-broker)
+* [Tutorial 5: Create a new broker](https://github.com/assimbly/gateway/wiki/tutorial5-create-a-new-broker)
 * [Tutorial 6: Message Queueing](https://github.com/assimbly/gateway/wiki/tutorial6-message-queueing)
 
 ### Camel Routes & Scripts
