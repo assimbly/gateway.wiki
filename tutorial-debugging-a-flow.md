@@ -4,7 +4,7 @@ In this tutorial you learn how to debug a flow. We start with the flow we create
 
 * On the flows page click the 'clone' icon to clone the 'TestFlow'.
 
-![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial1/CloneFlow.jpg)
+![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorials/v5/tutorial1/CloneFlow.jpg)
 
 ## Step 2: Configure the flow
 
@@ -15,7 +15,7 @@ We also change the 'SINK' step to force an error:
 * Set the path to "_C:\messages\out2_". (this directory must _not_ exist).
 * Set the options "_Directory Must Exist_" to "_true_" and "_Auto Create_" to "_false_".
 
-![SetToEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial1/SetToEndpoint.JPG)
+![SetToEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v5/tutorial1/SetToEndpoint.JPG)
 
 * Save the flow.
 
@@ -108,7 +108,7 @@ In the last step of this tutorial we will force an error on startup.
 
 You'll notice that the 'DebugFlow' flow doesn't start (at least on Windows, some other operatings systems allow this). This is because the other flow already listens to the same directory and this is not allowed. Click on the flow name to see a detailed error message.
 
-![FlowStartError](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial1/FlowStartError.JPG)
+![FlowStartError](https://github.com/assimbly/documentation/blob/master/tutorials/v5/tutorial1/FlowStartError.JPG)
 
 Now you completed this tutorial. You can continue to the [next tutorial](https://github.com/assimbly/gateway/wiki/tutorial-request-reply) with an example of a request/reply flow.
 

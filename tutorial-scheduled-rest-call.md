@@ -9,7 +9,7 @@ We start with the flow created in the [Quick Start](https://github.com/assimbly/
 
 * Like in tutorial1 clone the 'TestFlow'.
 
-![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial1/CloneFlow.jpg)
+![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorials/v5/tutorial1/CloneFlow.jpg)
 
 ## Step 2: Configure the flow
 
@@ -20,7 +20,7 @@ We start with the flow created in the [Quick Start](https://github.com/assimbly/
 
 This means the connector will run every 60 seconds. Triggering the _Source_ step.
 
-![SchedulerEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial4/SchedulerEndpoint2.JPG)
+![SchedulerEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v5/tutorial4/SchedulerEndpoint2.JPG)
 
 * Choose _Add_ --> _Action_ from the _Source_ step.
 * Set the component of the _ACTION_ step to "_rest_".
@@ -28,7 +28,7 @@ This means the connector will run every 60 seconds. Triggering the _Source_ step
 * Set the option "_Method_" to "_get_".
 * Set the option "_Host_" to "_http://httpbin.org_".
 
-![RestEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial4/RESTEndpoint.JPG)
+![RestEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v5/tutorial4/RESTEndpoint.JPG)
 
 After the changes you can save the flow.
 

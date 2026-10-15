@@ -100,13 +100,13 @@ _Note: Queues are automatically generated. However, you can also go to the 'Brok
 </names>
 ``` 
 
-![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial6/SendMessage.JPG)
+![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorials/v5/tutorial6/SendMessage.JPG)
 
 * Send the XML (Actions --> Send and Return).
 
 Result are three files on TestQ2 (The Queues page is refreshed every 5 seconds). Browse the queue to see the individual messages.
 
-![BrowseMessages](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial6/BrowseMessages.JPG)
+![BrowseMessages](https://github.com/assimbly/documentation/blob/master/tutorials/v5/tutorial6/BrowseMessages.JPG)
 
 
 -------------

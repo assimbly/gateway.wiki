@@ -13,7 +13,7 @@ ActiveMQ  has two types of brokers, namely _Classic_ and _Artemis_. Both variant
 * Give the broker the name "_TestBroker_".
 * Leave all other options as default.
 
-![CreateBroker](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/CreateBroker.JPG)
+![CreateBroker](https://github.com/assimbly/documentation/blob/master/tutorials/v5/tutorial3/CreateBroker.JPG)
 
 * Add the following queues to the configuration file. Best to place it at the end of the XML, just above ```</addresses>```.
 
@@ -40,7 +40,7 @@ _Tip: Click on the ActiveMQ or Assimbly logo to go to the online documentation._
 * Go to the flows page.
 * Like in tutorial1 clone the 'TestFlow'.
 
-![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial1/CloneFlow.jpg)
+![CloneFlow](https://github.com/assimbly/documentation/blob/master/tutorials/v5/tutorial1/CloneFlow.jpg)
 
 ## Step 3: Configure the flow
 
@@ -48,7 +48,7 @@ _Tip: Click on the ActiveMQ or Assimbly logo to go to the online documentation._
 * Change the component of the _Source_ step to "_sjms_".
 * Change the path to "_TestQ1_".
 
-![SJMSEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/SJMSEndpoint.jpg)
+![SJMSEndpoint](https://github.com/assimbly/documentation/blob/master/tutorials/v5/tutorial3/SJMSEndpoint.jpg)
 
 Now create a new connection:
 
@@ -63,7 +63,7 @@ Now create a new connection:
 
 The username/password are the default one. You can change them when editing the broker file.
 
-![CreateService](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/CreateService.JPG)
+![CreateService](https://github.com/assimbly/documentation/blob/master/tutorials/v5/tutorial3/CreateService.JPG)
 
 * Change the component of the _SINK_ step to "_sjms_".
 * Change the path to "_TestQ2_".
@@ -92,7 +92,7 @@ After the changes, save the flow
 
 * Choose "Send".
 
-![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorials/v4/tutorial3/SendMessageToQueue.JPG)
+![SendMessage](https://github.com/assimbly/documentation/blob/master/tutorials/v5/tutorial3/SendMessageToQueue.JPG)
 
 As a result the messages will be moved from "TestQ1" to "TestQ2". You can browse the "TestQ2" to see the content.
 
