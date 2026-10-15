@@ -30,7 +30,7 @@
 
 * [Tutorial 7: Create a simple route](https://github.com/assimbly/gateway/wiki/tutorial6-simple-route)
 * [Tutorial 8: A route with queues and a split](https://github.com/assimbly/gateway/wiki/tutorial6-routes-with-split)
-* [Tutorial 9: A route with queues and a split](https://github.com/assimbly/gateway/wiki/tutorial6-running-scripts)
+* [Tutorial 9: Running scripts](https://github.com/assimbly/gateway/wiki/tutorial6-running-scripts)
 
 ### OpenAPI
 
