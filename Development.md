@@ -8,25 +8,19 @@ The Assimbly tries to make Integration solutions. The project activity can be tr
 
 Assimbly uses three Github repositories: 
 
-**1. Base**
 
-The **base** contains all utils and common dependencies.
+**1. Runtime**
 
-https://github.com/assimbly/base
-
-**2. Runtime**
-
-The **Runtime** contains all integration logic. The main technologies of the modules are:
+The **Runtime** is where everything runs. The main technologies of the modules are:
 
 * Broker: Apache ActiveMQ
 * Integration Framework: Apache Camel
  
 https://github.com/assimbly/runtime 
 
-**3. Gateway**
+**2. Gateway**
 
 The **Gateway** contains the web application to manage and configure Assimbly integrations from the browser. 
-
 
 https://github.com/assimbly/gateway 
 
@@ -44,17 +38,17 @@ You can use any editor or IDE like Intellij, Eclipse or Visual Studio Code.
 
 Before you can build the project, you must install and configure the following prerequisites on your machine:
 
-1) [JDK 11](https://adoptium.net/)
+1) [JDK](https://adoptium.net/)
 2) [GIT](https://git-scm.com/downloads)
 3) [Maven](https://maven.apache.org/download.cgi)
 4) [NodeJS](https://nodejs.org/en/download/)
-5) [Jhipster](https://www.jhipster.tech/installation/) (optional)
+
 
 If you are on Windows you can also [download a Powershell script](https://github.com/assimbly/documentation/releases/download/1.0.0/setup_assimbly_dev_environment.ps1) (Powershell v5 or higher is needed). This script will download and install all prerequisites.
 
 # Java version
 
-Assimbly needs Java 11 as minimum
+Assimbly needs Java 25 as minimum
 
 _Note:_ To compile with with a specific JDK we have a toolchains.xml in our .m2 directory. (see also .bat and .sh as examples in the root directory of the Modules project). 
 
@@ -88,23 +82,6 @@ _Note:_ To compile with with a specific JDK we have a toolchains.xml in our .m2 
 ```
 
 # Building the project
-
-## Assimbly base
-
-Here are the steps to setup [Assimbly Base](https://github.com/assimbly/base)
-
-### git
-
-```
-git clone https://github.com/assimbly/base.git
-git fetch
-git checkout -t origin/develop
-```
-
-### maven
-
-```mvn clean install```
-
 
 ## Assimbly runtime
 
@@ -228,4 +205,4 @@ Now rebuild the gateway as well and test the component. Some components work out
 
 ## JHipster
 
-Assimbly gateway was generated using JHipster, you can find documentation and help at http://www.jhipster.tech.
+Assimbly gateway was originally generated using JHipster, you can find documentation and help at http://www.jhipster.tech.
