@@ -12,12 +12,5 @@
 * [Deployment](https://github.com/assimbly/gateway/wiki/deployment)
 * [Development Workflow](https://github.com/assimbly/gateway/wiki/development-workflow)
 * [Release Workflow](https://github.com/assimbly/gateway/wiki/release-workflow)
------------------
-* [Brokers](https://github.com/assimbly/gateway/wiki/Broker)
-* [Connectors](https://github.com/assimbly/gateway/wiki/Connector)
-* [Routes](https://github.com/assimbly/gateway/wiki/Route)
------------------
-* [Steps](https://github.com/assimbly/gateway/wiki/components)
-* [Headers](https://github.com/assimbly/gateway/wiki/headers)
-* [Connections](https://github.com/assimbly/gateway/wiki/connections)
+
 
