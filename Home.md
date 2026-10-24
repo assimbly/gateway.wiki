@@ -6,8 +6,11 @@ At this wiki, you can find information on [using](https://github.com/assimbly/ga
 
 Assimbly is an open source initiative to create modular integration modules which users can 'Assemble' together. Examples of modules are:
 
-* Integration
+* Flows
+* Camel Route
+* Scripts
 * Broker
+* APIs
 
 Assimbly builds on top of integration frameworks like Apache Camel and Apache ActiveMQ and adds APIs and web UI on top of them:
 
