@@ -61,13 +61,14 @@ Why it was made: [Background](https://github.com/assimbly/gateway/wiki/Rationale
 
 ## 3. Install and run
 
-You need **Java 25** or newer. Download `gateway-[version].jar` from [Releases](https://github.com/assimbly/gateway/releases) and start it:
+* **Windows & Mac (no Java needed)**: Download the Windows (`.zip`) or Mac (`.tar.gz`) bundle from [Releases](https://github.com/assimbly/gateway/releases/latest), unpack it, and double-click **`Assimbly`** (`Start Assimbly.bat` on Windows, `Start Assimbly.command` on Mac).
+* **Any OS with Java 25**: Download `gateway-[version].jar` from [Releases](https://github.com/assimbly/gateway/releases/latest) and run:
 
 ```sh
 java -jar gateway-[version].jar
 ```
 
-Open [http://localhost:8080](http://localhost:8080) and sign in with `admin` / `admin`. The Gateway first asks you to choose your own password. Its data goes into `.assimbly` in your home folder.
+Your browser opens [http://localhost:8080](http://localhost:8080) automatically once the Gateway is ready. Sign in with `admin` / `admin` — the Gateway first asks you to choose your own password. Its data goes into `.assimbly` in your home folder.
 
 ### On a server
 

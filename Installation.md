@@ -2,17 +2,36 @@
 
 Install **Assimbly Gateway 6** on your computer or on a server. Just want to try it? The [Quick start](https://github.com/assimbly/gateway/wiki/quick-start) is faster. Back to the [user guide](https://github.com/assimbly/gateway/wiki/user-guide#3-install-and-run).
 
-## Requirements
+## Option 1: Windows & Mac Bundle (No Java installation required)
+
+The Windows and Mac bundles include their own embedded Java 25 runtime — just download, unpack, and double-click.
+
+1. Download the bundle for your computer from [Releases](https://github.com/assimbly/gateway/releases/latest):
+   * **Windows**: `assimbly-gateway-[version]-windows-x64.zip` (Right-click → **Extract All…**)
+   * **Mac**: `assimbly-gateway-[version]-mac-aarch64.tar.gz` (Double-click in Finder to unpack)
+2. Open the unpacked **`Assimbly`** folder and start it:
+   * **Windows**: Double-click **`Assimbly`** (or **`Start Assimbly.bat`**). If Windows SmartScreen appears, click **More info → Run anyway**.
+   * **Mac**: Double-click **`Start Assimbly.command`**. If macOS Gatekeeper blocks it, **right-click** **`Start Assimbly.command`** and click **Open**.
+3. A terminal window opens, and after ~10 seconds your browser opens **[http://localhost:8080](http://localhost:8080)** automatically.
+4. Sign in with `admin` / `admin` and choose your own password when prompted.
+
+Keep the terminal window open while using Assimbly. Close it (or press `Ctrl+C`) to stop the Gateway.
+
+---
+
+## Option 2: Run the JAR (With your own Java 25)
+
+### Requirements
 
 | What | Version |
 |------|---------|
 | Java | **25** or newer, for example from [Adoptium](https://adoptium.net/). Check with `java -version`. |
-| Gateway | `gateway-[version].jar` from [Releases](https://github.com/assimbly/gateway/releases). |
+| Gateway | `gateway-[version].jar` from [Releases](https://github.com/assimbly/gateway/releases/latest). |
 | Browser | A current Chrome, Edge, Firefox or Safari. |
 
-No Java? Use [Docker](https://github.com/assimbly/gateway/wiki/Docker) instead.
+Prefer containers? Use [Docker](https://github.com/assimbly/gateway/wiki/Docker) instead.
 
-## Install and start
+### Start the JAR
 
 1. Put `gateway-[version].jar` in a folder of its own.
 2. Open a terminal in that folder and start it:
@@ -21,10 +40,12 @@ No Java? Use [Docker](https://github.com/assimbly/gateway/wiki/Docker) instead.
    java -jar gateway-[version].jar
    ```
 
-3. Open [http://localhost:8080](http://localhost:8080).
+3. Your browser opens **[http://localhost:8080](http://localhost:8080)** automatically once the Gateway is ready.
 4. Sign in with `admin` / `admin`. The Gateway first asks you to choose your own password.
 
 The Gateway runs as long as the terminal is open. Stop it with `Ctrl+C`.
+
+---
 
 ## Where your data is
 
@@ -110,13 +131,15 @@ On a server, run the Gateway as a service so it starts with the machine and rest
 
 1. Stop the Gateway.
 2. Back up `.assimbly`: `java -jar gateway-[version].jar --backup=<folder>`.
-3. Replace the jar and start the Gateway again.
+3. Replace the bundle or jar and start the Gateway again.
 
 ## Troubleshooting
 
 | Problem | What to check |
 |---------|---------------|
-| `java -version` shows an older version | Install Java 25 and make it the first Java on your `PATH`. |
+| Windows shows "Windows protected your PC" | Click **More info**, then click **Run anyway**. |
+| Mac says "from an unidentified developer" | Right-click **`Start Assimbly.command`** and click **Open**. |
+| `java -version` shows an older version | Use the Windows/Mac bundle (which includes Java 25), or install Java 25 and make it the first Java on your `PATH`. |
 | The page doesn't load | Is the Gateway still running? Is it the right port: `8080`, or the one you chose? |
 | Port already in use | Pick another one: `--server.port=8888`. |
 | Can't sign in after a reinstall | The database in `.assimbly` still has the old users. Use the old password, or start clean with another `-d` folder. |
