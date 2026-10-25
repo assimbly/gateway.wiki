@@ -1,277 +1,274 @@
 # User guide
 
-This guide covers **Assimbly Gateway 6.0.0** and follows the order of the current UI sidebar. For a first run, follow the [Quick start](https://github.com/assimbly/gateway/wiki/quick-start), then open **Tutorials** inside the Gateway.
+Everything about **Assimbly Gateway 6**: what it is, how to run it and how to use it. Read it top to bottom, or jump to what you need.
 
-## Getting started
+1. [Getting started](#1-getting-started): the fastest ways in
+2. [About Assimbly](#2-about-assimbly): what it is and why to use it
+3. [Install and run](#3-install-and-run): on your computer, on a server, in Docker
+4. [Using the Gateway](#4-using-the-gateway): every page of the sidebar
+5. [Developing](#5-developing): open source, build and extend
+6. [Fluxygen](#6-fluxygen): Assimbly hosted and supported
 
-### Installation and sign-in
+## 1. Getting started
 
-The standalone Gateway requires **Java 25 or newer**. Download `gateway-[version].jar` from the [releases](https://github.com/assimbly/gateway/releases) and start it from a terminal:
+| I want to… | Go to |
+|------------|-------|
+| Run my first Flow in 5 minutes | [Quick start](https://github.com/assimbly/gateway/wiki/quick-start) |
+| Learn step by step, inside the Gateway | Click **Tutorials** in the sidebar, or read the [tutorials](https://github.com/assimbly/gateway/wiki/tutorials) |
+| Run it in a container | [Docker](https://github.com/assimbly/gateway/wiki/Docker) |
+| Look up a page or a setting | [Using the Gateway](#4-using-the-gateway), [Command line parameters](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters) |
+
+## 2. About Assimbly
+
+Assimbly is open source software to connect applications, databases, files and APIs. It builds on [Apache Camel](https://camel.apache.org/) and [Apache ActiveMQ](https://activemq.apache.org/), and adds a web interface and a REST API on top.
+
+### Between code and no-code
+
+| | Apache Camel | **Assimbly** | No-code platform (iPaaS) |
+|---|---|---|---|
+| How you build | Write Java or XML | Design in the browser, or write a Camel route or script when you want | Click together in the browser |
+| How you run and manage | Build, deploy and monitor it yourself | Start, stop, test and watch it in the same browser | The platform does it |
+| What you can see | All of it | All of it: every Flow runs as Camel routes, and exports as readable XML | What the platform shows you |
+| Where it runs | Anywhere | Anywhere: your computer, your server, a container | The vendor's cloud |
+
+Assimbly makes Camel easier to design, test and manage, while you keep control and nothing is hidden.
+
+### What's in it
+
+| Module | What it does |
+|--------|--------------|
+| **Flows** | Move and transform messages: designed visually, written as a Camel route, or built from scripts. |
+| **APIs** | Design REST APIs and implement each operation with a Flow. Import and export OpenAPI. |
+| **Broker** | Queues and topics between Flows and systems, with ActiveMQ Artemis or Classic. |
+| **API Explorer** | Everything you click is also a REST call you can script. |
+
+Each Flow can be tested from its editor, and the Gateway shows its status, message counts, alerts and log.
+
+### Words you'll see
+
+| Word | Meaning |
+|------|---------|
+| **Message** | The data that moves: a body and headers. |
+| **Flow** | Gets messages from a **Source**, processes them in **Steps**, and delivers them to a **Sink**. |
+| **Error handler** | What a Flow does with a message that fails. |
+| **Handler Flow** | The Flow behind one operation of an API. |
+| **Broker** | Holds messages on queues and topics, so Flows and systems don't have to wait for each other. |
+| **Gateway** | One running Assimbly, with its Flows. |
+
+Example: one Flow reads orders from a database and puts them on a queue; a second Flow transforms them and sends them to a supplier's API.
+
+Why it was made: [Background](https://github.com/assimbly/gateway/wiki/Rationale-&-Advantages). How it is built: [Design](https://github.com/assimbly/gateway/wiki/design).
+
+## 3. Install and run
+
+You need **Java 25** or newer. Download `gateway-[version].jar` from [Releases](https://github.com/assimbly/gateway/releases) and start it:
 
 ```sh
 java -jar gateway-[version].jar
 ```
 
-Open [http://localhost:8080](http://localhost:8080). If you configure another server port, use that port in the URL. The [Quick start](https://github.com/assimbly/gateway/wiki/quick-start) also explains running with Docker, where the documented container uses port `8088`.
+Open [http://localhost:8080](http://localhost:8080) and sign in with `admin` / `admin`. The Gateway first asks you to choose your own password. Its data goes into `.assimbly` in your home folder.
 
-On a new installation, sign in with `admin` / `admin` and choose your own password when prompted. The Gateway requires this password change before you continue. An existing installation uses its configured accounts.
+### On a server
 
-See the [installation instructions for version 6](https://github.com/assimbly/gateway/blob/next/docs/install.md) and [command line parameters](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters) for other startup options.
+| What | How |
+|------|-----|
+| Run as a service | [Linux (systemd) or Windows (WinSW)](https://github.com/assimbly/gateway/wiki/Installation#run-as-a-service) |
+| Run in a container | [Docker](https://github.com/assimbly/gateway/wiki/Docker) |
+| Choose a setup | [Deployment](https://github.com/assimbly/gateway/wiki/deployment): one server, or separate broker and integration servers |
+| Back up | `--backup=<folder>`, see [Command line parameters](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters#maintenance) |
 
-### Flows, messages and brokers
+### Editions
 
-An integration moves data between systems, such as applications, databases, folders and APIs. A **message** contains a body and headers. A **Flow** receives messages from a **Source**, processes them in **Steps**, and delivers them to a **Sink**. Its **Error handler** handles failures.
+Run only what you need:
 
-For example, an order integration can read orders from a database, place them on a queue, transform them in another Flow, and send them to a supplier's API. The **Broker** provides the queues and topics between those Flows. A Flow can contain one or more underlying Apache Camel routes.
+| Edition | Contains | Use it for |
+|---------|----------|------------|
+| **Full** | Web interface, Flows and APIs, broker | Most setups; start here. |
+| **Integration** | Web interface, Flows and APIs | Integration servers that use a broker elsewhere. |
+| **Broker** | Web interface, broker | A dedicated message broker. |
+| **Headless** | Flow runtime and REST API only | Containers that get their Flows through the API. |
+
+Releases has the Full jar. All four are Docker images: `assimbly/gateway-full`, `-integration`, `-broker` and `-headless`.
+
+### Common settings
+
+| Setting | Example |
+|---------|---------|
+| Port | `--server.port=8888` |
+| Data folder | `-d=/opt/assimbly` |
+| Gateway name | `--application.gateway.name=Gateway1` |
+| MySQL database | `--spring.datasource.url=jdbc:mysql://dbserver:3306/gateway` |
+
+All settings: [Command line parameters](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters). Step by step: [Installation](https://github.com/assimbly/gateway/wiki/Installation).
+
+## 4. Using the Gateway
+
+This part follows the sidebar of the Gateway, from top to bottom.
 
 ### Finding your way around
 
-After sign-in, use the sidebar on the left. Expand a group to see its pages. On a large screen you can collapse the sidebar to icons; click a group icon to open its menu. On a small screen, open the navigation menu to choose a page.
-
-| Sidebar item | Pages, in menu order | Purpose |
-| --- | --- | --- |
-| [Flows](#flows) | Manage, Send, Variables | Build and run Flows, send messages, and maintain reusable values. |
+| Sidebar | Pages | For |
+|---------|-------|-----|
+| [Flows](#flows) | Manage, Send, Variables | Build and run Flows, send messages, keep values per environment. |
 | [APIs](#apis) | API list and designer | Design REST APIs and their Handler Flows. |
-| [Broker](#broker) | Manage, Send, Endpoints | Run the message broker and work with queues and topics. |
-| [API Explorer](#api-explorer) | Flows, Broker, Configuration, Resources, Observability, Management, All endpoints | Inspect and call the Gateway's management REST API. |
-| [Administration](#administration) | System: Gateways, Certificates, Users, Configuration, Database. Diagnostics: Health, Metrics, Logs, Log viewer. | Configure the Gateway and diagnose problems. |
-| [Tutorials](#tutorials) | Tutorial panel | Follow guided exercises alongside the application. |
-| [Upgrade to Fluxygen](#upgrade-to-fluxygen) | Upgrade information | Learn about the managed platform and exporting your Flows. |
-| [Account](#account) | Settings, Password, Sign out | Manage your profile and session. |
+| [Broker](#broker) | Manage, Send, Endpoints | Run the broker and work with queues and topics. |
+| [API Explorer](#api-explorer) | Flows, Broker, Configuration, Resources, Observability, Management, All endpoints | Read and call the Gateway's own REST API. |
+| [Administration](#administration) | Gateways, Certificates, Users, Configuration, Database; Health, Metrics, Logs, Log viewer | Configure the Gateway and find problems. |
+| [Tutorials](#tutorials) | Tutorial panel | Guided exercises next to the screen. |
+| [Upgrade to Fluxygen](#6-fluxygen) | Upgrade information | The hosted platform, and moving your Flows there. |
+| [Account](#account) | Settings, Password, Sign out | Your own profile. |
 
-The available menu depends on the application type and your account. **Flows**, **APIs** and **Tutorials** appear in Integration and Full builds; **Broker** appears in Broker and Full builds. **Administration** requires an administrator account. **API Explorer** also requires an administrator account and enabled OpenAPI documentation. **Database** appears only outside production mode. Individual actions can have additional permission requirements.
+What you see depends on the [edition](#editions) and your account. **Flows**, **APIs** and **Tutorials** are in Integration and Full; **Broker** in Broker and Full. **Administration** and **API Explorer** need an administrator. **Database** only appears outside production mode.
 
-On list pages, use the filter to find an item and **Refresh** to reload the list. Open an item's name or **Edit** to configure it. Additional row actions are in the overflow menu.
+On every list: filter to find an item, **Refresh** to reload, click a name or **Edit** to change it. More actions are in the row's ⋮ menu.
 
-## Flows
+### Flows
 
-### Manage
+#### Manage
 
-Open **Flows → Manage** to see your Flows, their runtime status, completed and failed message counts, alerts, and statistics.
+**Flows → Manage** lists your Flows with their status, completed and failed messages, alerts and statistics.
 
-#### Add a Flow
+**Add a Flow.** Click **Add** and choose a type, or start from an example:
 
-Click **Add** and choose how to build it:
-
-| Choice | Use it for |
-| --- | --- |
-| **Visual** | Connect Steps on a canvas without writing code. This is the recommended starting point. |
-| **Camel route** | Write an Apache Camel route directly. |
-| **Script** | Combine a Source, scripts and an Error handler. |
-| **API** | Open the REST API designer to create a contract and its Handler Flows. |
-
-You can also start a Visual Flow from one of the examples shown in the dialog.
+| Type | Use it for |
+|------|------------|
+| **Visual** | Connect Steps on a canvas, no code. Start here. |
+| **Camel route** | Write an Apache Camel route yourself. |
+| **Script** | A Source, scripts and an Error handler. |
+| **API** | Opens the API designer: see [APIs](#apis). |
 
 For a Visual Flow:
 
-1. Give the Flow a name.
-2. Select the Source and configure its component, Path, connection and Options as needed.
-3. Add and connect processing Steps and a Sink. Select a Step on the canvas to edit it.
-4. Check the **Error handler** and **Flow settings**. Flow settings include **Auto start**, which controls starting the Flow when the Gateway starts.
-5. Click **Save**, or use **Save & start** from the save menu when the Flow is complete. **Save & manage** returns to the list after saving.
+1. Name it.
+2. Choose the Source: component, Path, Connection and Options.
+3. Add Steps and a Sink, and connect them. Click a Step to edit it.
+4. Check the **Error handler** and **Flow settings**. **Auto start** starts the Flow with the Gateway.
+5. **Save**, or **Save & start** from the save menu. **Save & manage** saves and returns to the list.
 
-An unfinished Flow can be saved as a **Draft**. Complete the missing configuration before starting it; Drafts are saved with auto start off. Component-specific fields and Options depend on the selected component. Use the component documentation button in the editor for its Apache Camel documentation.
+An unfinished Flow is saved as a **Draft**, with auto start off; finish it before you start it. The component documentation button opens the Apache Camel page of the selected component. A Script Flow has a **Script** and a **Flow** view.
 
-A Camel route Flow provides an editor for the route definition. A Script Flow provides **Script** and **Flow** views so you can work on the scripts or inspect all its Steps.
+**Run and inspect.** The status controls in the list **Start**, **Pause**, **Resume**, **Stop** or **Restart** a Flow; the editor has the same controls. Open an alert to see why a message failed. **View log** (row menu) or **Log** (editor) shows what the Flow logged.
 
-#### Run and inspect a Flow
+**Row menu.** **Send test message** (when the Source supports it), **Clone**, **Export** and **Delete**. A disabled action tells you why.
 
-Use the status controls in the Flows list to **Start**, **Pause**, **Resume**, **Stop** or **Restart** a Flow, depending on its current state. The editor also provides Start and Stop controls. The available controls reflect whether the Flow is complete and running.
+**Import and export.** **Import** takes a Flow, Camel XML, a script or an OpenAPI document; OpenAPI creates an API with its Handler Flows. **Export** in the row menu exports one Flow. **Export for Fluxygen** exports Flows for [Fluxygen](#6-fluxygen). A backup of the whole Gateway is imported under **Administration → Gateways**.
 
-Open alerts to investigate a failure. Use **View log** from the row menu, or **Log** in the editor, to see what the Flow logged. Statistics provide more detail about message processing for a running Flow.
+#### Send
 
-The row menu also includes **Send test message**, **Clone**, **Export** and **Delete**. Sending a test message is available when the Flow's Source supports it. Some actions are disabled when the Flow's state or API ownership prevents them; check the explanation shown by the UI.
+**Flows → Send** sends a message to any Camel endpoint. **Send test message** on a Flow opens it with the destination filled in.
 
-#### Import and export
+1. Choose the **Component** and the **Path**.
+2. Choose a **Connection** if the component needs one, and add **Options**.
+3. Choose the **Exchange pattern**: *request and reply* waits for an answer and shows it; *fire and forget* doesn't.
+4. Type the body and headers, or load a file.
+5. Click **Send**.
 
-Use **Import** on **Flows → Manage** to import a Flow, Camel XML, a script or an OpenAPI document. Choose the matching import option and follow its form. OpenAPI import creates an API and its Handler Flows.
+The message really goes to the connected system.
 
-Use **Export** in a Flow's row menu to export that Flow. **Export for Fluxygen** creates an archive for import into Fluxygen; it is a separate action from a single-Flow export. Gateway backup import is under **Administration → Gateways**.
+#### Variables
 
-### Send
+**Flows → Variables** holds values that differ per environment, such as host names and folders. Use one in a Path or Option as `@{key}`, for example `@{inbox}`. The copy button on this page, or the `@{}` button next to an editor field, inserts the reference. Administrators add, edit, clone and delete Variables.
 
-Open **Flows → Send** to send a message to a Camel endpoint. You can also open it from a Flow's **Send test message** action, which fills in the destination where supported.
+These are Gateway values, not the environment variables of the operating system.
 
-1. Select the **Component** and select or type its **Path**.
-2. Choose a **Connection** if the component requires one, and add any endpoint **Options**.
-3. Choose the **Exchange pattern**: request and reply waits for a response; fire and forget sends without waiting.
-4. Enter the message body and headers, or load a message from a file.
-5. Click **Send** and inspect the result. For request and reply, the page displays the response.
+### APIs
 
-Sending calls the configured endpoint, so it can deliver messages to the connected system.
+**APIs** is where you design the REST APIs your integrations offer. An API has a base path and Operations, such as `GET /customers/{id}`. Each Operation has its own **Handler Flow**.
 
-### Variables
+**Create an API:**
 
-Open **Flows → Variables** to maintain values that differ between environments, such as host names and folders. Administrators can add, edit, clone and delete Variables.
+1. Click **Add**. Enter a **Name** and a **Base path**, for example `/customers`, and optionally a **Version** label (it doesn't change the URL). Click **Create API**.
+2. Click **New Operation**: method, path, parameters, request and responses. Click **Add Operation**.
+3. Open its **Handler Flow**. It starts as **Operation → Response**, returning `200`; build the processing in between.
+4. Start the Handler Flow, select the Operation and click **Try it** to call it for real.
 
-Reference a Variable in a Flow's Path or Option as `@{key}`. For example, a Variable named `inbox` can be referenced as `@{inbox}`. Use the copy-reference action on the Variables page or the `@{}` button beside supported editor fields to insert a reference.
+Handler Flows also appear on **Flows → Manage**, with a link back to their API.
 
-These are Gateway configuration values; the page is not an editor for the operating system's environment variables.
+**Import and export.** **Import** takes an **OpenAPI 3.0 or 3.1** document, JSON or YAML (convert Swagger 2.0 first). It creates the API and a Draft Handler Flow per Operation, and lists what it couldn't bring across. **Export OpenAPI** downloads the contract as YAML or JSON. The contract doesn't include the Handler Flows: export those as Flows.
 
-## APIs
+### Broker
 
-Open **APIs** to design the REST APIs your integrations expose. An API groups Operations, such as `GET /customers/{id}`, under a base path. Each Operation has its own **Handler Flow**.
+The broker holds your queues and topics. Assimbly supports **ActiveMQ Artemis** and **ActiveMQ Classic**.
 
-### Create an API
+| Page | What you do there |
+|------|-------------------|
+| **Broker → Manage** | **Add** or **Edit** the broker: type, and **Embedded** or **File** configuration (File lets you edit its XML). Start, stop or restart it, and see consumers, messages and statistics. Stopping it affects every Flow and system that uses it. |
+| **Broker → Send** | Send a message to a **Queue** or **Topic**: choose or type the name, add a body and headers, click **Send**. The broker must be running. |
+| **Broker → Endpoints** | Queues, or topics with the type switch. **Add** creates one. **Browse** shows the messages with their body and headers; **Send** opens the sender. |
 
-1. Click **Add**.
-2. Enter a **Name** and **Base path**, for example `/customers`. The base path starts with `/` and contains no parameters.
-3. Optionally add a **Version** label and description, then click **Create API**. The version label does not change the URL.
-4. Click **New Operation** and define its HTTP method, path, parameters, request and declared responses.
-5. Click **Add Operation**, then open its **Handler Flow** to implement the processing.
+Clearing a queue removes its messages; deleting an endpoint removes the endpoint. On ActiveMQ Classic, **Reset** on a topic resets its statistics. Check the confirmation before you click.
 
-A newly added Operation starts with a Handler Flow containing **Operation → Response**, returning status `200` and keeping the body. Build on that Flow and configure the Response to produce the required result. The Operation's path is appended to the API's base path.
+### API Explorer
 
-Start the Handler Flow before calling its Operation. Select the Operation and use **Try it** to send a request to its actual runtime URL and inspect the response. This executes the Handler Flow. Handler Flows also appear in **Flows → Manage**, with a link back to their API.
+**API Explorer** documents the Gateway's own REST API, grouped as **Flows**, **Broker**, **Configuration**, **Resources**, **Observability**, **Management** and **All endpoints**. (**APIs**, higher in the sidebar, is for the APIs you design.)
 
-### Import and export OpenAPI
+Open an endpoint, fill in its parameters and click **Execute**. Calls use your sign-in, and they really change the Gateway: starting, stopping, updating and deleting included. Scripts and other programs call the same API with a token. Tutorial 10 pauses a Flow this way.
 
-Use **Import** to upload or paste an **OpenAPI 3.0 or 3.1** document in JSON or YAML. Convert Swagger 2.0 documents to OpenAPI 3 first.
+The API Explorer needs an administrator, and OpenAPI documentation must be on.
 
-The import creates an API and a Draft Handler Flow for each Operation. Complete each Handler Flow with a Response before starting it. Review the import result: it lists anything from the document that was not brought across.
+### Administration
 
-Use **Export OpenAPI** on the API detail page, or the export actions in its list row, to download the contract as YAML or JSON. A contract export describes the API; use Flow export or a Gateway configuration backup when you also need the implementation.
+For administrators. The sidebar splits it into **System** and **Diagnostics**.
 
-## Broker
+| Page | What you do there |
+|------|-------------------|
+| **Gateways** | Name, type, environment, stage and default components of the Gateway. **Info** summarizes it. **Import** merges a backup (DIL XML): Flows with the same name are replaced. **Restart Gateway** restarts it, and its Flows. |
+| **Certificates** | Certificates for TLS. **Add → Download certificate** gets one from a server; **Add → Self-signed identity** makes one. **Import → Trusted certificate** takes `.pem`, `.crt`, `.cer`; **Import → Server identity** takes `.p12`, `.pfx`. The list shows expiry dates. |
+| **Users** | Create, edit, activate, deactivate and delete users, and set their authorities. |
+| **Configuration** | The effective configuration, read only. Change it with [command line parameters](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters). |
+| **Database** | Opens the database console in a new tab. Only outside production mode. |
+| **Health** | Health checks, such as disk space and database. |
+| **Metrics** | Application and JVM metrics: memory, CPU, threads, requests. |
+| **Logs** | Change log levels while the Gateway runs. |
+| **Log viewer** | Recent log output of the Gateway. For one Flow, use its **View log**. |
 
-The Broker is the message server behind your queues and topics. Assimbly supports **ActiveMQ Artemis** and **ActiveMQ Classic**.
+The Gateway also writes a log file per day, by default to `.assimbly/logs/yyyy-MM-dd.assimbly.log` in your home folder (or in the folder set with `-d`).
 
-### Manage
+### Tutorials
 
-Open **Broker → Manage** to configure the broker and inspect its status, consumer count, message count and statistics. Click the broker name or **Edit** to change its configuration.
+**Tutorials**, near the bottom of the sidebar, opens guided exercises next to the screen. **Show me** points at the control to use, and a step ticks itself off when the Gateway sees it done. If an exercise needs an example Flow you don't have, the panel offers to add it. The same tutorials are in the [wiki](https://github.com/assimbly/gateway/wiki/tutorials).
 
-When no broker is configured, use **Add**. The configuration form includes the broker type and **Embedded** or **File** configuration. File configuration lets you edit the broker's XML configuration. Use the status controls to start, stop or restart the broker.
+### Account
 
-Stopping or restarting the broker affects Flows and applications that exchange messages through it.
+| Page | What you do there |
+|------|-------------------|
+| **Account → Settings** | Your name, email address, language and theme. |
+| **Account → Password** | Change your password: the current one, then the new one twice. |
+| **Account → Sign out** | End your session. |
 
-### Send
+### More reference
 
-Open **Broker → Send** to send a message to a queue or topic:
+* [Data offloading](https://github.com/assimbly/gateway/wiki/Offloading): collect and store events. An advanced runtime feature, not a page in the sidebar.
+* Some older wiki pages still describe earlier versions. For Gateway 6, trust the menu paths in this guide and the **API Explorer** of your own Gateway.
 
-1. Choose **Queue** or **Topic**.
-2. Select an existing endpoint or type its name.
-3. Enter a body and any headers, or load a message from a file.
-4. Click **Send** and inspect the result.
+## 5. Developing
 
-The broker must be running. You can also open the sender from an endpoint's row action.
+Assimbly is open source under the [Apache License 2.0](https://github.com/assimbly/gateway/blob/master/LICENSE). It is built on open source too:
 
-### Endpoints
+| Part | Built on |
+|------|----------|
+| Integration | [Apache Camel](https://camel.apache.org/) |
+| Broker | [Apache ActiveMQ](https://activemq.apache.org/) Artemis and Classic |
+| Backend | Spring Boot (Java) |
+| Web interface | Angular (TypeScript) |
 
-Open **Broker → Endpoints** to inspect queues and topics. The page opens on queues; use the type switch to show topics.
+What that gives you:
 
-Use **Add** to create an endpoint while the broker is running. Each row shows its runtime information and available actions. **Browse** opens the message browser, where you can select a message to inspect its body and headers. **Send** opens the broker message sender for that endpoint.
+* **No lock-in.** Flows run as Camel routes, on open source you can run anywhere.
+* **Flows as files.** A Flow exports as readable XML (DIL, the format the Assimbly runtime runs). Keep the files in **Git**, next to your other code.
+* **Extend it.** Build the Gateway from source, add Camel components, or change the Gateway itself.
 
-Clearing a queue removes its messages. For ActiveMQ Classic topics, the **Reset** action resets statistics rather than deleting queued messages. Topic actions depend on the broker type. Deleting an endpoint removes the endpoint itself. Review the confirmation before clearing, resetting or deleting.
+Start here: [Development](https://github.com/assimbly/gateway/wiki/development) (build from source), [Development workflow](https://github.com/assimbly/gateway/wiki/development-workflow), [Design](https://github.com/assimbly/gateway/wiki/design) and [Contributing](https://github.com/assimbly/gateway/blob/master/CONTRIBUTING.md).
 
-## API Explorer
+## 6. Fluxygen
 
-**API Explorer** documents the Gateway's management REST API. **APIs**, earlier in the sidebar, is where you design the REST APIs exposed by your integrations.
+[Fluxygen](https://fluxygen.com/product/) is an integration platform built on Assimbly: the same engine, hosted and managed for you. Choose it when you want:
 
-The Explorer is available to administrators when OpenAPI documentation is enabled. Its menu groups are:
+* **Hosting**: managed containers, also fully private, with upgrades and long-term support versions.
+* **Support** from the people who build Assimbly.
+* **Enterprise features**: Flow versioning, separate test and production environments, multi-tenant management, tracing, an Error Registry, multi-factor authentication and mutual TLS.
 
-1. **Flows**
-2. **Broker**
-3. **Configuration**
-4. **Resources**
-5. **Observability**
-6. **Management**
-7. **All endpoints**
+Move your Flows there: **Flows → Manage → Export for Fluxygen** makes a zip, protected with a passphrase, that Fluxygen imports. **Upgrade to Fluxygen** in the sidebar explains the steps.
 
-Choose a group, expand an operation, inspect its parameters and response schema, then use Swagger UI's **Try it out** to call it. Calls from the embedded Explorer use your current Gateway sign-in. Operations that start, stop, update or delete resources affect the running Gateway.
-
-External REST clients can call the same management API with the appropriate authentication. Use the Explorer for the current paths, request formats and responses; older examples in the [REST client reference](https://github.com/assimbly/gateway/wiki/REST-Clients) may use earlier API versions or menu names.
-
-## Administration
-
-Administration is available to administrators. The sidebar divides its pages into **System** and **Diagnostics**.
-
-### System
-
-#### Gateways
-
-Open **Administration → Gateways** to manage the Gateway configuration. A Gateway holds and runs your Flows. Open its name or **Edit** to configure its name, type, environment, stage and default components. **Info** shows a summary.
-
-Use **Import** to load a Gateway configuration backup in DIL XML format. It is merged into the selected Gateway; Flows with matching names are replaced. Use **Flows → Manage → Import** for a single Flow instead.
-
-**Restart Gateway** restarts the application and stops its Flows while it restarts. Export operations for Gateway configuration are available through the management API; inspect **API Explorer → Configuration** for the current operations.
-
-#### Certificates
-
-Open **Administration → Certificates** to manage certificates used for trust and identity in TLS connections.
-
-* **Add → Download certificate** retrieves a certificate from a server.
-* **Add → Self-signed identity** creates an identity.
-* **Import → Trusted certificate** accepts `.pem`, `.crt` and `.cer` files.
-* **Import → Server identity** accepts `.p12` and `.pfx` files.
-
-The list shows certificate names, URLs and expiry dates. Row actions include Edit, View, Export and Delete. Configure the Flow's component and connection to use the required TLS settings; the details depend on the protocol and component.
-
-#### Users
-
-Open **Administration → Users** to create, edit, activate or deactivate, and delete user accounts, and assign their authorities. Menu visibility and permitted operations depend on those authorities. Use **Account** for your own profile and password.
-
-#### Configuration
-
-Open **Administration → Configuration** to inspect the application's effective configuration properties. This page helps explain how the instance is configured; it is not an editor for `application.yml`. Change startup configuration through the application's supported configuration files or command line parameters.
-
-#### Database
-
-**Administration → Database** opens the database console in a separate tab. This menu item is available only outside production mode.
-
-### Diagnostics
-
-#### Health
-
-Open **Administration → Health** to see health checks and inspect their details, such as disk space and database availability.
-
-#### Metrics
-
-Open **Administration → Metrics** to inspect application and JVM metrics, including memory, CPU, threads and request statistics.
-
-#### Logs
-
-Open **Administration → Logs** to inspect loggers and change their runtime log levels. This controls how much detail is logged; it does not display the log file.
-
-#### Log viewer
-
-Open **Administration → Log viewer** to read recent application log output. For a particular Flow, use its own **Log** or **View log** action under **Flows → Manage**.
-
-When started from a terminal, the Gateway also writes log output there. With the default logging configuration, daily log files are stored at:
-
-```text
-${application.gateway.base-directory}/.assimbly/logs/yyyy-MM-dd.assimbly.log
-```
-
-The base directory defaults to the current user's home directory. Startup settings or a custom logging configuration can change this location.
-
-## Tutorials
-
-Click **Tutorials** near the bottom of the sidebar to open guided exercises alongside the application. Choose a tutorial and follow its steps while working on the page.
-
-**Show me** points to the relevant control. Supported checks mark steps complete when the Gateway detects the result. If an exercise needs an example Flow that is missing, the panel offers to add it. Start with the Quick start, then continue with the exercises listed in the panel.
-
-You can also read tutorials in the [wiki](https://github.com/assimbly/gateway/wiki/tutorials).
-
-## Upgrade to Fluxygen
-
-**Upgrade to Fluxygen** explains the managed platform and the migration process. Use **Flows → Manage → Export for Fluxygen** to create an archive for import there. Follow the upgrade page's instructions for the export passphrase and for setting up brokers, certificates and users in the target platform.
-
-## Account
-
-### Settings
-
-Open **Account → Settings** to update your name, email address, language and theme.
-
-### Password
-
-Open **Account → Password** to change your password. Enter the current password and the new password twice, then save.
-
-### Sign out
-
-Choose **Account → Sign out** to end your session.
-
-## Further reference
-
-For event collection and storage, see [Data offloading](https://github.com/assimbly/gateway/wiki/Offloading). It is an advanced runtime feature rather than a separate sidebar page.
-
-Some older wiki reference pages still describe earlier releases. For Gateway 6 navigation, use the menu paths in this guide; for management API details, use the running Gateway's **API Explorer**.
+Learn more in the [Fluxygen Academy](https://academy.fluxygen.com/).

@@ -1,112 +1,61 @@
-Assimbly can be set up for different types of deployment. There are many ways to perform a deployment of the gateway and this depends on the use case and environment. Typically a standalone gateway is set up for _development_. A single gateway with database for _test_ and multiple gateways for _acceptance_ or _production_.
+# Deployment
 
-## Java
+Choose how to set up **Assimbly Gateway 6**, from one laptop to separate broker and integration servers. Back to the [user guide](https://github.com/assimbly/gateway/wiki/user-guide#3-install-and-run).
 
-* Asismbly Gateway needs Java 8 (1.8) until version 3.0.0
-* Assimbly Gateway needs Java 11 from version 3.1.0
+## Editions
 
-# Standalone gateway
+The Gateway comes in four editions. They share the same code; each one leaves out what it doesn't need.
 
-Assimbly can be deployed as a standalone application. This can be done if you need easy installation (as explained in the user guide) for example on your laptop, development server or application server.
+| Edition | Web interface | Flows and APIs | Broker | Database | Get it |
+|---------|:---:|:---:|:---:|:---:|--------|
+| **Full** | ✓ | ✓ | ✓ | ✓ | [Releases](https://github.com/assimbly/gateway/releases) (jar), `assimbly/gateway-full` |
+| **Integration** | ✓ | ✓ | | ✓ | `assimbly/gateway-integration` |
+| **Broker** | ✓ | | ✓ | ✓ | `assimbly/gateway-broker` |
+| **Headless** | | ✓ | | | `assimbly/gateway-headless` |
 
-![Standalone Setup](https://github.com/assimbly/documentation/blob/master/Assimbly_Standalone_Setup.jpg)
+Releases has the Full jar; all four are [Docker images](https://github.com/assimbly/gateway/wiki/Docker#images).
 
-## Typical environments
+## Setups
 
-laptop, development
+| Setup | Use it for | Editions |
+|-------|-----------|----------|
+| [One Gateway on your computer](#one-gateway-on-your-computer) | Learning, building and testing Flows | Full |
+| [One Gateway on a server](#one-gateway-on-a-server) | A team, a test environment, small production | Full |
+| [Separate broker and integration](#separate-broker-and-integration) | Production with more load, or a broker that other systems share | Broker + one or more Integration |
+| [Headless runtimes](#headless-runtimes) | Containers whose Flows come from a pipeline | Headless |
 
-## Setup
+### One Gateway on your computer
 
-The easiest is to put the startup parameter: 
+Start the jar: see [Installation](https://github.com/assimbly/gateway/wiki/Installation). Everything is in one folder, `.assimbly`, with an embedded database. Nothing else to set up.
 
-`java -jar gateway{version}.jar`
+### One Gateway on a server
 
-in a .bat or .sh file and run from the terminal.
+The same Gateway, run as a service or a container:
 
-Check the [user guide](https://github.com/assimbly/gateway/wiki/user-guide) for all installation options.
+* Run it as a [Linux or Windows service](https://github.com/assimbly/gateway/wiki/Installation#run-as-a-service), or with [Docker](https://github.com/assimbly/gateway/wiki/Docker) and a volume for `/data`.
+* Set `-d` to a folder that is backed up, or use MySQL instead of the embedded database (`spring.datasource.*`, see [Command line parameters](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters#database)).
+* Set `application.gateway.rest-listener-url` to the server's address, so the APIs you design show their real URL.
+* Put a reverse proxy with TLS in front of it when people or systems reach it over a network.
 
-# Single gateway
+### Separate broker and integration
 
-Another setup is to use a central database like MySQL or PostgreSQL. In this setup each instance has the same configuration. You're also able to run a flow on multiple servers (if the protocols used in the flow allow it) or use another instance as backup instance.
+Run the broker on its own, so it keeps running while you restart or add integration servers:
 
-![CentralDatabase_Setup](https://github.com/assimbly/documentation/blob/master/Assimbly_CentralDatabase_Setup.jpg.jpg)
+1. Start one **Broker** edition. Open its port (`61616`) to the integration servers only.
+2. Start one or more **Integration** editions. Their Flows reach the broker through a connection to that server, like any external ActiveMQ broker.
 
-## Typical environments
+Each edition has its own database and its own sign-in.
 
-Test
+### Headless runtimes
 
-## Setup
+The **Headless** edition runs Flows without a web interface or database. It has no Flows of its own: whatever deploys it also installs its Flows, through the same REST API the [API Explorer](https://github.com/assimbly/gateway/wiki/user-guide#api-explorer) of a Full Gateway documents. It suits containers that are created and replaced by a pipeline.
 
-1) Have a database running with the schema 'gateway'. For example in MySQL:
-       
-`CREATE DATABASE gateway;`
+## Development, test and production
 
-2) Run the gateway with for example a Windows Service or Linux Daemon. For example
+Use one Gateway per environment, and move Flows between them:
 
-```
-java -jar gateway{version}.jar 
-        --spring.datasource.url=jdbc:mysql://localhost:3306/gateway 
-        --spring.datasource.username=myUsername
-        --spring.datasource.password=myPassword
-```
+1. Put the values that differ per environment, such as host names and folders, in **Flows → Variables**, and refer to them as `@{name}`.
+2. Build and test the Flow on the development Gateway.
+3. **Export** it on **Flows → Manage**, and **Import** it on the next Gateway. Exported Flows are files: keep them in Git.
 
-The url is a JDBC url of an external database (for example MySQL, PostgreSQL, Oracle or MSSQL)
-
-
-
-# Multiple gateways
-
-In this setup (available from 1.8) you can startup an instance with a specific gateway name. If the name doesn't exist the gateway automatically is created, otherwise a new instance is used (similar to the setup above). When another gateway is created this will show and run only the flows of this gateway instance.
-
-![Assimbly_MultipleGateway_Setup.jpg](https://github.com/assimbly/documentation/blob/master/Assimbly_MultipleGateway_Setup.jpg)
-
-## Typical environments
-
-Acceptance and production
-
-## Setup
-
-1) Have a database running with the schema 'gateway'. For example in MySQL:
-       
-`CREATE DATABASE gateway;`
-
-2) Run the gateway with for example a Windows Service or Linux Daemon. 
-
-For example a instance "Gateway1" (Can be any name)
-
-```
-java -jar gateway{version}.jar 
-        --application.gateway.name=Gateway1
-        --server.port=8083
-        --application.gateway.base-directory=/path/todir
-        --spring.datasource.url=jdbc:mysql://host:3306/gateway 
-        --spring.datasource.username=myUsername
-        --spring.datasource.password=myPassword
-```
-
-And another instance
-
-```
-java -jar gateway{version}.jar 
-        --application.gateway.name=Gateway2
-        --server.port=8084
-        --application.gateway.base-directory=/path/todir
-        --spring.datasource.url=jdbc:mysql://host:3306/gateway 
-        --spring.datasource.username=myUsername
-        --spring.datasource.password=myPassword
-```
-
-Note that the instance can run on the same server (and then can have the same port) or on another server.
-
-The url is a JDBC url of an external database (for example MySQL, PostgreSQL, Oracle or MSSQL)
-
-3) When running in this mode, each gateway instance has its own flows, but shares other settings (services, headers, certificates)
-
-
-# Multiple gateways (Microservices)
-
-Assimbly is a JHipster application. We may support Jhipster microservices setup in the future (see https://www.jhipster.tech/microservices-architecture/)
-
-![Assimbly_Cloud_Setup.jpg](https://github.com/assimbly/documentation/blob/master/Assimbly_Cloud_Setup.jpg)
-
-
+Want this hosted and managed for you? See [Fluxygen](https://github.com/assimbly/gateway/wiki/user-guide#6-fluxygen).

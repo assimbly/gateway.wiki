@@ -1,77 +1,124 @@
-## Installation
+# Installation
 
-### Prerequisites
+Install **Assimbly Gateway 6** on your computer or on a server. Just want to try it? The [Quick start](https://github.com/assimbly/gateway/wiki/quick-start) is faster. Back to the [user guide](https://github.com/assimbly/gateway/wiki/user-guide#3-install-and-run).
 
-[Java](https://adoptopenjdk.net/) (Version 11)
+## Requirements
 
-### Standalone
+| What | Version |
+|------|---------|
+| Java | **25** or newer, for example from [Adoptium](https://adoptium.net/). Check with `java -version`. |
+| Gateway | `gateway-[version].jar` from [Releases](https://github.com/assimbly/gateway/releases). |
+| Browser | A current Chrome, Edge, Firefox or Safari. |
 
-1) Get the latest [release](https://github.com/assimbly/gateway/releases).
-2) Open a terminal.
-3) CD to the directory which contains "gateway-[version].jar" (for example: cd C:\users\user\Download).
-4) Start the application:
+No Java? Use [Docker](https://github.com/assimbly/gateway/wiki/Docker) instead.
 
-`java -jar gateway-[version].jar`
+## Install and start
 
-Assimbly can also be started by double-clicking the jar file. To use double-clicking the JAVA_HOME environment variable must be set. If you cannot double-click the jar file, you may try [jarfix](https://johann.loefflmann.net/de/software/jarfix/index.html#Download). 
-When starting Assimbly by double-click the logs can only be viewed from the  file system (i.e. tail -f) or the GUI.
+1. Put `gateway-[version].jar` in a folder of its own.
+2. Open a terminal in that folder and start it:
 
-### Windows Powershell
- 
-Install Assimbly including Java using a Powershell script:
+   ```sh
+   java -jar gateway-[version].jar
+   ```
 
-1) [Download](https://github.com/assimbly/documentation/releases/download/1.0.0/install_assimbly.ps1) the script.
-2) Open a [Powershell](https://github.com/PowerShell/PowerShell) and cd  to download directory (for example cd "C:\users\myusername\Downloads").
-3) Run the script:
+3. Open [http://localhost:8080](http://localhost:8080).
+4. Sign in with `admin` / `admin`. The Gateway first asks you to choose your own password.
 
-`.\install_assimbly.ps1`
+The Gateway runs as long as the terminal is open. Stop it with `Ctrl+C`.
 
-### Windows Service
+## Where your data is
 
-Assimbly can also be installed as a Windows Service. 
+Everything the Gateway stores goes into a folder named `.assimbly`, in your home folder by default:
 
-1) Download [winsw](https://github.com/kohsuke/winsw/releases)
-2) Rename "gateway-version.jar" to "gateway.jar"
-3) Rename winsw file WinSW.NET4 to "gateway.exe"
-4) Create a configuration XML file:
+| Folder | Holds |
+|--------|-------|
+| `.assimbly/db` | The database: Flows, APIs, settings and users. |
+| `.assimbly/security` | The generated keys and the certificate stores. Keep them with the database: without them stored secrets can't be read. |
+| `.assimbly/broker` | Messages of the built-in broker. |
+| `.assimbly/logs` | Daily log files. |
 
-```xml
- <configuration>
-	<!-- Mandatory fields -->
-	<id>assimbly-gateway</id>
-	<name>Assimbly Gateway</name>
-	<description>Message gateway</description>
-	<!-- Set alternative path to Java executable -->
-    <!--<executable>D:\gateway\java\jdk11\bin\java.exe</executable>-->
-	<executable>java</executable>
-	<!-- Optional fields. For all options check: https://github.com/kohsuke/winsw -->
-    <arguments>-Dserver.port=8090 -jar "gateway.jar"</arguments>	
-	<startmode>Automatic</startmode>
-	<logpath>%BASE%\logs</logpath>
-	<log mode="roll-by-time">
-	  <pattern>yyyyMMdd</pattern>
-	</log>
- </configuration>
-```
-5) Open CMD as administrator and cd to the gateway directory then use following command:
-   
-`         gateway.exe install`
+Use another folder with `-d`, for example `java -jar gateway-[version].jar -d=/opt/assimbly`. Back it up with `--backup`; see [Command line parameters](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters#maintenance).
 
-Note: Alternatively you can use [nssm](https://nssm.cc/) to install Assimbly as a Windows service.
+## Run as a service
 
+On a server, run the Gateway as a service so it starts with the machine and restarts after a failure.
 
-### Docker
+### Linux (systemd)
 
-Assimbly can also be started from Docker:
+1. Create a user and a folder, and put the jar there as `gateway.jar`:
 
-```
-docker run --rm -p 8080:8080 --name assimbly assimbly/gateway-full
-```
+   ```sh
+   sudo useradd --system --home /opt/assimbly assimbly
+   sudo mkdir -p /opt/assimbly && sudo cp gateway-[version].jar /opt/assimbly/gateway.jar
+   sudo chown -R assimbly: /opt/assimbly
+   ```
 
-When started, the gateway can be reached at the following URL:
+2. Create `/etc/systemd/system/assimbly.service`:
 
-[http://localhost:8080](http://localhost:8080)
+   ```ini
+   [Unit]
+   Description=Assimbly Gateway
+   After=network.target
 
-[More info on using Docker](https://github.com/assimbly/gateway/wiki/Docker)
+   [Service]
+   User=assimbly
+   WorkingDirectory=/opt/assimbly
+   ExecStart=/usr/bin/java -jar /opt/assimbly/gateway.jar -d=/opt/assimbly
+   SuccessExitStatus=143
+   Restart=on-failure
 
+   [Install]
+   WantedBy=multi-user.target
+   ```
 
+3. Start it, and start it on boot:
+
+   ```sh
+   sudo systemctl daemon-reload
+   sudo systemctl enable --now assimbly
+   journalctl -u assimbly -f
+   ```
+
+### Windows (WinSW)
+
+1. Download `WinSW-x64.exe` from [WinSW releases](https://github.com/winsw/winsw/releases) and put it next to the jar as `gateway.exe`. Rename the jar to `gateway.jar`.
+2. Create `gateway.xml` in the same folder:
+
+   ```xml
+   <service>
+     <id>assimbly-gateway</id>
+     <name>Assimbly Gateway</name>
+     <description>Assimbly Gateway</description>
+     <!-- Or the full path, like C:\Program Files\Eclipse Adoptium\jdk-25\bin\java.exe -->
+     <executable>java</executable>
+     <arguments>-jar "%BASE%\gateway.jar" -d="%BASE%"</arguments>
+     <startmode>Automatic</startmode>
+     <log mode="roll-by-time">
+       <pattern>yyyyMMdd</pattern>
+     </log>
+   </service>
+   ```
+
+3. In a terminal opened as administrator:
+
+   ```bat
+   gateway.exe install
+   gateway.exe start
+   ```
+
+## Update to a new version
+
+1. Stop the Gateway.
+2. Back up `.assimbly`: `java -jar gateway-[version].jar --backup=<folder>`.
+3. Replace the jar and start the Gateway again.
+
+## Troubleshooting
+
+| Problem | What to check |
+|---------|---------------|
+| `java -version` shows an older version | Install Java 25 and make it the first Java on your `PATH`. |
+| The page doesn't load | Is the Gateway still running? Is it the right port: `8080`, or the one you chose? |
+| Port already in use | Pick another one: `--server.port=8888`. |
+| Can't sign in after a reinstall | The database in `.assimbly` still has the old users. Use the old password, or start clean with another `-d` folder. |
+
+Next: choose a setup in [Deployment](https://github.com/assimbly/gateway/wiki/deployment), or set more options in [Command line parameters](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters).
