@@ -12,7 +12,7 @@ Go to the [latest beta release of Assimbly Gateway](https://github.com/assimbly/
 
 1. Download **`assimbly-gateway-[version]-windows-x64.zip`**.
 2. Right-click the downloaded `.zip` file and click **Extract All…**, then open the extracted **`Assimbly`** folder.
-3. Double-click **`Assimbly`** (or **`Start Assimbly.bat`**).
+3. Double-click **`Assimbly`** (Assimbly.exe).
    > *If Windows shows "Windows protected your PC"*: click **More info**, then click **Run anyway**.
 
 ### On Mac
@@ -24,10 +24,8 @@ Go to the [latest beta release of Assimbly Gateway](https://github.com/assimbly/
 
 ### What happens next?
 
-1. A terminal window opens and starts Assimbly.
+1. Assimbly starts in the background and is placed in your System Tray.
 2. After about 10 seconds, your web browser opens automatically to **[http://localhost:8080](http://localhost:8080)**.
-
-> **Important:** Keep the terminal window open while you use Assimbly (you can minimize it). When you want to stop Assimbly, simply close that terminal window or press `Ctrl+C`.
 
 ---
 
@@ -93,18 +91,7 @@ Each interactive tutorial shows one step at a time, right next to the screen it'
 
 ## 4. Next tutorials
 
-Continue with the tutorials inside the Gateway (or read them on the Wiki):
-
-| Tutorial | You learn to |
-|----------|--------------|
-| **Quick start** | Start a Flow and read its log |
-| [1. Your first Flow](https://github.com/assimbly/gateway/wiki/tutorial6-your-first-flow) | Build a Flow from scratch |
-| [2. Debugging a Flow](https://github.com/assimbly/gateway/wiki/tutorial6-debugging-a-flow) | Find out why a Flow fails and fix it |
-| [3. Calling a REST API](https://github.com/assimbly/gateway/wiki/tutorial6-calling-a-rest-api) | Call a REST API on a schedule |
-| [4. Creating a REST API](https://github.com/assimbly/gateway/wiki/tutorial6-creating-a-rest-api) | Create a REST API others can call |
-| [5. Manage the broker](https://github.com/assimbly/gateway/wiki/tutorial6-create-a-new-broker) | Put a message on a queue and read it back |
-
-More tutorials are on the [Tutorials](https://github.com/assimbly/gateway/wiki/tutorials) page.
+Continue with the tutorials inside the Gateway (Tutorials can be opened on the left bottom of the sidebar).
 
 ---
 
