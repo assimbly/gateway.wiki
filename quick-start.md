@@ -6,7 +6,7 @@ Get **Assimbly Gateway 6** running in two minutes — **no Java installation and
 
 ## 1. Download and start
 
-Go to the [latest beta release of Assimbly Gateway](https://github.com/assimbly/gateway/releases/tag/6.0.0Beta2) and download the bundle for your computer:
+Go to the [latest release of Assimbly Gateway](https://github.com/assimbly/gateway/releases/tag/6.0.0) and download the bundle for your computer:
 
 ### On Windows
 
