@@ -17,15 +17,30 @@ Go to the [latest release of Assimbly Gateway](https://github.com/assimbly/gatew
 
 ### On Mac
 
+The Mac bundle needs a Mac with **Apple Silicon** (M1 or newer: Apple menu → **About This Mac** shows *Chip: Apple M…*). On an Intel Mac, use [Docker or Java](#alternative-run-with-docker-or-java) below.
+
 1. Download **`assimbly-gateway-[version]-mac-aarch64.tar.gz`**.
-2. Double-click the downloaded `.tar.gz` file in Finder to unpack it, then open the **`Assimbly`** folder.
-3. Double-click **`Start Assimbly.command`**.
-   > *If Mac says the file is from an unidentified developer*: **right-click** (or Control-click) **`Start Assimbly.command`**, click **Open**, and click **Open** again.
+2. Double-click the downloaded `.tar.gz` file in Finder to unpack it (Safari may have done this already).
+3. Drag the **`Assimbly`** folder to your **Applications** folder, then open it there.
+   *(Starting it from Downloads works too, but then macOS first asks whether Terminal may access your Downloads folder: click **Allow**.)*
+4. Double-click **`Start Assimbly.command`** (Finder may show it as **`Start Assimbly`**).
+5. **The first time, macOS blocks it** with *"Start Assimbly.command" Not Opened*, because Assimbly is not notarized by Apple. Allow it once:
+   1. Click **Done**.
+   2. Open the Apple menu → **System Settings** → **Privacy & Security** and scroll down to **Security**. It says *"Start Assimbly.command" was blocked to protect your Mac*.
+   3. Click **Open Anyway**, confirm with your password or Touch ID, and click **Open Anyway** again if asked.
+
+   From then on, a double-click starts Assimbly right away.
+   > *On macOS 14 (Sonoma) or older*: **right-click** (or Control-click) **`Start Assimbly.command`**, click **Open**, and click **Open** again.
+   >
+   > *Prefer one Terminal command over these steps?* See [Mac keeps blocking Assimbly](#troubleshooting).
+
+A Terminal window opens and says Assimbly is starting. You can close it: Assimbly keeps running.
 
 ### What happens next?
 
-1. Assimbly starts in the background and is placed in your System Tray.
-2. After about 10 seconds, your web browser opens automatically to **[http://localhost:8080](http://localhost:8080)**.
+1. A message **Assimbly is starting** appears, and the Assimbly icon appears in the taskbar tray (Windows, bottom right; it may be behind the **^** arrow) or in the menu bar (Mac, top right).
+2. After about 10 seconds, the message **Assimbly is running** appears and your web browser opens **[http://localhost:8080](http://localhost:8080)**.
+3. To stop Assimbly, click its icon and choose **Stop Assimbly**.
 
 ---
 
@@ -100,8 +115,14 @@ Continue with the tutorials inside the Gateway (Tutorials can be opened on the l
 | Problem | What to do |
 |---------|------------|
 | **Windows shows "Windows protected your PC"** | Click **More info**, then click **Run anyway**. |
-| **Mac says "cannot be opened because it is from an unidentified developer"** | Right-click (or Control-click) **`Start Assimbly.command`** and click **Open**, then confirm **Open**. |
-| **The browser page doesn't load** | Wait 10–15 seconds until the terminal window prints `Assimbly is running!`, then refresh **[http://localhost:8080](http://localhost:8080)**. Make sure the terminal window is still open. |
-| **Port 8080 is already in use** | Pick another port: `Start Assimbly.bat --server.port=8888` (Windows), `./Start\ Assimbly.command --server.port=8888` (Mac), or `java -Dserver.port=8888 -jar gateway-[version].jar`. |
+| **Mac says "Start Assimbly.command" Not Opened, or that it is from an unidentified developer** | Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to *"Start Assimbly.command" was blocked*. The button shows for about an hour after you tried to open the file, so double-click it again first if you don't see it. On macOS 14 or older: right-click the file and click **Open**. |
+| **Mac keeps blocking Assimbly** | Remove the "downloaded from the internet" mark from the whole folder: open **Terminal**, type `xattr -dr com.apple.quarantine ` (with a space at the end), drag the `Assimbly` folder onto the Terminal window and press Return. Then double-click **`Start Assimbly.command`** again. |
+| **Mac asks whether Terminal may access files in your Downloads folder** | Click **Allow**, or move the `Assimbly` folder to **Applications** first. |
+| **Mac asks whether "java" may accept incoming network connections** | Click **Allow** if other computers need to reach Assimbly. On this Mac it works either way. |
+| **Terminal says "Assimbly stopped right after it started"** | macOS did not let the bundled Java run. Use the Terminal command from *Mac keeps blocking Assimbly* and start again. Still stuck? [Open an issue](https://github.com/assimbly/gateway/issues) with the exit code. |
+| **Terminal says the bundle needs a Mac with Apple Silicon** | Your Mac has an Intel chip. Run Assimbly with [Docker or Java 25](#alternative-run-with-docker-or-java) instead. |
+| **The browser page doesn't load** | Wait 10–15 seconds, until the Assimbly icon says *Assimbly is running*, then click the icon and choose **Open Assimbly**. |
+| **Port 8080 is already in use by another program** | Nothing to do: Assimbly takes the next free port (8081, 8082, …) and opens the browser there. |
+| **Assimbly doesn't start** | Click the Assimbly icon and choose **Open logs folder**, or open the `.assimbly/logs` folder in your home folder, and look at the latest log. |
 
 Stuck? [Open an issue](https://github.com/assimbly/gateway/issues).
