@@ -1,4 +1,4 @@
-# How to set up a clustered broker for ActiveMQ Artemis?
+# How to set up a clustered broker for Artemis?
 
 This chapter explains the steps to set up a clustered broker with the following goals:
 
@@ -8,7 +8,7 @@ This chapter explains the steps to set up a clustered broker with the following 
 * Dynamic discovery: Broker nodes and clients can automatically detect each other.
 * Load balancing: Message load get spreaded over the cluster.
 
-Within ActiveMQ Artemis there are often multiple ways to achieve those goals. They are extensively described in the official ActiveMQ documentation:
+Within Artemis there are often multiple ways to achieve those goals. They are extensively described in the official Artemis documentation:
 
 * [Clusters](https://activemq.apache.org/components/artemis/documentation/latest/clusters.html)
 * [High availability and Failover](https://activemq.apache.org/components/artemis/documentation/latest/ha.html)
@@ -26,7 +26,7 @@ This setup assumes there are two broker nodes on two servers. Thus
 ## Basic setup
 
 1. Go to the broker page (Broker --> Manage) 
-2. Create a default ActiveMQ Artemis
+2. Create a default Artemis broker
 3. Give the broker the name "01" and save the broker (all other settings can be default).
 
 Now the broker is a local single node broker. It can already be started and stopped.
@@ -130,7 +130,7 @@ _Note:_ the connector acts like a client, so it should point at your truststore.
       </discovery-groups>
 ```
 
-**Note:** to use dynamic discovery each group address must be unique for every environment.  Also there must an open **UDP** port by the firewall on each server. In this case it's UDP port 9876. To check if the port is configured correctly you can use the netstat command. If that's not the case then you need to configure the firewall. If this is not possible than you can use either jgroups or static connectors (see [cluster documentation](https://activemq.apache.org/components/artemis/documentation/latest/clusters.html) of ActiveMQ Artemis).
+**Note:** to use dynamic discovery each group address must be unique for every environment.  Also there must an open **UDP** port by the firewall on each server. In this case it's UDP port 9876. To check if the port is configured correctly you can use the netstat command. If that's not the case then you need to configure the firewall. If this is not possible than you can use either jgroups or static connectors (see [cluster documentation](https://activemq.apache.org/components/artemis/documentation/latest/clusters.html) of Artemis).
 
 4. Add cluster connection:
 

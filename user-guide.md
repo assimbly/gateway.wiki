@@ -39,7 +39,7 @@ Assimbly makes Camel easier to design, test and manage, while you keep control a
 |--------|--------------|
 | **Flows** | Move and transform messages: designed visually, written as a Camel route, or built from scripts. |
 | **APIs** | Design REST APIs and implement each operation with a Flow. Import and export OpenAPI. |
-| **Broker** | Queues and topics between Flows and systems, with ActiveMQ Artemis or Classic. |
+| **Broker** | Queues and topics between Flows and systems, with Artemis or ActiveMQ. |
 | **API Explorer** | Everything you click is also a REST call you can script. |
 
 Each Flow can be tested from its editor, and the Gateway shows its status, message counts, alerts and log.
@@ -190,7 +190,7 @@ Handler Flows also appear on **Flows → Manage**, with a link back to their API
 
 ### Broker
 
-The broker holds your queues and topics. Assimbly supports **ActiveMQ Artemis** and **ActiveMQ Classic**.
+The broker holds your queues and topics. Assimbly supports **Artemis** and **ActiveMQ**.
 
 | Page | What you do there |
 |------|-------------------|
@@ -198,7 +198,7 @@ The broker holds your queues and topics. Assimbly supports **ActiveMQ Artemis** 
 | **Broker → Send** | Send a message to a **Queue** or **Topic**: choose or type the name, add a body and headers, click **Send**. The broker must be running. |
 | **Broker → Endpoints** | Queues, or topics with the type switch. **Add** creates one. **Browse** shows the messages with their body and headers; **Send** opens the sender. |
 
-Clearing a queue removes its messages; deleting an endpoint removes the endpoint. On ActiveMQ Classic, **Reset** on a topic resets its statistics. Check the confirmation before you click.
+Clearing a queue removes its messages; deleting an endpoint removes the endpoint. On ActiveMQ, **Reset** on a topic resets its statistics. Check the confirmation before you click.
 
 ### API Explorer
 
@@ -250,7 +250,7 @@ Assimbly is open source under the [Apache License 2.0](https://github.com/assimb
 | Part | Built on |
 |------|----------|
 | Integration | [Apache Camel](https://camel.apache.org/) |
-| Broker | [Apache ActiveMQ](https://activemq.apache.org/) Artemis and Classic |
+| Broker | [Apache Artemis](https://activemq.apache.org/components/artemis/) and [Apache ActiveMQ](https://activemq.apache.org/) |
 | Backend | Spring Boot (Java) |
 | Web interface | Angular (TypeScript) |
 

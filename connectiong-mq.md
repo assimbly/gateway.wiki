@@ -23,8 +23,8 @@ _Provider_
 
 The broker provider. For example:
 
-1. ActiveMQ Classic
-2. ActiveMQ Artemis
+1. ActiveMQ
+2. Artemis
 3. AMQ (7.x or newer)
 
 Other JMS Brokers like [SonicMQ](https://github.com/assimbly/gateway/wiki/component-sonicmq) or [IBMMQ](https://github.com/assimbly/gateway/wiki/component-ibmmq) are supported through their own component.

@@ -1,1 +1,1 @@
-The [Stomp](http://stomp.github.io/) component is used for communicating with Stomp compliant message brokers, like [Apache ActiveMQ](http://activemq.apache.org/) or [ActiveMQ Artemis](http://activemq.apache.org/artemis/)
+The [Stomp](http://stomp.github.io/) component is used for communicating with Stomp compliant message brokers, like [Apache ActiveMQ](http://activemq.apache.org/) or [Apache Artemis](https://activemq.apache.org/components/artemis/)

@@ -9,8 +9,8 @@ Choose here the name where the gateway acts like a portal for. For example the n
     1. Full
     2. Integration (Routes)
     3. Integration (Connectors)
-    2. Broker (ActiveMQ Classic)
-    3. Broker (ActiveMQ Artemis)
+    2. Broker (ActiveMQ)
+    3. Broker (Artemis)
 
 In the first option Assimbly contains all available modules, while in the others only one is used.
 

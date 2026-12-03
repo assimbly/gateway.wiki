@@ -22,17 +22,17 @@ A broker has several advantages.
 
 See also: [message-queues-12-reasons](https://stackify.com/message-queues-12-reasons/)
 
-# ActiveMQ Classic or ActiveMQ Artemis
+# ActiveMQ or Artemis
 
-Assimbly supports two brokers: [ActiveMQ](http://activemq.apache.org/) Classic and ActiveMQ Artemis. Both are supported well in Assimbly flows. Use ActiveMQ if you need a stable and well documented broker. Use Artemis if performance and cloud are more important. Artemis is expected to become the new version of ActiveMQ and used by default in Assimbly.
+Assimbly supports two brokers: [ActiveMQ](https://activemq.apache.org/) and [Artemis](https://activemq.apache.org/components/artemis/). Both started at the ActiveMQ project and are now separate Apache projects. Both are supported well in Assimbly flows. Use ActiveMQ if you need a stable and well documented broker. Use Artemis if performance and cloud are more important. Artemis is the default broker in Assimbly.
 
 # How to use brokers
 
 To enable the brokers 
 
 1. Navigate to "Settings --> Gateway"
-2. Click on edit and choose "Broker" (ActiveMQ Classic) or "Artemis" (ActiveMQ Artemis). The broker now start automatically.
-3. To send messages to the broker create a new flow and use the ActiveMQ component. For Artemis use the SJMS component. 
+2. Click on edit and choose "ActiveMQ" or "Artemis". The broker now start automatically.
+3. To send messages to the broker create a new flow and use the ActiveMQ component. For Artemis use the Artemis component. 
 
 To view messages on the broker you can use "Queues" or "Topics" page. You can also use [JMSToolbox](https://github.com/jmstoolbox/jmstoolbox/releases). This is a universal broker client.
 

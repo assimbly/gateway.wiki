@@ -4,7 +4,7 @@ In this tutorial you learn how to create a flow with message queueing. We use th
 
 Assimbly can connect to several brokers for example to ActiveMQ, RabbitMQ or Kafka. These components all acts as clients. Assimbly also has the option to run [ActiveMQ](https://activemq.apache.org/) embedded in the Gateway. In this way Assimbly hosts the broker.
 
-ActiveMQ  has two types of brokers, namely _Classic_ and _Artemis_. Both variants are supported. Artemis is the default option in Assimbly and the one we use in this tutorial.
+Assimbly supports two brokers, _ActiveMQ_ and _Artemis_. Artemis is the default option in Assimbly and the one we use in this tutorial.
 
 ## Step 1: Create a broker
 
@@ -57,7 +57,7 @@ Now create a new connection:
 	* URL=tcp://localhost:61616 
 	* Username=admin
 	* Password=admin
-* Choose as JMS Provider: "ActiveMQ Artemis".
+* Choose as JMS Provider: "Artemis".
 * Choose as Pooled: "true".
 * Save the connection
 
