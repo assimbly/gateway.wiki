@@ -21,6 +21,19 @@ Assimbly builds on top of integration frameworks like Apache Camel and Apache Ac
 
 There are a lot of technologies out there that do not always work well together. Apache Camel is a great integration framework that allows two parties to exchange data. Camel provides several ways to create integration solutions, but it is very comprehensive. The gateway provides a web application where you can easily configure flows or routes (as Camel calls them) and keep track of them. More about the reasons and advantages of Assimbly can be found on the  [background page](https://github.com/assimbly/gateway/wiki/Rationale-&-Advantages) page.
 
+## Assimbly vs. other Camel runtimes
+
+Other Camel runtimes are code-first frameworks for Java developers. Assimbly Gateway is a browser-managed integration server for running and changing multiple Flows at runtime.
+
+| If you want… | Choose |
+| :--- | :--- |
+| One server to build, test, start and stop many Flows, APIs and queues in a browser | **Assimbly Gateway** |
+| Minimal standalone routes or quick CLI scripts | **Camel Main / JBang** |
+| Code-first Java microservices with Spring and CI/CD | **Camel on Spring Boot** |
+| Low-memory, fast-startup Kubernetes or native containers | **Camel on Quarkus** |
+
+Coming from **Apache Karaf** (dropped in Camel 4)? Assimbly brings back the shared multi-flow runtime model — without OSGi.
+
 # Where can I find Assimbly Gateway?
 
 To get started: follow the [Quick Start](https://github.com/assimbly/gateway/wiki/quick-start).
