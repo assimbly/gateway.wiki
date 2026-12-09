@@ -17,6 +17,7 @@ Everything about **Assimbly Gateway 6**: what it is, how to run it and how to us
 | Learn step by step, inside the Gateway | Click **Tutorials** in the sidebar, or read the [tutorials](https://github.com/assimbly/gateway/wiki/tutorials) |
 | Run it in a container | [Docker](https://github.com/assimbly/gateway/wiki/Docker) |
 | Look up a page or a setting | [Using the Gateway](#4-using-the-gateway), [Command line parameters](https://github.com/assimbly/gateway/wiki/Command-Line-Parameters) |
+| Connect an AI agent (MCP) | [MCP (Model Context Protocol)](https://github.com/assimbly/gateway/wiki/mcp) |
 
 ## 2. About Assimbly
 
@@ -41,6 +42,7 @@ Assimbly makes Camel easier to design, test and manage, while you keep control a
 | **APIs** | Design REST APIs and implement each operation with a Flow. Import and export OpenAPI. |
 | **Broker** | Queues and topics between Flows and systems, with Artemis or ActiveMQ. |
 | **API Explorer** | Everything you click is also a REST call you can script. |
+| **MCP** | Built-in [Model Context Protocol](https://github.com/assimbly/gateway/wiki/mcp) servers so AI agents can inspect, validate and manage Flows and the broker. |
 
 Each Flow can be tested from its editor, and the Gateway shows its status, message counts, alerts and log.
 
@@ -240,6 +242,7 @@ The Gateway also writes a log file per day, by default to `.assimbly/logs/yyyy-M
 
 ### More reference
 
+* [MCP (Model Context Protocol)](https://github.com/assimbly/gateway/wiki/mcp): connect AI agents to live Flows (`/mcp/integration`) and the broker (`/mcp/broker`).
 * [Data offloading](https://github.com/assimbly/gateway/wiki/Offloading): collect and store events. An advanced runtime feature, not a page in the sidebar.
 * Some older wiki pages still describe earlier versions. For Gateway 6, trust the menu paths in this guide and the **API Explorer** of your own Gateway.
 
